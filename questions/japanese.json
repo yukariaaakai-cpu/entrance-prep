@@ -1,0 +1,4937 @@
+[
+  {
+    "id": "prep-jp-001",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "☀️ あさ。ただしい ことばを えらんでね。",
+    "choices": [
+      "ん",
+      "あさ",
+      "すいか",
+      "りす"
+    ],
+    "answer": "あさ",
+    "explanation": "「あさ」と よみます。"
+  },
+  {
+    "id": "prep-jp-002",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "🐶 いぬ。ただしい ことばを えらんでね。",
+    "choices": [
+      "よる",
+      "えき",
+      "ひこうき",
+      "いぬ"
+    ],
+    "answer": "いぬ",
+    "explanation": "「いぬ」と よみます。"
+  },
+  {
+    "id": "prep-jp-003",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "🌊 うみ。ただしい ことばを えらんでね。",
+    "choices": [
+      "らいおん",
+      "うみ",
+      "よる",
+      "めがね"
+    ],
+    "answer": "うみ",
+    "explanation": "「うみ」と よみます。"
+  },
+  {
+    "id": "prep-jp-004",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "🚉 えき。ただしい ことばを えらんでね。",
+    "choices": [
+      "もも",
+      "とけい",
+      "えき",
+      "ちず"
+    ],
+    "answer": "えき",
+    "explanation": "「えき」と よみます。"
+  },
+  {
+    "id": "prep-jp-005",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "👹 おに。ただしい ことばを えらんでね。",
+    "choices": [
+      "ひこうき",
+      "ちず",
+      "て",
+      "おに"
+    ],
+    "answer": "おに",
+    "explanation": "「おに」と よみます。"
+  },
+  {
+    "id": "prep-jp-006",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "☂️ かさ。ただしい ことばを えらんでね。",
+    "choices": [
+      "かさ",
+      "はな",
+      "ひこうき",
+      "みみ"
+    ],
+    "answer": "かさ",
+    "explanation": "「かさ」と よみます。"
+  },
+  {
+    "id": "prep-jp-007",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "🌳 き。ただしい ことばを えらんでね。",
+    "choices": [
+      "むし",
+      "を",
+      "き",
+      "やま"
+    ],
+    "answer": "き",
+    "explanation": "「き」と よみます。"
+  },
+  {
+    "id": "prep-jp-008",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "👟 くつ。ただしい ことばを えらんでね。",
+    "choices": [
+      "ん",
+      "くつ",
+      "けしごむ",
+      "き"
+    ],
+    "answer": "くつ",
+    "explanation": "「くつ」と よみます。"
+  },
+  {
+    "id": "prep-jp-009",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "🧽 けしごむ。ただしい ことばを えらんでね。",
+    "choices": [
+      "つき",
+      "ねこ",
+      "けしごむ",
+      "らいおん"
+    ],
+    "answer": "けしごむ",
+    "explanation": "「けしごむ」と よみます。"
+  },
+  {
+    "id": "prep-jp-010",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "🪀 こま。ただしい ことばを えらんでね。",
+    "choices": [
+      "ねこ",
+      "あさ",
+      "て",
+      "こま"
+    ],
+    "answer": "こま",
+    "explanation": "「こま」と よみます。"
+  },
+  {
+    "id": "prep-jp-011",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "🐟 さかな。ただしい ことばを えらんでね。",
+    "choices": [
+      "へび",
+      "ん",
+      "わに",
+      "さかな"
+    ],
+    "answer": "さかな",
+    "explanation": "「さかな」と よみます。"
+  },
+  {
+    "id": "prep-jp-012",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "🦌 しか。ただしい ことばを えらんでね。",
+    "choices": [
+      "しか",
+      "ぬの",
+      "はな",
+      "まど"
+    ],
+    "answer": "しか",
+    "explanation": "「しか」と よみます。"
+  },
+  {
+    "id": "prep-jp-013",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "🍉 すいか。ただしい ことばを えらんでね。",
+    "choices": [
+      "すいか",
+      "ん",
+      "うみ",
+      "りす"
+    ],
+    "answer": "すいか",
+    "explanation": "「すいか」と よみます。"
+  },
+  {
+    "id": "prep-jp-014",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "🪲 せみ。ただしい ことばを えらんでね。",
+    "choices": [
+      "ひこうき",
+      "すいか",
+      "せみ",
+      "めがね"
+    ],
+    "answer": "せみ",
+    "explanation": "「せみ」と よみます。"
+  },
+  {
+    "id": "prep-jp-015",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "☁️ そら。ただしい ことばを えらんでね。",
+    "choices": [
+      "へび",
+      "れもん",
+      "そら",
+      "つき"
+    ],
+    "answer": "そら",
+    "explanation": "「そら」と よみます。"
+  },
+  {
+    "id": "prep-jp-016",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "🐙 たこ。ただしい ことばを えらんでね。",
+    "choices": [
+      "まど",
+      "あさ",
+      "れもん",
+      "たこ"
+    ],
+    "answer": "たこ",
+    "explanation": "「たこ」と よみます。"
+  },
+  {
+    "id": "prep-jp-017",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "🗺️ ちず。ただしい ことばを えらんでね。",
+    "choices": [
+      "ちず",
+      "みみ",
+      "くつ",
+      "めがね"
+    ],
+    "answer": "ちず",
+    "explanation": "「ちず」と よみます。"
+  },
+  {
+    "id": "prep-jp-018",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "🌙 つき。ただしい ことばを えらんでね。",
+    "choices": [
+      "あさ",
+      "つき",
+      "ほし",
+      "て"
+    ],
+    "answer": "つき",
+    "explanation": "「つき」と よみます。"
+  },
+  {
+    "id": "prep-jp-019",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "✋ て。ただしい ことばを えらんでね。",
+    "choices": [
+      "まど",
+      "はな",
+      "て",
+      "ほし"
+    ],
+    "answer": "て",
+    "explanation": "「て」と よみます。"
+  },
+  {
+    "id": "prep-jp-020",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "🕒 とけい。ただしい ことばを えらんでね。",
+    "choices": [
+      "とけい",
+      "へび",
+      "つき",
+      "そら"
+    ],
+    "answer": "とけい",
+    "explanation": "「とけい」と よみます。"
+  },
+  {
+    "id": "prep-jp-021",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "🍆 なす。ただしい ことばを えらんでね。",
+    "choices": [
+      "くつ",
+      "めがね",
+      "ぬの",
+      "なす"
+    ],
+    "answer": "なす",
+    "explanation": "「なす」と よみます。"
+  },
+  {
+    "id": "prep-jp-022",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "🌈 にじ。ただしい ことばを えらんでね。",
+    "choices": [
+      "ねこ",
+      "にじ",
+      "おに",
+      "みみ"
+    ],
+    "answer": "にじ",
+    "explanation": "「にじ」と よみます。"
+  },
+  {
+    "id": "prep-jp-023",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "🧵 ぬの。ただしい ことばを えらんでね。",
+    "choices": [
+      "ぬの",
+      "こま",
+      "くつ",
+      "ねこ"
+    ],
+    "answer": "ぬの",
+    "explanation": "「ぬの」と よみます。"
+  },
+  {
+    "id": "prep-jp-024",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "🐱 ねこ。ただしい ことばを えらんでね。",
+    "choices": [
+      "くつ",
+      "ねこ",
+      "なす",
+      "うみ"
+    ],
+    "answer": "ねこ",
+    "explanation": "「ねこ」と よみます。"
+  },
+  {
+    "id": "prep-jp-025",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "◼️ のり。ただしい ことばを えらんでね。",
+    "choices": [
+      "せみ",
+      "のり",
+      "えき",
+      "わに"
+    ],
+    "answer": "のり",
+    "explanation": "「のり」と よみます。"
+  },
+  {
+    "id": "prep-jp-026",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "🌷 はな。ただしい ことばを えらんでね。",
+    "choices": [
+      "さかな",
+      "はな",
+      "ほし",
+      "にじ"
+    ],
+    "answer": "はな",
+    "explanation": "「はな」と よみます。"
+  },
+  {
+    "id": "prep-jp-027",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "✈️ ひこうき。ただしい ことばを えらんでね。",
+    "choices": [
+      "かさ",
+      "さかな",
+      "ひこうき",
+      "て"
+    ],
+    "answer": "ひこうき",
+    "explanation": "「ひこうき」と よみます。"
+  },
+  {
+    "id": "prep-jp-028",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "🚢 ふね。ただしい ことばを えらんでね。",
+    "choices": [
+      "かさ",
+      "ゆき",
+      "ふね",
+      "りす"
+    ],
+    "answer": "ふね",
+    "explanation": "「ふね」と よみます。"
+  },
+  {
+    "id": "prep-jp-029",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "🐍 へび。ただしい ことばを えらんでね。",
+    "choices": [
+      "へび",
+      "にじ",
+      "えき",
+      "はな"
+    ],
+    "answer": "へび",
+    "explanation": "「へび」と よみます。"
+  },
+  {
+    "id": "prep-jp-030",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "⭐ ほし。ただしい ことばを えらんでね。",
+    "choices": [
+      "はな",
+      "たこ",
+      "ほし",
+      "かさ"
+    ],
+    "answer": "ほし",
+    "explanation": "「ほし」と よみます。"
+  },
+  {
+    "id": "prep-jp-031",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "🪟 まど。ただしい ことばを えらんでね。",
+    "choices": [
+      "かさ",
+      "まど",
+      "ろうそく",
+      "めがね"
+    ],
+    "answer": "まど",
+    "explanation": "「まど」と よみます。"
+  },
+  {
+    "id": "prep-jp-032",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "👂 みみ。ただしい ことばを えらんでね。",
+    "choices": [
+      "みみ",
+      "けしごむ",
+      "なす",
+      "ゆき"
+    ],
+    "answer": "みみ",
+    "explanation": "「みみ」と よみます。"
+  },
+  {
+    "id": "prep-jp-033",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "🐞 むし。ただしい ことばを えらんでね。",
+    "choices": [
+      "むし",
+      "みみ",
+      "るすばん",
+      "そら"
+    ],
+    "answer": "むし",
+    "explanation": "「むし」と よみます。"
+  },
+  {
+    "id": "prep-jp-034",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "👓 めがね。ただしい ことばを えらんでね。",
+    "choices": [
+      "なす",
+      "くつ",
+      "めがね",
+      "さかな"
+    ],
+    "answer": "めがね",
+    "explanation": "「めがね」と よみます。"
+  },
+  {
+    "id": "prep-jp-035",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "🍑 もも。ただしい ことばを えらんでね。",
+    "choices": [
+      "ほし",
+      "せみ",
+      "もも",
+      "めがね"
+    ],
+    "answer": "もも",
+    "explanation": "「もも」と よみます。"
+  },
+  {
+    "id": "prep-jp-036",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "⛰️ やま。ただしい ことばを えらんでね。",
+    "choices": [
+      "かさ",
+      "よる",
+      "やま",
+      "ぬの"
+    ],
+    "answer": "やま",
+    "explanation": "「やま」と よみます。"
+  },
+  {
+    "id": "prep-jp-037",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "❄️ ゆき。ただしい ことばを えらんでね。",
+    "choices": [
+      "あさ",
+      "むし",
+      "くつ",
+      "ゆき"
+    ],
+    "answer": "ゆき",
+    "explanation": "「ゆき」と よみます。"
+  },
+  {
+    "id": "prep-jp-038",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "🌃 よる。ただしい ことばを えらんでね。",
+    "choices": [
+      "よる",
+      "まど",
+      "らいおん",
+      "けしごむ"
+    ],
+    "answer": "よる",
+    "explanation": "「よる」と よみます。"
+  },
+  {
+    "id": "prep-jp-039",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "🦁 らいおん。ただしい ことばを えらんでね。",
+    "choices": [
+      "にじ",
+      "らいおん",
+      "ひこうき",
+      "ちず"
+    ],
+    "answer": "らいおん",
+    "explanation": "「らいおん」と よみます。"
+  },
+  {
+    "id": "prep-jp-040",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "🐿️ りす。ただしい ことばを えらんでね。",
+    "choices": [
+      "いぬ",
+      "らいおん",
+      "とけい",
+      "りす"
+    ],
+    "answer": "りす",
+    "explanation": "「りす」と よみます。"
+  },
+  {
+    "id": "prep-jp-041",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "🏠 るすばん。ただしい ことばを えらんでね。",
+    "choices": [
+      "くつ",
+      "へび",
+      "えき",
+      "るすばん"
+    ],
+    "answer": "るすばん",
+    "explanation": "「るすばん」と よみます。"
+  },
+  {
+    "id": "prep-jp-042",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "🍋 れもん。ただしい ことばを えらんでね。",
+    "choices": [
+      "くつ",
+      "まど",
+      "こま",
+      "れもん"
+    ],
+    "answer": "れもん",
+    "explanation": "「れもん」と よみます。"
+  },
+  {
+    "id": "prep-jp-043",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "🕯️ ろうそく。ただしい ことばを えらんでね。",
+    "choices": [
+      "らいおん",
+      "せみ",
+      "ひこうき",
+      "ろうそく"
+    ],
+    "answer": "ろうそく",
+    "explanation": "「ろうそく」と よみます。"
+  },
+  {
+    "id": "prep-jp-044",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "🐊 わに。ただしい ことばを えらんでね。",
+    "choices": [
+      "のり",
+      "はな",
+      "わに",
+      "もも"
+    ],
+    "answer": "わに",
+    "explanation": "「わに」と よみます。"
+  },
+  {
+    "id": "prep-jp-045",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "「を」。ただしい ことばを えらんでね。",
+    "choices": [
+      "みみ",
+      "もも",
+      "を",
+      "ゆき"
+    ],
+    "answer": "を",
+    "explanation": "「を」と よみます。"
+  },
+  {
+    "id": "prep-jp-046",
+    "subject": "japanese",
+    "unit": "ひらがな",
+    "type": "choice",
+    "question": "「ん」。ただしい ことばを えらんでね。",
+    "choices": [
+      "ん",
+      "たこ",
+      "つき",
+      "ゆき"
+    ],
+    "answer": "ん",
+    "explanation": "「ん」と よみます。"
+  },
+  {
+    "id": "prep-jp-047",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「りんご」の はじめの もじは どれ？",
+    "choices": [
+      "る",
+      "ゆ",
+      "あ",
+      "り"
+    ],
+    "answer": "り",
+    "explanation": "「りんご」は「り」から はじまります。"
+  },
+  {
+    "id": "prep-jp-048",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「ばなな」の はじめの もじは どれ？",
+    "choices": [
+      "ろ",
+      "わ",
+      "の",
+      "ば"
+    ],
+    "answer": "ば",
+    "explanation": "「ばなな」は「ば」から はじまります。"
+  },
+  {
+    "id": "prep-jp-049",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「みかん」の はじめの もじは どれ？",
+    "choices": [
+      "か",
+      "む",
+      "み",
+      "め"
+    ],
+    "answer": "み",
+    "explanation": "「みかん」は「み」から はじまります。"
+  },
+  {
+    "id": "prep-jp-050",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「ぶどう」の はじめの もじは どれ？",
+    "choices": [
+      "ぶ",
+      "う",
+      "ふ",
+      "く"
+    ],
+    "answer": "ぶ",
+    "explanation": "「ぶどう」は「ぶ」から はじまります。"
+  },
+  {
+    "id": "prep-jp-051",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「いちご」の はじめの もじは どれ？",
+    "choices": [
+      "ひ",
+      "せ",
+      "い",
+      "ね"
+    ],
+    "answer": "い",
+    "explanation": "「いちご」は「い」から はじまります。"
+  },
+  {
+    "id": "prep-jp-052",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「すいか」の はじめの もじは どれ？",
+    "choices": [
+      "え",
+      "す",
+      "り",
+      "わ"
+    ],
+    "answer": "す",
+    "explanation": "「すいか」は「す」から はじまります。"
+  },
+  {
+    "id": "prep-jp-053",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「めろん」の はじめの もじは どれ？",
+    "choices": [
+      "に",
+      "め",
+      "る",
+      "く"
+    ],
+    "answer": "め",
+    "explanation": "「めろん」は「め」から はじまります。"
+  },
+  {
+    "id": "prep-jp-054",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「もも」の はじめの もじは どれ？",
+    "choices": [
+      "ぬ",
+      "え",
+      "も",
+      "か"
+    ],
+    "answer": "も",
+    "explanation": "「もも」は「も」から はじまります。"
+  },
+  {
+    "id": "prep-jp-055",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「なし」の はじめの もじは どれ？",
+    "choices": [
+      "ひ",
+      "な",
+      "ふ",
+      "さ"
+    ],
+    "answer": "な",
+    "explanation": "「なし」は「な」から はじまります。"
+  },
+  {
+    "id": "prep-jp-056",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「かき」の はじめの もじは どれ？",
+    "choices": [
+      "む",
+      "か",
+      "ゆ",
+      "す"
+    ],
+    "answer": "か",
+    "explanation": "「かき」は「か」から はじまります。"
+  },
+  {
+    "id": "prep-jp-057",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「さかな」の はじめの もじは どれ？",
+    "choices": [
+      "く",
+      "ひ",
+      "し",
+      "さ"
+    ],
+    "answer": "さ",
+    "explanation": "「さかな」は「さ」から はじまります。"
+  },
+  {
+    "id": "prep-jp-058",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「ねこ」の はじめの もじは どれ？",
+    "choices": [
+      "は",
+      "る",
+      "ね",
+      "て"
+    ],
+    "answer": "ね",
+    "explanation": "「ねこ」は「ね」から はじまります。"
+  },
+  {
+    "id": "prep-jp-059",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「いぬ」の はじめの もじは どれ？",
+    "choices": [
+      "え",
+      "い",
+      "う",
+      "ま"
+    ],
+    "answer": "い",
+    "explanation": "「いぬ」は「い」から はじまります。"
+  },
+  {
+    "id": "prep-jp-060",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「うさぎ」の はじめの もじは どれ？",
+    "choices": [
+      "つ",
+      "か",
+      "う",
+      "け"
+    ],
+    "answer": "う",
+    "explanation": "「うさぎ」は「う」から はじまります。"
+  },
+  {
+    "id": "prep-jp-061",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「ぱんだ」の はじめの もじは どれ？",
+    "choices": [
+      "は",
+      "ぱ",
+      "ひ",
+      "い"
+    ],
+    "answer": "ぱ",
+    "explanation": "「ぱんだ」は「ぱ」から はじまります。"
+  },
+  {
+    "id": "prep-jp-062",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「きりん」の はじめの もじは どれ？",
+    "choices": [
+      "ふ",
+      "あ",
+      "け",
+      "き"
+    ],
+    "answer": "き",
+    "explanation": "「きりん」は「き」から はじまります。"
+  },
+  {
+    "id": "prep-jp-063",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「ぞう」の はじめの もじは どれ？",
+    "choices": [
+      "ぞ",
+      "ふ",
+      "つ",
+      "あ"
+    ],
+    "answer": "ぞ",
+    "explanation": "「ぞう」は「ぞ」から はじまります。"
+  },
+  {
+    "id": "prep-jp-064",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「らいおん」の はじめの もじは どれ？",
+    "choices": [
+      "き",
+      "ら",
+      "ほ",
+      "す"
+    ],
+    "answer": "ら",
+    "explanation": "「らいおん」は「ら」から はじまります。"
+  },
+  {
+    "id": "prep-jp-065",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「こあら」の はじめの もじは どれ？",
+    "choices": [
+      "ひ",
+      "さ",
+      "こ",
+      "め"
+    ],
+    "answer": "こ",
+    "explanation": "「こあら」は「こ」から はじまります。"
+  },
+  {
+    "id": "prep-jp-066",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「たぬき」の はじめの もじは どれ？",
+    "choices": [
+      "た",
+      "ね",
+      "に",
+      "ま"
+    ],
+    "answer": "た",
+    "explanation": "「たぬき」は「た」から はじまります。"
+  },
+  {
+    "id": "prep-jp-067",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「えんぴつ」の はじめの もじは どれ？",
+    "choices": [
+      "え",
+      "ゆ",
+      "く",
+      "と"
+    ],
+    "answer": "え",
+    "explanation": "「えんぴつ」は「え」から はじまります。"
+  },
+  {
+    "id": "prep-jp-068",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「のり」の はじめの もじは どれ？",
+    "choices": [
+      "は",
+      "の",
+      "り",
+      "ゆ"
+    ],
+    "answer": "の",
+    "explanation": "「のり」は「の」から はじまります。"
+  },
+  {
+    "id": "prep-jp-069",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「はさみ」の はじめの もじは どれ？",
+    "choices": [
+      "こ",
+      "は",
+      "ひ",
+      "と"
+    ],
+    "answer": "は",
+    "explanation": "「はさみ」は「は」から はじまります。"
+  },
+  {
+    "id": "prep-jp-070",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「つくえ」の はじめの もじは どれ？",
+    "choices": [
+      "け",
+      "に",
+      "つ",
+      "し"
+    ],
+    "answer": "つ",
+    "explanation": "「つくえ」は「つ」から はじまります。"
+  },
+  {
+    "id": "prep-jp-071",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「いす」の はじめの もじは どれ？",
+    "choices": [
+      "り",
+      "い",
+      "こ",
+      "え"
+    ],
+    "answer": "い",
+    "explanation": "「いす」は「い」から はじまります。"
+  },
+  {
+    "id": "prep-jp-072",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「りんご」の さいごの もじは どれ？",
+    "choices": [
+      "さ",
+      "ろ",
+      "こ",
+      "ご"
+    ],
+    "answer": "ご",
+    "explanation": "「りんご」の さいごは「ご」です。"
+  },
+  {
+    "id": "prep-jp-073",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「ばなな」の さいごの もじは どれ？",
+    "choices": [
+      "な",
+      "お",
+      "の",
+      "れ"
+    ],
+    "answer": "な",
+    "explanation": "「ばなな」の さいごは「な」です。"
+  },
+  {
+    "id": "prep-jp-074",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「みかん」の さいごの もじは どれ？",
+    "choices": [
+      "く",
+      "ん",
+      "た",
+      "て"
+    ],
+    "answer": "ん",
+    "explanation": "「みかん」の さいごは「ん」です。"
+  },
+  {
+    "id": "prep-jp-075",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「ぶどう」の さいごの もじは どれ？",
+    "choices": [
+      "え",
+      "れ",
+      "か",
+      "う"
+    ],
+    "answer": "う",
+    "explanation": "「ぶどう」の さいごは「う」です。"
+  },
+  {
+    "id": "prep-jp-076",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「いちご」の さいごの もじは どれ？",
+    "choices": [
+      "れ",
+      "か",
+      "ご",
+      "ね"
+    ],
+    "answer": "ご",
+    "explanation": "「いちご」の さいごは「ご」です。"
+  },
+  {
+    "id": "prep-jp-077",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「すいか」の さいごの もじは どれ？",
+    "choices": [
+      "ぬ",
+      "る",
+      "ゆ",
+      "か"
+    ],
+    "answer": "か",
+    "explanation": "「すいか」の さいごは「か」です。"
+  },
+  {
+    "id": "prep-jp-078",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「めろん」の さいごの もじは どれ？",
+    "choices": [
+      "ん",
+      "ま",
+      "ふ",
+      "う"
+    ],
+    "answer": "ん",
+    "explanation": "「めろん」の さいごは「ん」です。"
+  },
+  {
+    "id": "prep-jp-079",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「もも」の さいごの もじは どれ？",
+    "choices": [
+      "ん",
+      "そ",
+      "も",
+      "け"
+    ],
+    "answer": "も",
+    "explanation": "「もも」の さいごは「も」です。"
+  },
+  {
+    "id": "prep-jp-080",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「なし」の さいごの もじは どれ？",
+    "choices": [
+      "お",
+      "す",
+      "し",
+      "の"
+    ],
+    "answer": "し",
+    "explanation": "「なし」の さいごは「し」です。"
+  },
+  {
+    "id": "prep-jp-081",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「かき」の さいごの もじは どれ？",
+    "choices": [
+      "は",
+      "ふ",
+      "き",
+      "お"
+    ],
+    "answer": "き",
+    "explanation": "「かき」の さいごは「き」です。"
+  },
+  {
+    "id": "prep-jp-082",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「さかな」の さいごの もじは どれ？",
+    "choices": [
+      "な",
+      "よ",
+      "つ",
+      "え"
+    ],
+    "answer": "な",
+    "explanation": "「さかな」の さいごは「な」です。"
+  },
+  {
+    "id": "prep-jp-083",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「ねこ」の さいごの もじは どれ？",
+    "choices": [
+      "こ",
+      "せ",
+      "き",
+      "は"
+    ],
+    "answer": "こ",
+    "explanation": "「ねこ」の さいごは「こ」です。"
+  },
+  {
+    "id": "prep-jp-084",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「いぬ」の さいごの もじは どれ？",
+    "choices": [
+      "ぬ",
+      "き",
+      "せ",
+      "み"
+    ],
+    "answer": "ぬ",
+    "explanation": "「いぬ」の さいごは「ぬ」です。"
+  },
+  {
+    "id": "prep-jp-085",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「うさぎ」の さいごの もじは どれ？",
+    "choices": [
+      "み",
+      "し",
+      "ぎ",
+      "ろ"
+    ],
+    "answer": "ぎ",
+    "explanation": "「うさぎ」の さいごは「ぎ」です。"
+  },
+  {
+    "id": "prep-jp-086",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「ぱんだ」の さいごの もじは どれ？",
+    "choices": [
+      "あ",
+      "お",
+      "だ",
+      "よ"
+    ],
+    "answer": "だ",
+    "explanation": "「ぱんだ」の さいごは「だ」です。"
+  },
+  {
+    "id": "prep-jp-087",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「きりん」の さいごの もじは どれ？",
+    "choices": [
+      "た",
+      "に",
+      "る",
+      "ん"
+    ],
+    "answer": "ん",
+    "explanation": "「きりん」の さいごは「ん」です。"
+  },
+  {
+    "id": "prep-jp-088",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「ぞう」の さいごの もじは どれ？",
+    "choices": [
+      "う",
+      "さ",
+      "は",
+      "あ"
+    ],
+    "answer": "う",
+    "explanation": "「ぞう」の さいごは「う」です。"
+  },
+  {
+    "id": "prep-jp-089",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「らいおん」の さいごの もじは どれ？",
+    "choices": [
+      "こ",
+      "あ",
+      "た",
+      "ん"
+    ],
+    "answer": "ん",
+    "explanation": "「らいおん」の さいごは「ん」です。"
+  },
+  {
+    "id": "prep-jp-090",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「こあら」の さいごの もじは どれ？",
+    "choices": [
+      "む",
+      "け",
+      "ら",
+      "ほ"
+    ],
+    "answer": "ら",
+    "explanation": "「こあら」の さいごは「ら」です。"
+  },
+  {
+    "id": "prep-jp-091",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「たぬき」の さいごの もじは どれ？",
+    "choices": [
+      "れ",
+      "ぬ",
+      "め",
+      "き"
+    ],
+    "answer": "き",
+    "explanation": "「たぬき」の さいごは「き」です。"
+  },
+  {
+    "id": "prep-jp-092",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「えんぴつ」の さいごの もじは どれ？",
+    "choices": [
+      "つ",
+      "ま",
+      "く",
+      "い"
+    ],
+    "answer": "つ",
+    "explanation": "「えんぴつ」の さいごは「つ」です。"
+  },
+  {
+    "id": "prep-jp-093",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「のり」の さいごの もじは どれ？",
+    "choices": [
+      "つ",
+      "と",
+      "り",
+      "れ"
+    ],
+    "answer": "り",
+    "explanation": "「のり」の さいごは「り」です。"
+  },
+  {
+    "id": "prep-jp-094",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「はさみ」の さいごの もじは どれ？",
+    "choices": [
+      "な",
+      "し",
+      "ね",
+      "み"
+    ],
+    "answer": "み",
+    "explanation": "「はさみ」の さいごは「み」です。"
+  },
+  {
+    "id": "prep-jp-095",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「つくえ」の さいごの もじは どれ？",
+    "choices": [
+      "そ",
+      "え",
+      "こ",
+      "ね"
+    ],
+    "answer": "え",
+    "explanation": "「つくえ」の さいごは「え」です。"
+  },
+  {
+    "id": "prep-jp-096",
+    "subject": "japanese",
+    "unit": "もじ",
+    "type": "choice",
+    "question": "「いす」の さいごの もじは どれ？",
+    "choices": [
+      "れ",
+      "け",
+      "い",
+      "す"
+    ],
+    "answer": "す",
+    "explanation": "「いす」の さいごは「す」です。"
+  },
+  {
+    "id": "prep-jp-097",
+    "subject": "japanese",
+    "unit": "もじくらべ",
+    "type": "choice",
+    "question": "「あ」と「あ」は おなじ もじ？",
+    "choices": [
+      "おなじ",
+      "ちがう"
+    ],
+    "answer": "おなじ",
+    "explanation": "「あ」と「あ」は おなじ もじです。"
+  },
+  {
+    "id": "prep-jp-098",
+    "subject": "japanese",
+    "unit": "もじくらべ",
+    "type": "choice",
+    "question": "「き」と「さ」は おなじ もじ？",
+    "choices": [
+      "おなじ",
+      "ちがう"
+    ],
+    "answer": "ちがう",
+    "explanation": "「き」と「さ」は ちがう もじです。"
+  },
+  {
+    "id": "prep-jp-099",
+    "subject": "japanese",
+    "unit": "もじくらべ",
+    "type": "choice",
+    "question": "「ぬ」と「ぬ」は おなじ もじ？",
+    "choices": [
+      "おなじ",
+      "ちがう"
+    ],
+    "answer": "おなじ",
+    "explanation": "「ぬ」と「ぬ」は おなじ もじです。"
+  },
+  {
+    "id": "prep-jp-100",
+    "subject": "japanese",
+    "unit": "もじくらべ",
+    "type": "choice",
+    "question": "「め」と「ぬ」は おなじ もじ？",
+    "choices": [
+      "おなじ",
+      "ちがう"
+    ],
+    "answer": "ちがう",
+    "explanation": "「め」と「ぬ」は ちがう もじです。"
+  },
+  {
+    "id": "prep-jp-101",
+    "subject": "japanese",
+    "unit": "もじくらべ",
+    "type": "choice",
+    "question": "「わ」と「れ」は おなじ もじ？",
+    "choices": [
+      "おなじ",
+      "ちがう"
+    ],
+    "answer": "ちがう",
+    "explanation": "「わ」と「れ」は ちがう もじです。"
+  },
+  {
+    "id": "prep-jp-102",
+    "subject": "japanese",
+    "unit": "もじくらべ",
+    "type": "choice",
+    "question": "「ね」と「ね」は おなじ もじ？",
+    "choices": [
+      "おなじ",
+      "ちがう"
+    ],
+    "answer": "おなじ",
+    "explanation": "「ね」と「ね」は おなじ もじです。"
+  },
+  {
+    "id": "prep-jp-103",
+    "subject": "japanese",
+    "unit": "もじくらべ",
+    "type": "choice",
+    "question": "「る」と「ろ」は おなじ もじ？",
+    "choices": [
+      "おなじ",
+      "ちがう"
+    ],
+    "answer": "ちがう",
+    "explanation": "「る」と「ろ」は ちがう もじです。"
+  },
+  {
+    "id": "prep-jp-104",
+    "subject": "japanese",
+    "unit": "もじくらべ",
+    "type": "choice",
+    "question": "「は」と「ほ」は おなじ もじ？",
+    "choices": [
+      "おなじ",
+      "ちがう"
+    ],
+    "answer": "ちがう",
+    "explanation": "「は」と「ほ」は ちがう もじです。"
+  },
+  {
+    "id": "prep-jp-105",
+    "subject": "japanese",
+    "unit": "もじくらべ",
+    "type": "choice",
+    "question": "「ち」と「ち」は おなじ もじ？",
+    "choices": [
+      "おなじ",
+      "ちがう"
+    ],
+    "answer": "おなじ",
+    "explanation": "「ち」と「ち」は おなじ もじです。"
+  },
+  {
+    "id": "prep-jp-106",
+    "subject": "japanese",
+    "unit": "もじくらべ",
+    "type": "choice",
+    "question": "「そ」と「そ」は おなじ もじ？",
+    "choices": [
+      "おなじ",
+      "ちがう"
+    ],
+    "answer": "おなじ",
+    "explanation": "「そ」と「そ」は おなじ もじです。"
+  },
+  {
+    "id": "prep-jp-107",
+    "subject": "japanese",
+    "unit": "もじくらべ",
+    "type": "choice",
+    "question": "「シ」と「ツ」は おなじ もじ？",
+    "choices": [
+      "おなじ",
+      "ちがう"
+    ],
+    "answer": "ちがう",
+    "explanation": "「シ」と「ツ」は ちがう もじです。"
+  },
+  {
+    "id": "prep-jp-108",
+    "subject": "japanese",
+    "unit": "もじくらべ",
+    "type": "choice",
+    "question": "「ソ」と「ン」は おなじ もじ？",
+    "choices": [
+      "おなじ",
+      "ちがう"
+    ],
+    "answer": "ちがう",
+    "explanation": "「ソ」と「ン」は ちがう もじです。"
+  },
+  {
+    "id": "prep-jp-109",
+    "subject": "japanese",
+    "unit": "もじくらべ",
+    "type": "choice",
+    "question": "「カ」と「カ」は おなじ もじ？",
+    "choices": [
+      "おなじ",
+      "ちがう"
+    ],
+    "answer": "おなじ",
+    "explanation": "「カ」と「カ」は おなじ もじです。"
+  },
+  {
+    "id": "prep-jp-110",
+    "subject": "japanese",
+    "unit": "もじくらべ",
+    "type": "choice",
+    "question": "「ケ」と「ク」は おなじ もじ？",
+    "choices": [
+      "おなじ",
+      "ちがう"
+    ],
+    "answer": "ちがう",
+    "explanation": "「ケ」と「ク」は ちがう もじです。"
+  },
+  {
+    "id": "prep-jp-111",
+    "subject": "japanese",
+    "unit": "もじくらべ",
+    "type": "choice",
+    "question": "「リ」と「リ」は おなじ もじ？",
+    "choices": [
+      "おなじ",
+      "ちがう"
+    ],
+    "answer": "おなじ",
+    "explanation": "「リ」と「リ」は おなじ もじです。"
+  },
+  {
+    "id": "prep-jp-112",
+    "subject": "japanese",
+    "unit": "もじくらべ",
+    "type": "choice",
+    "question": "「あ」と「あ」は おなじ もじ？",
+    "choices": [
+      "おなじ",
+      "ちがう"
+    ],
+    "answer": "おなじ",
+    "explanation": "「あ」と「あ」は おなじ もじです。"
+  },
+  {
+    "id": "prep-jp-113",
+    "subject": "japanese",
+    "unit": "もじくらべ",
+    "type": "choice",
+    "question": "「き」と「さ」は おなじ もじ？",
+    "choices": [
+      "おなじ",
+      "ちがう"
+    ],
+    "answer": "ちがう",
+    "explanation": "「き」と「さ」は ちがう もじです。"
+  },
+  {
+    "id": "prep-jp-114",
+    "subject": "japanese",
+    "unit": "もじくらべ",
+    "type": "choice",
+    "question": "「ぬ」と「ぬ」は おなじ もじ？",
+    "choices": [
+      "おなじ",
+      "ちがう"
+    ],
+    "answer": "おなじ",
+    "explanation": "「ぬ」と「ぬ」は おなじ もじです。"
+  },
+  {
+    "id": "prep-jp-115",
+    "subject": "japanese",
+    "unit": "もじくらべ",
+    "type": "choice",
+    "question": "「め」と「ぬ」は おなじ もじ？",
+    "choices": [
+      "おなじ",
+      "ちがう"
+    ],
+    "answer": "ちがう",
+    "explanation": "「め」と「ぬ」は ちがう もじです。"
+  },
+  {
+    "id": "prep-jp-116",
+    "subject": "japanese",
+    "unit": "もじくらべ",
+    "type": "choice",
+    "question": "「わ」と「れ」は おなじ もじ？",
+    "choices": [
+      "おなじ",
+      "ちがう"
+    ],
+    "answer": "ちがう",
+    "explanation": "「わ」と「れ」は ちがう もじです。"
+  },
+  {
+    "id": "prep-jp-117",
+    "subject": "japanese",
+    "unit": "もじくらべ",
+    "type": "choice",
+    "question": "「ね」と「ね」は おなじ もじ？",
+    "choices": [
+      "おなじ",
+      "ちがう"
+    ],
+    "answer": "おなじ",
+    "explanation": "「ね」と「ね」は おなじ もじです。"
+  },
+  {
+    "id": "prep-jp-118",
+    "subject": "japanese",
+    "unit": "もじくらべ",
+    "type": "choice",
+    "question": "「る」と「ろ」は おなじ もじ？",
+    "choices": [
+      "おなじ",
+      "ちがう"
+    ],
+    "answer": "ちがう",
+    "explanation": "「る」と「ろ」は ちがう もじです。"
+  },
+  {
+    "id": "prep-jp-119",
+    "subject": "japanese",
+    "unit": "もじくらべ",
+    "type": "choice",
+    "question": "「は」と「ほ」は おなじ もじ？",
+    "choices": [
+      "おなじ",
+      "ちがう"
+    ],
+    "answer": "ちがう",
+    "explanation": "「は」と「ほ」は ちがう もじです。"
+  },
+  {
+    "id": "prep-jp-120",
+    "subject": "japanese",
+    "unit": "もじくらべ",
+    "type": "choice",
+    "question": "「ち」と「ち」は おなじ もじ？",
+    "choices": [
+      "おなじ",
+      "ちがう"
+    ],
+    "answer": "おなじ",
+    "explanation": "「ち」と「ち」は おなじ もじです。"
+  },
+  {
+    "id": "prep-jp-121",
+    "subject": "japanese",
+    "unit": "もじくらべ",
+    "type": "choice",
+    "question": "「そ」と「そ」は おなじ もじ？",
+    "choices": [
+      "おなじ",
+      "ちがう"
+    ],
+    "answer": "おなじ",
+    "explanation": "「そ」と「そ」は おなじ もじです。"
+  },
+  {
+    "id": "prep-jp-122",
+    "subject": "japanese",
+    "unit": "もじくらべ",
+    "type": "choice",
+    "question": "「シ」と「ツ」は おなじ もじ？",
+    "choices": [
+      "おなじ",
+      "ちがう"
+    ],
+    "answer": "ちがう",
+    "explanation": "「シ」と「ツ」は ちがう もじです。"
+  },
+  {
+    "id": "prep-jp-123",
+    "subject": "japanese",
+    "unit": "もじくらべ",
+    "type": "choice",
+    "question": "「ソ」と「ン」は おなじ もじ？",
+    "choices": [
+      "おなじ",
+      "ちがう"
+    ],
+    "answer": "ちがう",
+    "explanation": "「ソ」と「ン」は ちがう もじです。"
+  },
+  {
+    "id": "prep-jp-124",
+    "subject": "japanese",
+    "unit": "もじくらべ",
+    "type": "choice",
+    "question": "「カ」と「カ」は おなじ もじ？",
+    "choices": [
+      "おなじ",
+      "ちがう"
+    ],
+    "answer": "おなじ",
+    "explanation": "「カ」と「カ」は おなじ もじです。"
+  },
+  {
+    "id": "prep-jp-125",
+    "subject": "japanese",
+    "unit": "もじくらべ",
+    "type": "choice",
+    "question": "「ケ」と「ク」は おなじ もじ？",
+    "choices": [
+      "おなじ",
+      "ちがう"
+    ],
+    "answer": "ちがう",
+    "explanation": "「ケ」と「ク」は ちがう もじです。"
+  },
+  {
+    "id": "prep-jp-126",
+    "subject": "japanese",
+    "unit": "もじくらべ",
+    "type": "choice",
+    "question": "「リ」と「リ」は おなじ もじ？",
+    "choices": [
+      "おなじ",
+      "ちがう"
+    ],
+    "answer": "おなじ",
+    "explanation": "「リ」と「リ」は おなじ もじです。"
+  },
+  {
+    "id": "prep-jp-127",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "🍨 アイス。ただしい カタカナを えらんでね。",
+    "choices": [
+      "トマト",
+      "アイス",
+      "スプーン",
+      "ノート"
+    ],
+    "answer": "アイス",
+    "explanation": "「アイス」と かきます。"
+  },
+  {
+    "id": "prep-jp-128",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "🦑 イカ。ただしい カタカナを えらんでね。",
+    "choices": [
+      "イカ",
+      "ネクタイ",
+      "テーブル",
+      "ソファ"
+    ],
+    "answer": "イカ",
+    "explanation": "「イカ」と かきます。"
+  },
+  {
+    "id": "prep-jp-129",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "🐰 ウサギ。ただしい カタカナを えらんでね。",
+    "choices": [
+      "ハンカチ",
+      "ケーキ",
+      "ウサギ",
+      "ニュース"
+    ],
+    "answer": "ウサギ",
+    "explanation": "「ウサギ」と かきます。"
+  },
+  {
+    "id": "prep-jp-130",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "🧑‍🍳 エプロン。ただしい カタカナを えらんでね。",
+    "choices": [
+      "スプーン",
+      "エプロン",
+      "イカ",
+      "ウサギ"
+    ],
+    "answer": "エプロン",
+    "explanation": "「エプロン」と かきます。"
+  },
+  {
+    "id": "prep-jp-131",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "🍊 オレンジ。ただしい カタカナを えらんでね。",
+    "choices": [
+      "オレンジ",
+      "イカ",
+      "セーター",
+      "ハンカチ"
+    ],
+    "answer": "オレンジ",
+    "explanation": "「オレンジ」と かきます。"
+  },
+  {
+    "id": "prep-jp-132",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "📷 カメラ。ただしい カタカナを えらんでね。",
+    "choices": [
+      "ハンカチ",
+      "ウサギ",
+      "ノート",
+      "カメラ"
+    ],
+    "answer": "カメラ",
+    "explanation": "「カメラ」と かきます。"
+  },
+  {
+    "id": "prep-jp-133",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "🥝 キウイ。ただしい カタカナを えらんでね。",
+    "choices": [
+      "アイス",
+      "ツナ",
+      "カメラ",
+      "キウイ"
+    ],
+    "answer": "キウイ",
+    "explanation": "「キウイ」と かきます。"
+  },
+  {
+    "id": "prep-jp-134",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "🖍️ クレヨン。ただしい カタカナを えらんでね。",
+    "choices": [
+      "ナイフ",
+      "ソファ",
+      "クレヨン",
+      "ニュース"
+    ],
+    "answer": "クレヨン",
+    "explanation": "「クレヨン」と かきます。"
+  },
+  {
+    "id": "prep-jp-135",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "🍰 ケーキ。ただしい カタカナを えらんでね。",
+    "choices": [
+      "サラダ",
+      "アイス",
+      "カメラ",
+      "ケーキ"
+    ],
+    "answer": "ケーキ",
+    "explanation": "「ケーキ」と かきます。"
+  },
+  {
+    "id": "prep-jp-136",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "🥛 コップ。ただしい カタカナを えらんでね。",
+    "choices": [
+      "カメラ",
+      "エプロン",
+      "コップ",
+      "テーブル"
+    ],
+    "answer": "コップ",
+    "explanation": "「コップ」と かきます。"
+  },
+  {
+    "id": "prep-jp-137",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "🥗 サラダ。ただしい カタカナを えらんでね。",
+    "choices": [
+      "カメラ",
+      "ツナ",
+      "サラダ",
+      "ネクタイ"
+    ],
+    "answer": "サラダ",
+    "explanation": "「サラダ」と かきます。"
+  },
+  {
+    "id": "prep-jp-138",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "⭐ シール。ただしい カタカナを えらんでね。",
+    "choices": [
+      "テーブル",
+      "コップ",
+      "シール",
+      "タオル"
+    ],
+    "answer": "シール",
+    "explanation": "「シール」と かきます。"
+  },
+  {
+    "id": "prep-jp-139",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "🥄 スプーン。ただしい カタカナを えらんでね。",
+    "choices": [
+      "シール",
+      "スプーン",
+      "キウイ",
+      "ツナ"
+    ],
+    "answer": "スプーン",
+    "explanation": "「スプーン」と かきます。"
+  },
+  {
+    "id": "prep-jp-140",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "🧥 セーター。ただしい カタカナを えらんでね。",
+    "choices": [
+      "ナイフ",
+      "シール",
+      "セーター",
+      "アイス"
+    ],
+    "answer": "セーター",
+    "explanation": "「セーター」と かきます。"
+  },
+  {
+    "id": "prep-jp-141",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "🛋️ ソファ。ただしい カタカナを えらんでね。",
+    "choices": [
+      "アイス",
+      "ソファ",
+      "キウイ",
+      "オレンジ"
+    ],
+    "answer": "ソファ",
+    "explanation": "「ソファ」と かきます。"
+  },
+  {
+    "id": "prep-jp-142",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "🧻 タオル。ただしい カタカナを えらんでね。",
+    "choices": [
+      "タオル",
+      "ニュース",
+      "アイス",
+      "クレヨン"
+    ],
+    "answer": "タオル",
+    "explanation": "「タオル」と かきます。"
+  },
+  {
+    "id": "prep-jp-143",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "🧀 チーズ。ただしい カタカナを えらんでね。",
+    "choices": [
+      "シール",
+      "チーズ",
+      "コップ",
+      "サラダ"
+    ],
+    "answer": "チーズ",
+    "explanation": "「チーズ」と かきます。"
+  },
+  {
+    "id": "prep-jp-144",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "🐟 ツナ。ただしい カタカナを えらんでね。",
+    "choices": [
+      "ネクタイ",
+      "セーター",
+      "キウイ",
+      "ツナ"
+    ],
+    "answer": "ツナ",
+    "explanation": "「ツナ」と かきます。"
+  },
+  {
+    "id": "prep-jp-145",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "🪑 テーブル。ただしい カタカナを えらんでね。",
+    "choices": [
+      "テーブル",
+      "クレヨン",
+      "シール",
+      "ケーキ"
+    ],
+    "answer": "テーブル",
+    "explanation": "「テーブル」と かきます。"
+  },
+  {
+    "id": "prep-jp-146",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "🍅 トマト。ただしい カタカナを えらんでね。",
+    "choices": [
+      "ツナ",
+      "トマト",
+      "コップ",
+      "ネクタイ"
+    ],
+    "answer": "トマト",
+    "explanation": "「トマト」と かきます。"
+  },
+  {
+    "id": "prep-jp-147",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "🔪 ナイフ。ただしい カタカナを えらんでね。",
+    "choices": [
+      "カメラ",
+      "テーブル",
+      "キウイ",
+      "ナイフ"
+    ],
+    "answer": "ナイフ",
+    "explanation": "「ナイフ」と かきます。"
+  },
+  {
+    "id": "prep-jp-148",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "📺 ニュース。ただしい カタカナを えらんでね。",
+    "choices": [
+      "ニュース",
+      "ケーキ",
+      "カメラ",
+      "クレヨン"
+    ],
+    "answer": "ニュース",
+    "explanation": "「ニュース」と かきます。"
+  },
+  {
+    "id": "prep-jp-149",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "👔 ネクタイ。ただしい カタカナを えらんでね。",
+    "choices": [
+      "チーズ",
+      "ウサギ",
+      "イカ",
+      "ネクタイ"
+    ],
+    "answer": "ネクタイ",
+    "explanation": "「ネクタイ」と かきます。"
+  },
+  {
+    "id": "prep-jp-150",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "📓 ノート。ただしい カタカナを えらんでね。",
+    "choices": [
+      "セーター",
+      "ハンカチ",
+      "ノート",
+      "ネクタイ"
+    ],
+    "answer": "ノート",
+    "explanation": "「ノート」と かきます。"
+  },
+  {
+    "id": "prep-jp-151",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "🧣 ハンカチ。ただしい カタカナを えらんでね。",
+    "choices": [
+      "イカ",
+      "トマト",
+      "ハンカチ",
+      "キウイ"
+    ],
+    "answer": "ハンカチ",
+    "explanation": "「ハンカチ」と かきます。"
+  },
+  {
+    "id": "prep-jp-152",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "「アイス」の はじめの もじは どれ？",
+    "choices": [
+      "ア",
+      "ソ",
+      "チ",
+      "シ"
+    ],
+    "answer": "ア",
+    "explanation": "「アイス」は「ア」から はじまります。"
+  },
+  {
+    "id": "prep-jp-153",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "「イカ」の はじめの もじは どれ？",
+    "choices": [
+      "イ",
+      "ニ",
+      "シ",
+      "ネ"
+    ],
+    "answer": "イ",
+    "explanation": "「イカ」は「イ」から はじまります。"
+  },
+  {
+    "id": "prep-jp-154",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "「ウサギ」の はじめの もじは どれ？",
+    "choices": [
+      "ウ",
+      "ク",
+      "フ",
+      "コ"
+    ],
+    "answer": "ウ",
+    "explanation": "「ウサギ」は「ウ」から はじまります。"
+  },
+  {
+    "id": "prep-jp-155",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "「エプロン」の はじめの もじは どれ？",
+    "choices": [
+      "ノ",
+      "ス",
+      "ハ",
+      "エ"
+    ],
+    "answer": "エ",
+    "explanation": "「エプロン」は「エ」から はじまります。"
+  },
+  {
+    "id": "prep-jp-156",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "「オレンジ」の はじめの もじは どれ？",
+    "choices": [
+      "ナ",
+      "イ",
+      "オ",
+      "ミ"
+    ],
+    "answer": "オ",
+    "explanation": "「オレンジ」は「オ」から はじまります。"
+  },
+  {
+    "id": "prep-jp-157",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "「カメラ」の はじめの もじは どれ？",
+    "choices": [
+      "ラ",
+      "カ",
+      "ニ",
+      "ノ"
+    ],
+    "answer": "カ",
+    "explanation": "「カメラ」は「カ」から はじまります。"
+  },
+  {
+    "id": "prep-jp-158",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "「キウイ」の はじめの もじは どれ？",
+    "choices": [
+      "ア",
+      "セ",
+      "ラ",
+      "キ"
+    ],
+    "answer": "キ",
+    "explanation": "「キウイ」は「キ」から はじまります。"
+  },
+  {
+    "id": "prep-jp-159",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "「クレヨン」の はじめの もじは どれ？",
+    "choices": [
+      "ノ",
+      "ク",
+      "ナ",
+      "テ"
+    ],
+    "answer": "ク",
+    "explanation": "「クレヨン」は「ク」から はじまります。"
+  },
+  {
+    "id": "prep-jp-160",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "「ケーキ」の はじめの もじは どれ？",
+    "choices": [
+      "ミ",
+      "マ",
+      "ケ",
+      "テ"
+    ],
+    "answer": "ケ",
+    "explanation": "「ケーキ」は「ケ」から はじまります。"
+  },
+  {
+    "id": "prep-jp-161",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "「コップ」の はじめの もじは どれ？",
+    "choices": [
+      "ホ",
+      "テ",
+      "コ",
+      "ケ"
+    ],
+    "answer": "コ",
+    "explanation": "「コップ」は「コ」から はじまります。"
+  },
+  {
+    "id": "prep-jp-162",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "「サラダ」の はじめの もじは どれ？",
+    "choices": [
+      "サ",
+      "メ",
+      "ツ",
+      "ナ"
+    ],
+    "answer": "サ",
+    "explanation": "「サラダ」は「サ」から はじまります。"
+  },
+  {
+    "id": "prep-jp-163",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "「シール」の はじめの もじは どれ？",
+    "choices": [
+      "シ",
+      "ホ",
+      "ル",
+      "オ"
+    ],
+    "answer": "シ",
+    "explanation": "「シール」は「シ」から はじまります。"
+  },
+  {
+    "id": "prep-jp-164",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "「スプーン」の はじめの もじは どれ？",
+    "choices": [
+      "ノ",
+      "ス",
+      "タ",
+      "リ"
+    ],
+    "answer": "ス",
+    "explanation": "「スプーン」は「ス」から はじまります。"
+  },
+  {
+    "id": "prep-jp-165",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "「セーター」の はじめの もじは どれ？",
+    "choices": [
+      "ニ",
+      "ム",
+      "セ",
+      "イ"
+    ],
+    "answer": "セ",
+    "explanation": "「セーター」は「セ」から はじまります。"
+  },
+  {
+    "id": "prep-jp-166",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "「ソファ」の はじめの もじは どれ？",
+    "choices": [
+      "ウ",
+      "ヒ",
+      "ソ",
+      "ハ"
+    ],
+    "answer": "ソ",
+    "explanation": "「ソファ」は「ソ」から はじまります。"
+  },
+  {
+    "id": "prep-jp-167",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "「タオル」の はじめの もじは どれ？",
+    "choices": [
+      "ソ",
+      "イ",
+      "ラ",
+      "タ"
+    ],
+    "answer": "タ",
+    "explanation": "「タオル」は「タ」から はじまります。"
+  },
+  {
+    "id": "prep-jp-168",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "「チーズ」の はじめの もじは どれ？",
+    "choices": [
+      "チ",
+      "オ",
+      "キ",
+      "ノ"
+    ],
+    "answer": "チ",
+    "explanation": "「チーズ」は「チ」から はじまります。"
+  },
+  {
+    "id": "prep-jp-169",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "「ツナ」の はじめの もじは どれ？",
+    "choices": [
+      "ナ",
+      "モ",
+      "コ",
+      "ツ"
+    ],
+    "answer": "ツ",
+    "explanation": "「ツナ」は「ツ」から はじまります。"
+  },
+  {
+    "id": "prep-jp-170",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "「テーブル」の はじめの もじは どれ？",
+    "choices": [
+      "マ",
+      "テ",
+      "ケ",
+      "サ"
+    ],
+    "answer": "テ",
+    "explanation": "「テーブル」は「テ」から はじまります。"
+  },
+  {
+    "id": "prep-jp-171",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "「トマト」の はじめの もじは どれ？",
+    "choices": [
+      "ウ",
+      "キ",
+      "モ",
+      "ト"
+    ],
+    "answer": "ト",
+    "explanation": "「トマト」は「ト」から はじまります。"
+  },
+  {
+    "id": "prep-jp-172",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "「ナイフ」の はじめの もじは どれ？",
+    "choices": [
+      "ナ",
+      "シ",
+      "カ",
+      "ウ"
+    ],
+    "answer": "ナ",
+    "explanation": "「ナイフ」は「ナ」から はじまります。"
+  },
+  {
+    "id": "prep-jp-173",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "「ニュース」の はじめの もじは どれ？",
+    "choices": [
+      "ヘ",
+      "ニ",
+      "テ",
+      "レ"
+    ],
+    "answer": "ニ",
+    "explanation": "「ニュース」は「ニ」から はじまります。"
+  },
+  {
+    "id": "prep-jp-174",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "「ネクタイ」の はじめの もじは どれ？",
+    "choices": [
+      "ホ",
+      "ネ",
+      "ノ",
+      "エ"
+    ],
+    "answer": "ネ",
+    "explanation": "「ネクタイ」は「ネ」から はじまります。"
+  },
+  {
+    "id": "prep-jp-175",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "「ノート」の はじめの もじは どれ？",
+    "choices": [
+      "ネ",
+      "タ",
+      "ノ",
+      "ヌ"
+    ],
+    "answer": "ノ",
+    "explanation": "「ノート」は「ノ」から はじまります。"
+  },
+  {
+    "id": "prep-jp-176",
+    "subject": "japanese",
+    "unit": "カタカナ",
+    "type": "choice",
+    "question": "「ハンカチ」の はじめの もじは どれ？",
+    "choices": [
+      "ハ",
+      "サ",
+      "シ",
+      "キ"
+    ],
+    "answer": "ハ",
+    "explanation": "「ハンカチ」は「ハ」から はじまります。"
+  },
+  {
+    "id": "prep-jp-177",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「りんご」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "りんご",
+      "めろん",
+      "ごりら",
+      "すいか"
+    ],
+    "answer": "ごりら",
+    "explanation": "「りんご」の さいごは「ご」。だから「ごりら」につながります。"
+  },
+  {
+    "id": "prep-jp-178",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「ごりら」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "りす",
+      "おに",
+      "らっぱ",
+      "のり"
+    ],
+    "answer": "らっぱ",
+    "explanation": "「ごりら」の さいごは「ら」。だから「らっぱ」につながります。"
+  },
+  {
+    "id": "prep-jp-179",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「らっぱ」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "ごりら",
+      "おに",
+      "りんご",
+      "ぱんだ"
+    ],
+    "answer": "ぱんだ",
+    "explanation": "「らっぱ」の さいごは「ぱ」。だから「ぱんだ」につながります。"
+  },
+  {
+    "id": "prep-jp-180",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「ぱんだ」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "らっぱ",
+      "ぱんだ",
+      "りす",
+      "だるま"
+    ],
+    "answer": "だるま",
+    "explanation": "「ぱんだ」の さいごは「だ」。だから「だるま」につながります。"
+  },
+  {
+    "id": "prep-jp-181",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「だるま」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "らいおん",
+      "ぱんだ",
+      "まくら",
+      "りんご"
+    ],
+    "answer": "まくら",
+    "explanation": "「だるま」の さいごは「ま」。だから「まくら」につながります。"
+  },
+  {
+    "id": "prep-jp-182",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「まくら」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "りぼん",
+      "らいおん",
+      "ごりら",
+      "ぱんだ"
+    ],
+    "answer": "らいおん",
+    "explanation": "「まくら」の さいごは「ら」。だから「らいおん」につながります。"
+  },
+  {
+    "id": "prep-jp-183",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「おに」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "ごりら",
+      "まくら",
+      "にわとり",
+      "りす"
+    ],
+    "answer": "にわとり",
+    "explanation": "「おに」の さいごは「に」。だから「にわとり」につながります。"
+  },
+  {
+    "id": "prep-jp-184",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「にわとり」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "すいか",
+      "らっぱ",
+      "ぱんだ",
+      "りす"
+    ],
+    "answer": "りす",
+    "explanation": "「にわとり」の さいごは「り」。だから「りす」につながります。"
+  },
+  {
+    "id": "prep-jp-185",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「りす」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "らっぱ",
+      "かめ",
+      "おに",
+      "すいか"
+    ],
+    "answer": "すいか",
+    "explanation": "「りす」の さいごは「す」。だから「すいか」につながります。"
+  },
+  {
+    "id": "prep-jp-186",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「すいか」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "りんご",
+      "りす",
+      "かめ",
+      "らっぱ"
+    ],
+    "answer": "かめ",
+    "explanation": "「すいか」の さいごは「か」。だから「かめ」につながります。"
+  },
+  {
+    "id": "prep-jp-187",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「かめ」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "めろん",
+      "おに",
+      "りぼん",
+      "のり"
+    ],
+    "answer": "めろん",
+    "explanation": "「かめ」の さいごは「め」。だから「めろん」につながります。"
+  },
+  {
+    "id": "prep-jp-188",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「めろん」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "のり",
+      "だるま",
+      "すいか",
+      "らっぱ"
+    ],
+    "answer": "のり",
+    "explanation": "「めろん」の さいごは「ん」。だから「のり」につながります。"
+  },
+  {
+    "id": "prep-jp-189",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「のり」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "りぼん",
+      "にわとり",
+      "かめ",
+      "らいおん"
+    ],
+    "answer": "りぼん",
+    "explanation": "「のり」の さいごは「り」。だから「りぼん」につながります。"
+  },
+  {
+    "id": "prep-jp-190",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「りんご」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "おに",
+      "ごりら",
+      "にわとり",
+      "りぼん"
+    ],
+    "answer": "ごりら",
+    "explanation": "「りんご」の さいごは「ご」。だから「ごりら」につながります。"
+  },
+  {
+    "id": "prep-jp-191",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「ごりら」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "りんご",
+      "すいか",
+      "のり",
+      "らっぱ"
+    ],
+    "answer": "らっぱ",
+    "explanation": "「ごりら」の さいごは「ら」。だから「らっぱ」につながります。"
+  },
+  {
+    "id": "prep-jp-192",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「らっぱ」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "ぱんだ",
+      "のり",
+      "ごりら",
+      "だるま"
+    ],
+    "answer": "ぱんだ",
+    "explanation": "「らっぱ」の さいごは「ぱ」。だから「ぱんだ」につながります。"
+  },
+  {
+    "id": "prep-jp-193",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「ぱんだ」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "だるま",
+      "りす",
+      "のり",
+      "ぱんだ"
+    ],
+    "answer": "だるま",
+    "explanation": "「ぱんだ」の さいごは「だ」。だから「だるま」につながります。"
+  },
+  {
+    "id": "prep-jp-194",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「だるま」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "まくら",
+      "めろん",
+      "にわとり",
+      "らっぱ"
+    ],
+    "answer": "まくら",
+    "explanation": "「だるま」の さいごは「ま」。だから「まくら」につながります。"
+  },
+  {
+    "id": "prep-jp-195",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「まくら」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "めろん",
+      "まくら",
+      "かめ",
+      "らいおん"
+    ],
+    "answer": "らいおん",
+    "explanation": "「まくら」の さいごは「ら」。だから「らいおん」につながります。"
+  },
+  {
+    "id": "prep-jp-196",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「おに」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "まくら",
+      "りんご",
+      "にわとり",
+      "りぼん"
+    ],
+    "answer": "にわとり",
+    "explanation": "「おに」の さいごは「に」。だから「にわとり」につながります。"
+  },
+  {
+    "id": "prep-jp-197",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「にわとり」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "りす",
+      "めろん",
+      "らっぱ",
+      "おに"
+    ],
+    "answer": "りす",
+    "explanation": "「にわとり」の さいごは「り」。だから「りす」につながります。"
+  },
+  {
+    "id": "prep-jp-198",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「りす」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "だるま",
+      "のり",
+      "すいか",
+      "らいおん"
+    ],
+    "answer": "すいか",
+    "explanation": "「りす」の さいごは「す」。だから「すいか」につながります。"
+  },
+  {
+    "id": "prep-jp-199",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「すいか」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "らいおん",
+      "めろん",
+      "かめ",
+      "りんご"
+    ],
+    "answer": "かめ",
+    "explanation": "「すいか」の さいごは「か」。だから「かめ」につながります。"
+  },
+  {
+    "id": "prep-jp-200",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「かめ」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "りぼん",
+      "ぱんだ",
+      "おに",
+      "めろん"
+    ],
+    "answer": "めろん",
+    "explanation": "「かめ」の さいごは「め」。だから「めろん」につながります。"
+  },
+  {
+    "id": "prep-jp-201",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「めろん」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "すいか",
+      "かめ",
+      "らいおん",
+      "のり"
+    ],
+    "answer": "のり",
+    "explanation": "「めろん」の さいごは「ん」。だから「のり」につながります。"
+  },
+  {
+    "id": "prep-jp-202",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「のり」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "らいおん",
+      "にわとり",
+      "りぼん",
+      "すいか"
+    ],
+    "answer": "りぼん",
+    "explanation": "「のり」の さいごは「り」。だから「りぼん」につながります。"
+  },
+  {
+    "id": "prep-jp-203",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「りんご」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "まくら",
+      "すいか",
+      "おに",
+      "ごりら"
+    ],
+    "answer": "ごりら",
+    "explanation": "「りんご」の さいごは「ご」。だから「ごりら」につながります。"
+  },
+  {
+    "id": "prep-jp-204",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「ごりら」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "ごりら",
+      "にわとり",
+      "りす",
+      "らっぱ"
+    ],
+    "answer": "らっぱ",
+    "explanation": "「ごりら」の さいごは「ら」。だから「らっぱ」につながります。"
+  },
+  {
+    "id": "prep-jp-205",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「らっぱ」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "りんご",
+      "ぱんだ",
+      "らいおん",
+      "りぼん"
+    ],
+    "answer": "ぱんだ",
+    "explanation": "「らっぱ」の さいごは「ぱ」。だから「ぱんだ」につながります。"
+  },
+  {
+    "id": "prep-jp-206",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「ぱんだ」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "だるま",
+      "おに",
+      "かめ",
+      "めろん"
+    ],
+    "answer": "だるま",
+    "explanation": "「ぱんだ」の さいごは「だ」。だから「だるま」につながります。"
+  },
+  {
+    "id": "prep-jp-207",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「だるま」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "すいか",
+      "らっぱ",
+      "めろん",
+      "まくら"
+    ],
+    "answer": "まくら",
+    "explanation": "「だるま」の さいごは「ま」。だから「まくら」につながります。"
+  },
+  {
+    "id": "prep-jp-208",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「まくら」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "のり",
+      "にわとり",
+      "らいおん",
+      "おに"
+    ],
+    "answer": "らいおん",
+    "explanation": "「まくら」の さいごは「ら」。だから「らいおん」につながります。"
+  },
+  {
+    "id": "prep-jp-209",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「おに」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "のり",
+      "まくら",
+      "かめ",
+      "にわとり"
+    ],
+    "answer": "にわとり",
+    "explanation": "「おに」の さいごは「に」。だから「にわとり」につながります。"
+  },
+  {
+    "id": "prep-jp-210",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「にわとり」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "ぱんだ",
+      "おに",
+      "ごりら",
+      "りす"
+    ],
+    "answer": "りす",
+    "explanation": "「にわとり」の さいごは「り」。だから「りす」につながります。"
+  },
+  {
+    "id": "prep-jp-211",
+    "subject": "japanese",
+    "unit": "しりとり",
+    "type": "choice",
+    "question": "「りす」の つぎに つながる ことばは どれ？",
+    "choices": [
+      "らいおん",
+      "りぼん",
+      "すいか",
+      "ごりら"
+    ],
+    "answer": "すいか",
+    "explanation": "「りす」の さいごは「す」。だから「すいか」につながります。"
+  },
+  {
+    "id": "prep-jp-212",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「くだもの」の なかまは どれ？",
+    "choices": [
+      "のり",
+      "にんじん",
+      "ふね",
+      "ぶどう"
+    ],
+    "answer": "ぶどう",
+    "explanation": "「ぶどう」は くだものの なかまです。"
+  },
+  {
+    "id": "prep-jp-213",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「どうぶつ」の なかまは どれ？",
+    "choices": [
+      "はな",
+      "くれよん",
+      "いぬ",
+      "みどり"
+    ],
+    "answer": "いぬ",
+    "explanation": "「いぬ」は どうぶつの なかまです。"
+  },
+  {
+    "id": "prep-jp-214",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「のりもの」の なかまは どれ？",
+    "choices": [
+      "にんじん",
+      "め",
+      "いぬ",
+      "ふね"
+    ],
+    "answer": "ふね",
+    "explanation": "「ふね」は のりものの なかまです。"
+  },
+  {
+    "id": "prep-jp-215",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「ぶんぼうぐ」の なかまは どれ？",
+    "choices": [
+      "きいろ",
+      "つくえ",
+      "でんしゃ",
+      "のり"
+    ],
+    "answer": "のり",
+    "explanation": "「のり」は ぶんぼうぐの なかまです。"
+  },
+  {
+    "id": "prep-jp-216",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「やさい」の なかまは どれ？",
+    "choices": [
+      "とまと",
+      "きいろ",
+      "はさみ",
+      "きりん"
+    ],
+    "answer": "とまと",
+    "explanation": "「とまと」は やさいの なかまです。"
+  },
+  {
+    "id": "prep-jp-217",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「いろ」の なかまは どれ？",
+    "choices": [
+      "むらさき",
+      "みかん",
+      "きりん",
+      "のり"
+    ],
+    "answer": "むらさき",
+    "explanation": "「むらさき」は いろの なかまです。"
+  },
+  {
+    "id": "prep-jp-218",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「からだ」の なかまは どれ？",
+    "choices": [
+      "うさぎ",
+      "あし",
+      "みどり",
+      "なす"
+    ],
+    "answer": "あし",
+    "explanation": "「あし」は からだの なかまです。"
+  },
+  {
+    "id": "prep-jp-219",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「うちにあるもの」の なかまは どれ？",
+    "choices": [
+      "あお",
+      "ふとん",
+      "のり",
+      "ばす"
+    ],
+    "answer": "ふとん",
+    "explanation": "「ふとん」は うちにあるものの なかまです。"
+  },
+  {
+    "id": "prep-jp-220",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「くだもの」の なかまは どれ？",
+    "choices": [
+      "つくえ",
+      "くれよん",
+      "ねこ",
+      "ぶどう"
+    ],
+    "answer": "ぶどう",
+    "explanation": "「ぶどう」は くだものの なかまです。"
+  },
+  {
+    "id": "prep-jp-221",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「どうぶつ」の なかまは どれ？",
+    "choices": [
+      "ふね",
+      "ぶどう",
+      "ぞう",
+      "はな"
+    ],
+    "answer": "ぞう",
+    "explanation": "「ぞう」は どうぶつの なかまです。"
+  },
+  {
+    "id": "prep-jp-222",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「のりもの」の なかまは どれ？",
+    "choices": [
+      "でんしゃ",
+      "め",
+      "はさみ",
+      "きゃべつ"
+    ],
+    "answer": "でんしゃ",
+    "explanation": "「でんしゃ」は のりものの なかまです。"
+  },
+  {
+    "id": "prep-jp-223",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「ぶんぼうぐ」の なかまは どれ？",
+    "choices": [
+      "ぶどう",
+      "はさみ",
+      "め",
+      "あお"
+    ],
+    "answer": "はさみ",
+    "explanation": "「はさみ」は ぶんぼうぐの なかまです。"
+  },
+  {
+    "id": "prep-jp-224",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「やさい」の なかまは どれ？",
+    "choices": [
+      "つくえ",
+      "きりん",
+      "のり",
+      "なす"
+    ],
+    "answer": "なす",
+    "explanation": "「なす」は やさいの なかまです。"
+  },
+  {
+    "id": "prep-jp-225",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「いろ」の なかまは どれ？",
+    "choices": [
+      "みどり",
+      "でんしゃ",
+      "てれび",
+      "ばなな"
+    ],
+    "answer": "みどり",
+    "explanation": "「みどり」は いろの なかまです。"
+  },
+  {
+    "id": "prep-jp-226",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「からだ」の なかまは どれ？",
+    "choices": [
+      "いす",
+      "あし",
+      "あか",
+      "きりん"
+    ],
+    "answer": "あし",
+    "explanation": "「あし」は からだの なかまです。"
+  },
+  {
+    "id": "prep-jp-227",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「うちにあるもの」の なかまは どれ？",
+    "choices": [
+      "ひこうき",
+      "むらさき",
+      "てれび",
+      "いちご"
+    ],
+    "answer": "てれび",
+    "explanation": "「てれび」は うちにあるものの なかまです。"
+  },
+  {
+    "id": "prep-jp-228",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「くだもの」の なかまは どれ？",
+    "choices": [
+      "ねこ",
+      "くるま",
+      "みかん",
+      "いす"
+    ],
+    "answer": "みかん",
+    "explanation": "「みかん」は くだものの なかまです。"
+  },
+  {
+    "id": "prep-jp-229",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「どうぶつ」の なかまは どれ？",
+    "choices": [
+      "れいぞうこ",
+      "きいろ",
+      "きりん",
+      "にんじん"
+    ],
+    "answer": "きりん",
+    "explanation": "「きりん」は どうぶつの なかまです。"
+  },
+  {
+    "id": "prep-jp-230",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「のりもの」の なかまは どれ？",
+    "choices": [
+      "みみ",
+      "ひこうき",
+      "きりん",
+      "いちご"
+    ],
+    "answer": "ひこうき",
+    "explanation": "「ひこうき」は のりものの なかまです。"
+  },
+  {
+    "id": "prep-jp-231",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「ぶんぼうぐ」の なかまは どれ？",
+    "choices": [
+      "けしごむ",
+      "て",
+      "きりん",
+      "でんしゃ"
+    ],
+    "answer": "けしごむ",
+    "explanation": "「けしごむ」は ぶんぼうぐの なかまです。"
+  },
+  {
+    "id": "prep-jp-232",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「やさい」の なかまは どれ？",
+    "choices": [
+      "けしごむ",
+      "ふね",
+      "きゅうり",
+      "はな"
+    ],
+    "answer": "きゅうり",
+    "explanation": "「きゅうり」は やさいの なかまです。"
+  },
+  {
+    "id": "prep-jp-233",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「いろ」の なかまは どれ？",
+    "choices": [
+      "あお",
+      "てれび",
+      "なす",
+      "みかん"
+    ],
+    "answer": "あお",
+    "explanation": "「あお」は いろの なかまです。"
+  },
+  {
+    "id": "prep-jp-234",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「からだ」の なかまは どれ？",
+    "choices": [
+      "えんぴつ",
+      "つくえ",
+      "ばす",
+      "はな"
+    ],
+    "answer": "はな",
+    "explanation": "「はな」は からだの なかまです。"
+  },
+  {
+    "id": "prep-jp-235",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「うちにあるもの」の なかまは どれ？",
+    "choices": [
+      "れいぞうこ",
+      "きゅうり",
+      "いぬ",
+      "め"
+    ],
+    "answer": "れいぞうこ",
+    "explanation": "「れいぞうこ」は うちにあるものの なかまです。"
+  },
+  {
+    "id": "prep-jp-236",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「くだもの」の なかまは どれ？",
+    "choices": [
+      "はな",
+      "ばなな",
+      "くるま",
+      "みどり"
+    ],
+    "answer": "ばなな",
+    "explanation": "「ばなな」は くだものの なかまです。"
+  },
+  {
+    "id": "prep-jp-237",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「どうぶつ」の なかまは どれ？",
+    "choices": [
+      "つくえ",
+      "ぶどう",
+      "えんぴつ",
+      "いぬ"
+    ],
+    "answer": "いぬ",
+    "explanation": "「いぬ」は どうぶつの なかまです。"
+  },
+  {
+    "id": "prep-jp-238",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「のりもの」の なかまは どれ？",
+    "choices": [
+      "ひこうき",
+      "のり",
+      "ねこ",
+      "りんご"
+    ],
+    "answer": "ひこうき",
+    "explanation": "「ひこうき」は のりものの なかまです。"
+  },
+  {
+    "id": "prep-jp-239",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「ぶんぼうぐ」の なかまは どれ？",
+    "choices": [
+      "め",
+      "のり",
+      "れいぞうこ",
+      "きゃべつ"
+    ],
+    "answer": "のり",
+    "explanation": "「のり」は ぶんぼうぐの なかまです。"
+  },
+  {
+    "id": "prep-jp-240",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「やさい」の なかまは どれ？",
+    "choices": [
+      "ばなな",
+      "にんじん",
+      "くれよん",
+      "きりん"
+    ],
+    "answer": "にんじん",
+    "explanation": "「にんじん」は やさいの なかまです。"
+  },
+  {
+    "id": "prep-jp-241",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「いろ」の なかまは どれ？",
+    "choices": [
+      "ばなな",
+      "なす",
+      "きいろ",
+      "えんぴつ"
+    ],
+    "answer": "きいろ",
+    "explanation": "「きいろ」は いろの なかまです。"
+  },
+  {
+    "id": "prep-jp-242",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「からだ」の なかまは どれ？",
+    "choices": [
+      "のり",
+      "あし",
+      "あか",
+      "にんじん"
+    ],
+    "answer": "あし",
+    "explanation": "「あし」は からだの なかまです。"
+  },
+  {
+    "id": "prep-jp-243",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「うちにあるもの」の なかまは どれ？",
+    "choices": [
+      "にんじん",
+      "えんぴつ",
+      "いぬ",
+      "れいぞうこ"
+    ],
+    "answer": "れいぞうこ",
+    "explanation": "「れいぞうこ」は うちにあるものの なかまです。"
+  },
+  {
+    "id": "prep-jp-244",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「くだもの」の なかまは どれ？",
+    "choices": [
+      "くるま",
+      "はな",
+      "みかん",
+      "むらさき"
+    ],
+    "answer": "みかん",
+    "explanation": "「みかん」は くだものの なかまです。"
+  },
+  {
+    "id": "prep-jp-245",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「どうぶつ」の なかまは どれ？",
+    "choices": [
+      "むらさき",
+      "にんじん",
+      "ふね",
+      "きりん"
+    ],
+    "answer": "きりん",
+    "explanation": "「きりん」は どうぶつの なかまです。"
+  },
+  {
+    "id": "prep-jp-246",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「のりもの」の なかまは どれ？",
+    "choices": [
+      "でんしゃ",
+      "て",
+      "みかん",
+      "のり"
+    ],
+    "answer": "でんしゃ",
+    "explanation": "「でんしゃ」は のりものの なかまです。"
+  },
+  {
+    "id": "prep-jp-247",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「ぶんぼうぐ」の なかまは どれ？",
+    "choices": [
+      "はさみ",
+      "きゅうり",
+      "りんご",
+      "くるま"
+    ],
+    "answer": "はさみ",
+    "explanation": "「はさみ」は ぶんぼうぐの なかまです。"
+  },
+  {
+    "id": "prep-jp-248",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「やさい」の なかまは どれ？",
+    "choices": [
+      "はな",
+      "りんご",
+      "れいぞうこ",
+      "にんじん"
+    ],
+    "answer": "にんじん",
+    "explanation": "「にんじん」は やさいの なかまです。"
+  },
+  {
+    "id": "prep-jp-249",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「いろ」の なかまは どれ？",
+    "choices": [
+      "きいろ",
+      "はな",
+      "はさみ",
+      "にんじん"
+    ],
+    "answer": "きいろ",
+    "explanation": "「きいろ」は いろの なかまです。"
+  },
+  {
+    "id": "prep-jp-250",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「からだ」の なかまは どれ？",
+    "choices": [
+      "め",
+      "りんご",
+      "でんしゃ",
+      "にんじん"
+    ],
+    "answer": "め",
+    "explanation": "「め」は からだの なかまです。"
+  },
+  {
+    "id": "prep-jp-251",
+    "subject": "japanese",
+    "unit": "ことばの なかま",
+    "type": "choice",
+    "question": "「うちにあるもの」の なかまは どれ？",
+    "choices": [
+      "なす",
+      "つくえ",
+      "きいろ",
+      "ぞう"
+    ],
+    "answer": "つくえ",
+    "explanation": "「つくえ」は うちにあるものの なかまです。"
+  },
+  {
+    "id": "prep-jp-252",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "あめが ふっています。なにを もつ？",
+    "choices": [
+      "ぼうし",
+      "すぷーん",
+      "くつした",
+      "かさ"
+    ],
+    "answer": "かさ",
+    "explanation": "あめの ひは かさを もちます。"
+  },
+  {
+    "id": "prep-jp-253",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "おなかが すきました。なにを する？",
+    "choices": [
+      "ねる",
+      "てを あらう",
+      "ごはんを たべる",
+      "はを みがく"
+    ],
+    "answer": "ごはんを たべる",
+    "explanation": "おなかが すいたら ごはんを たべます。"
+  },
+  {
+    "id": "prep-jp-254",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "よるに なりました。なにを する？",
+    "choices": [
+      "ねる",
+      "おべんとうを つくる",
+      "がっこうへ いく",
+      "ぷーるで およぐ"
+    ],
+    "answer": "ねる",
+    "explanation": "よるは ねる じかんです。"
+  },
+  {
+    "id": "prep-jp-255",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "てが よごれました。なにを する？",
+    "choices": [
+      "てを あらう",
+      "えを かく",
+      "ほんを よむ",
+      "くつを はく"
+    ],
+    "answer": "てを あらう",
+    "explanation": "よごれた ては あらいます。"
+  },
+  {
+    "id": "prep-jp-256",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "ほんを よみます。どこで よむ？",
+    "choices": [
+      "どうろの まんなか",
+      "ぶらんこの うえ",
+      "みずの なか",
+      "しずかな ばしょ"
+    ],
+    "answer": "しずかな ばしょ",
+    "explanation": "ほんは しずかな ばしょで よみます。"
+  },
+  {
+    "id": "prep-jp-257",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "のどが かわきました。なにを のむ？",
+    "choices": [
+      "すな",
+      "えんぴつ",
+      "みず",
+      "ぼうし"
+    ],
+    "answer": "みず",
+    "explanation": "のどが かわいたら みずを のみます。"
+  },
+  {
+    "id": "prep-jp-258",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "さむい ひです。なにを きる？",
+    "choices": [
+      "うわぎ",
+      "ぼうしだけ",
+      "みずぎ",
+      "はだし"
+    ],
+    "answer": "うわぎ",
+    "explanation": "さむい ひは うわぎを きます。"
+  },
+  {
+    "id": "prep-jp-259",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "あめが ふっています。なにを もつ？",
+    "choices": [
+      "ぼうし",
+      "かさ",
+      "くつした",
+      "すぷーん"
+    ],
+    "answer": "かさ",
+    "explanation": "あめの ひは かさを もちます。"
+  },
+  {
+    "id": "prep-jp-260",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "おなかが すきました。なにを する？",
+    "choices": [
+      "ねる",
+      "てを あらう",
+      "ごはんを たべる",
+      "はを みがく"
+    ],
+    "answer": "ごはんを たべる",
+    "explanation": "おなかが すいたら ごはんを たべます。"
+  },
+  {
+    "id": "prep-jp-261",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "よるに なりました。なにを する？",
+    "choices": [
+      "おべんとうを つくる",
+      "ぷーるで およぐ",
+      "がっこうへ いく",
+      "ねる"
+    ],
+    "answer": "ねる",
+    "explanation": "よるは ねる じかんです。"
+  },
+  {
+    "id": "prep-jp-262",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "てが よごれました。なにを する？",
+    "choices": [
+      "えを かく",
+      "ほんを よむ",
+      "てを あらう",
+      "くつを はく"
+    ],
+    "answer": "てを あらう",
+    "explanation": "よごれた ては あらいます。"
+  },
+  {
+    "id": "prep-jp-263",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "ほんを よみます。どこで よむ？",
+    "choices": [
+      "みずの なか",
+      "どうろの まんなか",
+      "ぶらんこの うえ",
+      "しずかな ばしょ"
+    ],
+    "answer": "しずかな ばしょ",
+    "explanation": "ほんは しずかな ばしょで よみます。"
+  },
+  {
+    "id": "prep-jp-264",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "のどが かわきました。なにを のむ？",
+    "choices": [
+      "みず",
+      "えんぴつ",
+      "すな",
+      "ぼうし"
+    ],
+    "answer": "みず",
+    "explanation": "のどが かわいたら みずを のみます。"
+  },
+  {
+    "id": "prep-jp-265",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "さむい ひです。なにを きる？",
+    "choices": [
+      "はだし",
+      "うわぎ",
+      "みずぎ",
+      "ぼうしだけ"
+    ],
+    "answer": "うわぎ",
+    "explanation": "さむい ひは うわぎを きます。"
+  },
+  {
+    "id": "prep-jp-266",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "あめが ふっています。なにを もつ？",
+    "choices": [
+      "くつした",
+      "かさ",
+      "ぼうし",
+      "すぷーん"
+    ],
+    "answer": "かさ",
+    "explanation": "あめの ひは かさを もちます。"
+  },
+  {
+    "id": "prep-jp-267",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "おなかが すきました。なにを する？",
+    "choices": [
+      "ねる",
+      "はを みがく",
+      "てを あらう",
+      "ごはんを たべる"
+    ],
+    "answer": "ごはんを たべる",
+    "explanation": "おなかが すいたら ごはんを たべます。"
+  },
+  {
+    "id": "prep-jp-268",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "よるに なりました。なにを する？",
+    "choices": [
+      "おべんとうを つくる",
+      "がっこうへ いく",
+      "ねる",
+      "ぷーるで およぐ"
+    ],
+    "answer": "ねる",
+    "explanation": "よるは ねる じかんです。"
+  },
+  {
+    "id": "prep-jp-269",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "てが よごれました。なにを する？",
+    "choices": [
+      "くつを はく",
+      "ほんを よむ",
+      "てを あらう",
+      "えを かく"
+    ],
+    "answer": "てを あらう",
+    "explanation": "よごれた ては あらいます。"
+  },
+  {
+    "id": "prep-jp-270",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "ほんを よみます。どこで よむ？",
+    "choices": [
+      "どうろの まんなか",
+      "ぶらんこの うえ",
+      "みずの なか",
+      "しずかな ばしょ"
+    ],
+    "answer": "しずかな ばしょ",
+    "explanation": "ほんは しずかな ばしょで よみます。"
+  },
+  {
+    "id": "prep-jp-271",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "のどが かわきました。なにを のむ？",
+    "choices": [
+      "すな",
+      "えんぴつ",
+      "みず",
+      "ぼうし"
+    ],
+    "answer": "みず",
+    "explanation": "のどが かわいたら みずを のみます。"
+  },
+  {
+    "id": "prep-jp-272",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "さむい ひです。なにを きる？",
+    "choices": [
+      "ぼうしだけ",
+      "はだし",
+      "うわぎ",
+      "みずぎ"
+    ],
+    "answer": "うわぎ",
+    "explanation": "さむい ひは うわぎを きます。"
+  },
+  {
+    "id": "prep-jp-273",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "あめが ふっています。なにを もつ？",
+    "choices": [
+      "すぷーん",
+      "くつした",
+      "かさ",
+      "ぼうし"
+    ],
+    "answer": "かさ",
+    "explanation": "あめの ひは かさを もちます。"
+  },
+  {
+    "id": "prep-jp-274",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "おなかが すきました。なにを する？",
+    "choices": [
+      "てを あらう",
+      "はを みがく",
+      "ごはんを たべる",
+      "ねる"
+    ],
+    "answer": "ごはんを たべる",
+    "explanation": "おなかが すいたら ごはんを たべます。"
+  },
+  {
+    "id": "prep-jp-275",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "よるに なりました。なにを する？",
+    "choices": [
+      "がっこうへ いく",
+      "おべんとうを つくる",
+      "ぷーるで およぐ",
+      "ねる"
+    ],
+    "answer": "ねる",
+    "explanation": "よるは ねる じかんです。"
+  },
+  {
+    "id": "prep-jp-276",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "てが よごれました。なにを する？",
+    "choices": [
+      "てを あらう",
+      "くつを はく",
+      "えを かく",
+      "ほんを よむ"
+    ],
+    "answer": "てを あらう",
+    "explanation": "よごれた ては あらいます。"
+  },
+  {
+    "id": "prep-jp-277",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "ほんを よみます。どこで よむ？",
+    "choices": [
+      "しずかな ばしょ",
+      "ぶらんこの うえ",
+      "みずの なか",
+      "どうろの まんなか"
+    ],
+    "answer": "しずかな ばしょ",
+    "explanation": "ほんは しずかな ばしょで よみます。"
+  },
+  {
+    "id": "prep-jp-278",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "のどが かわきました。なにを のむ？",
+    "choices": [
+      "えんぴつ",
+      "ぼうし",
+      "すな",
+      "みず"
+    ],
+    "answer": "みず",
+    "explanation": "のどが かわいたら みずを のみます。"
+  },
+  {
+    "id": "prep-jp-279",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "さむい ひです。なにを きる？",
+    "choices": [
+      "うわぎ",
+      "ぼうしだけ",
+      "はだし",
+      "みずぎ"
+    ],
+    "answer": "うわぎ",
+    "explanation": "さむい ひは うわぎを きます。"
+  },
+  {
+    "id": "prep-jp-280",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "あめが ふっています。なにを もつ？",
+    "choices": [
+      "かさ",
+      "すぷーん",
+      "くつした",
+      "ぼうし"
+    ],
+    "answer": "かさ",
+    "explanation": "あめの ひは かさを もちます。"
+  },
+  {
+    "id": "prep-jp-281",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "おなかが すきました。なにを する？",
+    "choices": [
+      "はを みがく",
+      "ごはんを たべる",
+      "ねる",
+      "てを あらう"
+    ],
+    "answer": "ごはんを たべる",
+    "explanation": "おなかが すいたら ごはんを たべます。"
+  },
+  {
+    "id": "prep-jp-282",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "よるに なりました。なにを する？",
+    "choices": [
+      "ぷーるで およぐ",
+      "ねる",
+      "おべんとうを つくる",
+      "がっこうへ いく"
+    ],
+    "answer": "ねる",
+    "explanation": "よるは ねる じかんです。"
+  },
+  {
+    "id": "prep-jp-283",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "てが よごれました。なにを する？",
+    "choices": [
+      "えを かく",
+      "くつを はく",
+      "てを あらう",
+      "ほんを よむ"
+    ],
+    "answer": "てを あらう",
+    "explanation": "よごれた ては あらいます。"
+  },
+  {
+    "id": "prep-jp-284",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "ほんを よみます。どこで よむ？",
+    "choices": [
+      "しずかな ばしょ",
+      "どうろの まんなか",
+      "みずの なか",
+      "ぶらんこの うえ"
+    ],
+    "answer": "しずかな ばしょ",
+    "explanation": "ほんは しずかな ばしょで よみます。"
+  },
+  {
+    "id": "prep-jp-285",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "のどが かわきました。なにを のむ？",
+    "choices": [
+      "すな",
+      "ぼうし",
+      "えんぴつ",
+      "みず"
+    ],
+    "answer": "みず",
+    "explanation": "のどが かわいたら みずを のみます。"
+  },
+  {
+    "id": "prep-jp-286",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "さむい ひです。なにを きる？",
+    "choices": [
+      "はだし",
+      "うわぎ",
+      "みずぎ",
+      "ぼうしだけ"
+    ],
+    "answer": "うわぎ",
+    "explanation": "さむい ひは うわぎを きます。"
+  },
+  {
+    "id": "prep-jp-287",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "あめが ふっています。なにを もつ？",
+    "choices": [
+      "くつした",
+      "かさ",
+      "ぼうし",
+      "すぷーん"
+    ],
+    "answer": "かさ",
+    "explanation": "あめの ひは かさを もちます。"
+  },
+  {
+    "id": "prep-jp-288",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "おなかが すきました。なにを する？",
+    "choices": [
+      "はを みがく",
+      "ごはんを たべる",
+      "ねる",
+      "てを あらう"
+    ],
+    "answer": "ごはんを たべる",
+    "explanation": "おなかが すいたら ごはんを たべます。"
+  },
+  {
+    "id": "prep-jp-289",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "よるに なりました。なにを する？",
+    "choices": [
+      "おべんとうを つくる",
+      "がっこうへ いく",
+      "ねる",
+      "ぷーるで およぐ"
+    ],
+    "answer": "ねる",
+    "explanation": "よるは ねる じかんです。"
+  },
+  {
+    "id": "prep-jp-290",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "てが よごれました。なにを する？",
+    "choices": [
+      "えを かく",
+      "ほんを よむ",
+      "くつを はく",
+      "てを あらう"
+    ],
+    "answer": "てを あらう",
+    "explanation": "よごれた ては あらいます。"
+  },
+  {
+    "id": "prep-jp-291",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "ほんを よみます。どこで よむ？",
+    "choices": [
+      "どうろの まんなか",
+      "しずかな ばしょ",
+      "みずの なか",
+      "ぶらんこの うえ"
+    ],
+    "answer": "しずかな ばしょ",
+    "explanation": "ほんは しずかな ばしょで よみます。"
+  },
+  {
+    "id": "prep-jp-292",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "のどが かわきました。なにを のむ？",
+    "choices": [
+      "すな",
+      "みず",
+      "ぼうし",
+      "えんぴつ"
+    ],
+    "answer": "みず",
+    "explanation": "のどが かわいたら みずを のみます。"
+  },
+  {
+    "id": "prep-jp-293",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "さむい ひです。なにを きる？",
+    "choices": [
+      "ぼうしだけ",
+      "うわぎ",
+      "みずぎ",
+      "はだし"
+    ],
+    "answer": "うわぎ",
+    "explanation": "さむい ひは うわぎを きます。"
+  },
+  {
+    "id": "prep-jp-294",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "あめが ふっています。なにを もつ？",
+    "choices": [
+      "ぼうし",
+      "かさ",
+      "くつした",
+      "すぷーん"
+    ],
+    "answer": "かさ",
+    "explanation": "あめの ひは かさを もちます。"
+  },
+  {
+    "id": "prep-jp-295",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "おなかが すきました。なにを する？",
+    "choices": [
+      "はを みがく",
+      "てを あらう",
+      "ねる",
+      "ごはんを たべる"
+    ],
+    "answer": "ごはんを たべる",
+    "explanation": "おなかが すいたら ごはんを たべます。"
+  },
+  {
+    "id": "prep-jp-296",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "よるに なりました。なにを する？",
+    "choices": [
+      "がっこうへ いく",
+      "ぷーるで およぐ",
+      "おべんとうを つくる",
+      "ねる"
+    ],
+    "answer": "ねる",
+    "explanation": "よるは ねる じかんです。"
+  },
+  {
+    "id": "prep-jp-297",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "てが よごれました。なにを する？",
+    "choices": [
+      "えを かく",
+      "くつを はく",
+      "ほんを よむ",
+      "てを あらう"
+    ],
+    "answer": "てを あらう",
+    "explanation": "よごれた ては あらいます。"
+  },
+  {
+    "id": "prep-jp-298",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "ほんを よみます。どこで よむ？",
+    "choices": [
+      "しずかな ばしょ",
+      "どうろの まんなか",
+      "みずの なか",
+      "ぶらんこの うえ"
+    ],
+    "answer": "しずかな ばしょ",
+    "explanation": "ほんは しずかな ばしょで よみます。"
+  },
+  {
+    "id": "prep-jp-299",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "のどが かわきました。なにを のむ？",
+    "choices": [
+      "みず",
+      "ぼうし",
+      "すな",
+      "えんぴつ"
+    ],
+    "answer": "みず",
+    "explanation": "のどが かわいたら みずを のみます。"
+  },
+  {
+    "id": "prep-jp-300",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "さむい ひです。なにを きる？",
+    "choices": [
+      "みずぎ",
+      "はだし",
+      "ぼうしだけ",
+      "うわぎ"
+    ],
+    "answer": "うわぎ",
+    "explanation": "さむい ひは うわぎを きます。"
+  },
+  {
+    "id": "prep-jp-301",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "あめが ふっています。なにを もつ？",
+    "choices": [
+      "ぼうし",
+      "すぷーん",
+      "かさ",
+      "くつした"
+    ],
+    "answer": "かさ",
+    "explanation": "あめの ひは かさを もちます。"
+  },
+  {
+    "id": "prep-jp-302",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "おなかが すきました。なにを する？",
+    "choices": [
+      "はを みがく",
+      "ごはんを たべる",
+      "てを あらう",
+      "ねる"
+    ],
+    "answer": "ごはんを たべる",
+    "explanation": "おなかが すいたら ごはんを たべます。"
+  },
+  {
+    "id": "prep-jp-303",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "よるに なりました。なにを する？",
+    "choices": [
+      "ねる",
+      "ぷーるで およぐ",
+      "がっこうへ いく",
+      "おべんとうを つくる"
+    ],
+    "answer": "ねる",
+    "explanation": "よるは ねる じかんです。"
+  },
+  {
+    "id": "prep-jp-304",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "てが よごれました。なにを する？",
+    "choices": [
+      "てを あらう",
+      "ほんを よむ",
+      "えを かく",
+      "くつを はく"
+    ],
+    "answer": "てを あらう",
+    "explanation": "よごれた ては あらいます。"
+  },
+  {
+    "id": "prep-jp-305",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "ほんを よみます。どこで よむ？",
+    "choices": [
+      "みずの なか",
+      "しずかな ばしょ",
+      "ぶらんこの うえ",
+      "どうろの まんなか"
+    ],
+    "answer": "しずかな ばしょ",
+    "explanation": "ほんは しずかな ばしょで よみます。"
+  },
+  {
+    "id": "prep-jp-306",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "のどが かわきました。なにを のむ？",
+    "choices": [
+      "えんぴつ",
+      "ぼうし",
+      "すな",
+      "みず"
+    ],
+    "answer": "みず",
+    "explanation": "のどが かわいたら みずを のみます。"
+  },
+  {
+    "id": "prep-jp-307",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "さむい ひです。なにを きる？",
+    "choices": [
+      "ぼうしだけ",
+      "みずぎ",
+      "うわぎ",
+      "はだし"
+    ],
+    "answer": "うわぎ",
+    "explanation": "さむい ひは うわぎを きます。"
+  },
+  {
+    "id": "prep-jp-308",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "あめが ふっています。なにを もつ？",
+    "choices": [
+      "ぼうし",
+      "すぷーん",
+      "かさ",
+      "くつした"
+    ],
+    "answer": "かさ",
+    "explanation": "あめの ひは かさを もちます。"
+  },
+  {
+    "id": "prep-jp-309",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "おなかが すきました。なにを する？",
+    "choices": [
+      "はを みがく",
+      "ねる",
+      "ごはんを たべる",
+      "てを あらう"
+    ],
+    "answer": "ごはんを たべる",
+    "explanation": "おなかが すいたら ごはんを たべます。"
+  },
+  {
+    "id": "prep-jp-310",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "よるに なりました。なにを する？",
+    "choices": [
+      "おべんとうを つくる",
+      "ぷーるで およぐ",
+      "ねる",
+      "がっこうへ いく"
+    ],
+    "answer": "ねる",
+    "explanation": "よるは ねる じかんです。"
+  },
+  {
+    "id": "prep-jp-311",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "てが よごれました。なにを する？",
+    "choices": [
+      "ほんを よむ",
+      "えを かく",
+      "てを あらう",
+      "くつを はく"
+    ],
+    "answer": "てを あらう",
+    "explanation": "よごれた ては あらいます。"
+  },
+  {
+    "id": "prep-jp-312",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "ほんを よみます。どこで よむ？",
+    "choices": [
+      "しずかな ばしょ",
+      "ぶらんこの うえ",
+      "みずの なか",
+      "どうろの まんなか"
+    ],
+    "answer": "しずかな ばしょ",
+    "explanation": "ほんは しずかな ばしょで よみます。"
+  },
+  {
+    "id": "prep-jp-313",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "のどが かわきました。なにを のむ？",
+    "choices": [
+      "ぼうし",
+      "えんぴつ",
+      "すな",
+      "みず"
+    ],
+    "answer": "みず",
+    "explanation": "のどが かわいたら みずを のみます。"
+  },
+  {
+    "id": "prep-jp-314",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "さむい ひです。なにを きる？",
+    "choices": [
+      "みずぎ",
+      "うわぎ",
+      "はだし",
+      "ぼうしだけ"
+    ],
+    "answer": "うわぎ",
+    "explanation": "さむい ひは うわぎを きます。"
+  },
+  {
+    "id": "prep-jp-315",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "あめが ふっています。なにを もつ？",
+    "choices": [
+      "かさ",
+      "すぷーん",
+      "ぼうし",
+      "くつした"
+    ],
+    "answer": "かさ",
+    "explanation": "あめの ひは かさを もちます。"
+  },
+  {
+    "id": "prep-jp-316",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "おなかが すきました。なにを する？",
+    "choices": [
+      "ねる",
+      "てを あらう",
+      "はを みがく",
+      "ごはんを たべる"
+    ],
+    "answer": "ごはんを たべる",
+    "explanation": "おなかが すいたら ごはんを たべます。"
+  },
+  {
+    "id": "prep-jp-317",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "よるに なりました。なにを する？",
+    "choices": [
+      "おべんとうを つくる",
+      "ねる",
+      "がっこうへ いく",
+      "ぷーるで およぐ"
+    ],
+    "answer": "ねる",
+    "explanation": "よるは ねる じかんです。"
+  },
+  {
+    "id": "prep-jp-318",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "てが よごれました。なにを する？",
+    "choices": [
+      "えを かく",
+      "ほんを よむ",
+      "くつを はく",
+      "てを あらう"
+    ],
+    "answer": "てを あらう",
+    "explanation": "よごれた ては あらいます。"
+  },
+  {
+    "id": "prep-jp-319",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "ほんを よみます。どこで よむ？",
+    "choices": [
+      "しずかな ばしょ",
+      "ぶらんこの うえ",
+      "どうろの まんなか",
+      "みずの なか"
+    ],
+    "answer": "しずかな ばしょ",
+    "explanation": "ほんは しずかな ばしょで よみます。"
+  },
+  {
+    "id": "prep-jp-320",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "のどが かわきました。なにを のむ？",
+    "choices": [
+      "すな",
+      "みず",
+      "ぼうし",
+      "えんぴつ"
+    ],
+    "answer": "みず",
+    "explanation": "のどが かわいたら みずを のみます。"
+  },
+  {
+    "id": "prep-jp-321",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "さむい ひです。なにを きる？",
+    "choices": [
+      "うわぎ",
+      "みずぎ",
+      "ぼうしだけ",
+      "はだし"
+    ],
+    "answer": "うわぎ",
+    "explanation": "さむい ひは うわぎを きます。"
+  },
+  {
+    "id": "prep-jp-322",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "あめが ふっています。なにを もつ？",
+    "choices": [
+      "すぷーん",
+      "ぼうし",
+      "かさ",
+      "くつした"
+    ],
+    "answer": "かさ",
+    "explanation": "あめの ひは かさを もちます。"
+  },
+  {
+    "id": "prep-jp-323",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "おなかが すきました。なにを する？",
+    "choices": [
+      "はを みがく",
+      "ねる",
+      "てを あらう",
+      "ごはんを たべる"
+    ],
+    "answer": "ごはんを たべる",
+    "explanation": "おなかが すいたら ごはんを たべます。"
+  },
+  {
+    "id": "prep-jp-324",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "よるに なりました。なにを する？",
+    "choices": [
+      "ぷーるで およぐ",
+      "がっこうへ いく",
+      "おべんとうを つくる",
+      "ねる"
+    ],
+    "answer": "ねる",
+    "explanation": "よるは ねる じかんです。"
+  },
+  {
+    "id": "prep-jp-325",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "てが よごれました。なにを する？",
+    "choices": [
+      "ほんを よむ",
+      "えを かく",
+      "てを あらう",
+      "くつを はく"
+    ],
+    "answer": "てを あらう",
+    "explanation": "よごれた ては あらいます。"
+  },
+  {
+    "id": "prep-jp-326",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "ほんを よみます。どこで よむ？",
+    "choices": [
+      "どうろの まんなか",
+      "ぶらんこの うえ",
+      "しずかな ばしょ",
+      "みずの なか"
+    ],
+    "answer": "しずかな ばしょ",
+    "explanation": "ほんは しずかな ばしょで よみます。"
+  },
+  {
+    "id": "prep-jp-327",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "のどが かわきました。なにを のむ？",
+    "choices": [
+      "えんぴつ",
+      "みず",
+      "ぼうし",
+      "すな"
+    ],
+    "answer": "みず",
+    "explanation": "のどが かわいたら みずを のみます。"
+  },
+  {
+    "id": "prep-jp-328",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "さむい ひです。なにを きる？",
+    "choices": [
+      "みずぎ",
+      "はだし",
+      "ぼうしだけ",
+      "うわぎ"
+    ],
+    "answer": "うわぎ",
+    "explanation": "さむい ひは うわぎを きます。"
+  },
+  {
+    "id": "prep-jp-329",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "あめが ふっています。なにを もつ？",
+    "choices": [
+      "ぼうし",
+      "くつした",
+      "すぷーん",
+      "かさ"
+    ],
+    "answer": "かさ",
+    "explanation": "あめの ひは かさを もちます。"
+  },
+  {
+    "id": "prep-jp-330",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "おなかが すきました。なにを する？",
+    "choices": [
+      "ごはんを たべる",
+      "はを みがく",
+      "ねる",
+      "てを あらう"
+    ],
+    "answer": "ごはんを たべる",
+    "explanation": "おなかが すいたら ごはんを たべます。"
+  },
+  {
+    "id": "prep-jp-331",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "よるに なりました。なにを する？",
+    "choices": [
+      "ねる",
+      "がっこうへ いく",
+      "ぷーるで およぐ",
+      "おべんとうを つくる"
+    ],
+    "answer": "ねる",
+    "explanation": "よるは ねる じかんです。"
+  },
+  {
+    "id": "prep-jp-332",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "てが よごれました。なにを する？",
+    "choices": [
+      "ほんを よむ",
+      "えを かく",
+      "くつを はく",
+      "てを あらう"
+    ],
+    "answer": "てを あらう",
+    "explanation": "よごれた ては あらいます。"
+  },
+  {
+    "id": "prep-jp-333",
+    "subject": "japanese",
+    "unit": "ぶんを よもう",
+    "type": "choice",
+    "question": "ほんを よみます。どこで よむ？",
+    "choices": [
+      "みずの なか",
+      "どうろの まんなか",
+      "しずかな ばしょ",
+      "ぶらんこの うえ"
+    ],
+    "answer": "しずかな ばしょ",
+    "explanation": "ほんは しずかな ばしょで よみます。"
+  }
+]

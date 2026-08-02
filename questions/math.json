@@ -1,0 +1,4887 @@
+[
+  {
+    "id": "prep-ma-001",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🍎\nぜんぶで いくつ？",
+    "choices": [
+      "5",
+      "0",
+      "1",
+      "2"
+    ],
+    "answer": "1",
+    "explanation": "ひとつずつ かぞえると 1こです。"
+  },
+  {
+    "id": "prep-ma-002",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "⭐ ⭐\nぜんぶで いくつ？",
+    "choices": [
+      "3",
+      "0",
+      "1",
+      "2"
+    ],
+    "answer": "2",
+    "explanation": "ひとつずつ かぞえると 2こです。"
+  },
+  {
+    "id": "prep-ma-003",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🐟 🐟 🐟\nぜんぶで いくつ？",
+    "choices": [
+      "4",
+      "1",
+      "3",
+      "2"
+    ],
+    "answer": "3",
+    "explanation": "ひとつずつ かぞえると 3こです。"
+  },
+  {
+    "id": "prep-ma-004",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🚗 🚗 🚗 🚗\nぜんぶで いくつ？",
+    "choices": [
+      "3",
+      "4",
+      "2",
+      "5"
+    ],
+    "answer": "4",
+    "explanation": "ひとつずつ かぞえると 4こです。"
+  },
+  {
+    "id": "prep-ma-005",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🌷 🌷 🌷 🌷 🌷\nぜんぶで いくつ？",
+    "choices": [
+      "4",
+      "6",
+      "3",
+      "5"
+    ],
+    "answer": "5",
+    "explanation": "ひとつずつ かぞえると 5こです。"
+  },
+  {
+    "id": "prep-ma-006",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "⚽ ⚽ ⚽ ⚽ ⚽ ⚽\nぜんぶで いくつ？",
+    "choices": [
+      "5",
+      "6",
+      "7",
+      "4"
+    ],
+    "answer": "6",
+    "explanation": "ひとつずつ かぞえると 6こです。"
+  },
+  {
+    "id": "prep-ma-007",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🍓 🍓 🍓 🍓 🍓 🍓 🍓\nぜんぶで いくつ？",
+    "choices": [
+      "8",
+      "5",
+      "7",
+      "6"
+    ],
+    "answer": "7",
+    "explanation": "ひとつずつ かぞえると 7こです。"
+  },
+  {
+    "id": "prep-ma-008",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋\nぜんぶで いくつ？",
+    "choices": [
+      "6",
+      "7",
+      "9",
+      "8"
+    ],
+    "answer": "8",
+    "explanation": "ひとつずつ かぞえると 8こです。"
+  },
+  {
+    "id": "prep-ma-009",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸\nぜんぶで いくつ？",
+    "choices": [
+      "10",
+      "8",
+      "7",
+      "9"
+    ],
+    "answer": "9",
+    "explanation": "ひとつずつ かぞえると 9こです。"
+  },
+  {
+    "id": "prep-ma-010",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪\nぜんぶで いくつ？",
+    "choices": [
+      "10",
+      "9",
+      "11",
+      "8"
+    ],
+    "answer": "10",
+    "explanation": "ひとつずつ かぞえると 10こです。"
+  },
+  {
+    "id": "prep-ma-011",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🍎 🍎 🍎 🍎 🍎 🍎 🍎 🍎 🍎 🍎 🍎\nぜんぶで いくつ？",
+    "choices": [
+      "10",
+      "9",
+      "12",
+      "11"
+    ],
+    "answer": "11",
+    "explanation": "ひとつずつ かぞえると 11こです。"
+  },
+  {
+    "id": "prep-ma-012",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐\nぜんぶで いくつ？",
+    "choices": [
+      "11",
+      "13",
+      "10",
+      "12"
+    ],
+    "answer": "12",
+    "explanation": "ひとつずつ かぞえると 12こです。"
+  },
+  {
+    "id": "prep-ma-013",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🐟 🐟 🐟 🐟 🐟 🐟 🐟 🐟 🐟 🐟 🐟 🐟 🐟\nぜんぶで いくつ？",
+    "choices": [
+      "12",
+      "14",
+      "13",
+      "11"
+    ],
+    "answer": "13",
+    "explanation": "ひとつずつ かぞえると 13こです。"
+  },
+  {
+    "id": "prep-ma-014",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗\nぜんぶで いくつ？",
+    "choices": [
+      "12",
+      "15",
+      "13",
+      "14"
+    ],
+    "answer": "14",
+    "explanation": "ひとつずつ かぞえると 14こです。"
+  },
+  {
+    "id": "prep-ma-015",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🌷 🌷 🌷 🌷 🌷 🌷 🌷 🌷 🌷 🌷 🌷 🌷 🌷 🌷 🌷\nぜんぶで いくつ？",
+    "choices": [
+      "14",
+      "13",
+      "15",
+      "16"
+    ],
+    "answer": "15",
+    "explanation": "ひとつずつ かぞえると 15こです。"
+  },
+  {
+    "id": "prep-ma-016",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽\nぜんぶで いくつ？",
+    "choices": [
+      "17",
+      "14",
+      "15",
+      "16"
+    ],
+    "answer": "16",
+    "explanation": "ひとつずつ かぞえると 16こです。"
+  },
+  {
+    "id": "prep-ma-017",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓\nぜんぶで いくつ？",
+    "choices": [
+      "16",
+      "17",
+      "18",
+      "15"
+    ],
+    "answer": "17",
+    "explanation": "ひとつずつ かぞえると 17こです。"
+  },
+  {
+    "id": "prep-ma-018",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋\nぜんぶで いくつ？",
+    "choices": [
+      "17",
+      "16",
+      "19",
+      "18"
+    ],
+    "answer": "18",
+    "explanation": "ひとつずつ かぞえると 18こです。"
+  },
+  {
+    "id": "prep-ma-019",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸\nぜんぶで いくつ？",
+    "choices": [
+      "18",
+      "19",
+      "20",
+      "17"
+    ],
+    "answer": "19",
+    "explanation": "ひとつずつ かぞえると 19こです。"
+  },
+  {
+    "id": "prep-ma-020",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪\nぜんぶで いくつ？",
+    "choices": [
+      "19",
+      "18",
+      "21",
+      "20"
+    ],
+    "answer": "20",
+    "explanation": "ひとつずつ かぞえると 20こです。"
+  },
+  {
+    "id": "prep-ma-021",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🍎\nぜんぶで いくつ？",
+    "choices": [
+      "0",
+      "1",
+      "2",
+      "5"
+    ],
+    "answer": "1",
+    "explanation": "ひとつずつ かぞえると 1こです。"
+  },
+  {
+    "id": "prep-ma-022",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "⭐ ⭐\nぜんぶで いくつ？",
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "0"
+    ],
+    "answer": "2",
+    "explanation": "ひとつずつ かぞえると 2こです。"
+  },
+  {
+    "id": "prep-ma-023",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🐟 🐟 🐟\nぜんぶで いくつ？",
+    "choices": [
+      "1",
+      "4",
+      "2",
+      "3"
+    ],
+    "answer": "3",
+    "explanation": "ひとつずつ かぞえると 3こです。"
+  },
+  {
+    "id": "prep-ma-024",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🚗 🚗 🚗 🚗\nぜんぶで いくつ？",
+    "choices": [
+      "5",
+      "4",
+      "3",
+      "2"
+    ],
+    "answer": "4",
+    "explanation": "ひとつずつ かぞえると 4こです。"
+  },
+  {
+    "id": "prep-ma-025",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🌷 🌷 🌷 🌷 🌷\nぜんぶで いくつ？",
+    "choices": [
+      "3",
+      "4",
+      "6",
+      "5"
+    ],
+    "answer": "5",
+    "explanation": "ひとつずつ かぞえると 5こです。"
+  },
+  {
+    "id": "prep-ma-026",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "⚽ ⚽ ⚽ ⚽ ⚽ ⚽\nぜんぶで いくつ？",
+    "choices": [
+      "7",
+      "5",
+      "6",
+      "4"
+    ],
+    "answer": "6",
+    "explanation": "ひとつずつ かぞえると 6こです。"
+  },
+  {
+    "id": "prep-ma-027",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🍓 🍓 🍓 🍓 🍓 🍓 🍓\nぜんぶで いくつ？",
+    "choices": [
+      "7",
+      "5",
+      "8",
+      "6"
+    ],
+    "answer": "7",
+    "explanation": "ひとつずつ かぞえると 7こです。"
+  },
+  {
+    "id": "prep-ma-028",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋\nぜんぶで いくつ？",
+    "choices": [
+      "6",
+      "8",
+      "9",
+      "7"
+    ],
+    "answer": "8",
+    "explanation": "ひとつずつ かぞえると 8こです。"
+  },
+  {
+    "id": "prep-ma-029",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸\nぜんぶで いくつ？",
+    "choices": [
+      "9",
+      "8",
+      "10",
+      "7"
+    ],
+    "answer": "9",
+    "explanation": "ひとつずつ かぞえると 9こです。"
+  },
+  {
+    "id": "prep-ma-030",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪\nぜんぶで いくつ？",
+    "choices": [
+      "9",
+      "8",
+      "10",
+      "11"
+    ],
+    "answer": "10",
+    "explanation": "ひとつずつ かぞえると 10こです。"
+  },
+  {
+    "id": "prep-ma-031",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🍎 🍎 🍎 🍎 🍎 🍎 🍎 🍎 🍎 🍎 🍎\nぜんぶで いくつ？",
+    "choices": [
+      "9",
+      "10",
+      "12",
+      "11"
+    ],
+    "answer": "11",
+    "explanation": "ひとつずつ かぞえると 11こです。"
+  },
+  {
+    "id": "prep-ma-032",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐\nぜんぶで いくつ？",
+    "choices": [
+      "10",
+      "12",
+      "13",
+      "11"
+    ],
+    "answer": "12",
+    "explanation": "ひとつずつ かぞえると 12こです。"
+  },
+  {
+    "id": "prep-ma-033",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🐟 🐟 🐟 🐟 🐟 🐟 🐟 🐟 🐟 🐟 🐟 🐟 🐟\nぜんぶで いくつ？",
+    "choices": [
+      "13",
+      "12",
+      "11",
+      "14"
+    ],
+    "answer": "13",
+    "explanation": "ひとつずつ かぞえると 13こです。"
+  },
+  {
+    "id": "prep-ma-034",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗\nぜんぶで いくつ？",
+    "choices": [
+      "14",
+      "12",
+      "13",
+      "15"
+    ],
+    "answer": "14",
+    "explanation": "ひとつずつ かぞえると 14こです。"
+  },
+  {
+    "id": "prep-ma-035",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🌷 🌷 🌷 🌷 🌷 🌷 🌷 🌷 🌷 🌷 🌷 🌷 🌷 🌷 🌷\nぜんぶで いくつ？",
+    "choices": [
+      "13",
+      "16",
+      "14",
+      "15"
+    ],
+    "answer": "15",
+    "explanation": "ひとつずつ かぞえると 15こです。"
+  },
+  {
+    "id": "prep-ma-036",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽\nぜんぶで いくつ？",
+    "choices": [
+      "17",
+      "15",
+      "14",
+      "16"
+    ],
+    "answer": "16",
+    "explanation": "ひとつずつ かぞえると 16こです。"
+  },
+  {
+    "id": "prep-ma-037",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓\nぜんぶで いくつ？",
+    "choices": [
+      "17",
+      "18",
+      "16",
+      "15"
+    ],
+    "answer": "17",
+    "explanation": "ひとつずつ かぞえると 17こです。"
+  },
+  {
+    "id": "prep-ma-038",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋\nぜんぶで いくつ？",
+    "choices": [
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "answer": "18",
+    "explanation": "ひとつずつ かぞえると 18こです。"
+  },
+  {
+    "id": "prep-ma-039",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸\nぜんぶで いくつ？",
+    "choices": [
+      "17",
+      "20",
+      "18",
+      "19"
+    ],
+    "answer": "19",
+    "explanation": "ひとつずつ かぞえると 19こです。"
+  },
+  {
+    "id": "prep-ma-040",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪\nぜんぶで いくつ？",
+    "choices": [
+      "20",
+      "18",
+      "19",
+      "21"
+    ],
+    "answer": "20",
+    "explanation": "ひとつずつ かぞえると 20こです。"
+  },
+  {
+    "id": "prep-ma-041",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🍎\nぜんぶで いくつ？",
+    "choices": [
+      "2",
+      "0",
+      "1",
+      "5"
+    ],
+    "answer": "1",
+    "explanation": "ひとつずつ かぞえると 1こです。"
+  },
+  {
+    "id": "prep-ma-042",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "⭐ ⭐\nぜんぶで いくつ？",
+    "choices": [
+      "3",
+      "0",
+      "1",
+      "2"
+    ],
+    "answer": "2",
+    "explanation": "ひとつずつ かぞえると 2こです。"
+  },
+  {
+    "id": "prep-ma-043",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🐟 🐟 🐟\nぜんぶで いくつ？",
+    "choices": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "answer": "3",
+    "explanation": "ひとつずつ かぞえると 3こです。"
+  },
+  {
+    "id": "prep-ma-044",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🚗 🚗 🚗 🚗\nぜんぶで いくつ？",
+    "choices": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "answer": "4",
+    "explanation": "ひとつずつ かぞえると 4こです。"
+  },
+  {
+    "id": "prep-ma-045",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🌷 🌷 🌷 🌷 🌷\nぜんぶで いくつ？",
+    "choices": [
+      "6",
+      "4",
+      "3",
+      "5"
+    ],
+    "answer": "5",
+    "explanation": "ひとつずつ かぞえると 5こです。"
+  },
+  {
+    "id": "prep-ma-046",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "⚽ ⚽ ⚽ ⚽ ⚽ ⚽\nぜんぶで いくつ？",
+    "choices": [
+      "5",
+      "7",
+      "6",
+      "4"
+    ],
+    "answer": "6",
+    "explanation": "ひとつずつ かぞえると 6こです。"
+  },
+  {
+    "id": "prep-ma-047",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🍓 🍓 🍓 🍓 🍓 🍓 🍓\nぜんぶで いくつ？",
+    "choices": [
+      "5",
+      "7",
+      "8",
+      "6"
+    ],
+    "answer": "7",
+    "explanation": "ひとつずつ かぞえると 7こです。"
+  },
+  {
+    "id": "prep-ma-048",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋\nぜんぶで いくつ？",
+    "choices": [
+      "8",
+      "7",
+      "9",
+      "6"
+    ],
+    "answer": "8",
+    "explanation": "ひとつずつ かぞえると 8こです。"
+  },
+  {
+    "id": "prep-ma-049",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸\nぜんぶで いくつ？",
+    "choices": [
+      "8",
+      "10",
+      "9",
+      "7"
+    ],
+    "answer": "9",
+    "explanation": "ひとつずつ かぞえると 9こです。"
+  },
+  {
+    "id": "prep-ma-050",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪\nぜんぶで いくつ？",
+    "choices": [
+      "10",
+      "8",
+      "11",
+      "9"
+    ],
+    "answer": "10",
+    "explanation": "ひとつずつ かぞえると 10こです。"
+  },
+  {
+    "id": "prep-ma-051",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🍎 🍎 🍎 🍎 🍎 🍎 🍎 🍎 🍎 🍎 🍎\nぜんぶで いくつ？",
+    "choices": [
+      "12",
+      "10",
+      "9",
+      "11"
+    ],
+    "answer": "11",
+    "explanation": "ひとつずつ かぞえると 11こです。"
+  },
+  {
+    "id": "prep-ma-052",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐\nぜんぶで いくつ？",
+    "choices": [
+      "10",
+      "13",
+      "11",
+      "12"
+    ],
+    "answer": "12",
+    "explanation": "ひとつずつ かぞえると 12こです。"
+  },
+  {
+    "id": "prep-ma-053",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🐟 🐟 🐟 🐟 🐟 🐟 🐟 🐟 🐟 🐟 🐟 🐟 🐟\nぜんぶで いくつ？",
+    "choices": [
+      "12",
+      "14",
+      "13",
+      "11"
+    ],
+    "answer": "13",
+    "explanation": "ひとつずつ かぞえると 13こです。"
+  },
+  {
+    "id": "prep-ma-054",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗 🚗\nぜんぶで いくつ？",
+    "choices": [
+      "13",
+      "14",
+      "15",
+      "12"
+    ],
+    "answer": "14",
+    "explanation": "ひとつずつ かぞえると 14こです。"
+  },
+  {
+    "id": "prep-ma-055",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🌷 🌷 🌷 🌷 🌷 🌷 🌷 🌷 🌷 🌷 🌷 🌷 🌷 🌷 🌷\nぜんぶで いくつ？",
+    "choices": [
+      "14",
+      "15",
+      "16",
+      "13"
+    ],
+    "answer": "15",
+    "explanation": "ひとつずつ かぞえると 15こです。"
+  },
+  {
+    "id": "prep-ma-056",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽ ⚽\nぜんぶで いくつ？",
+    "choices": [
+      "16",
+      "14",
+      "15",
+      "17"
+    ],
+    "answer": "16",
+    "explanation": "ひとつずつ かぞえると 16こです。"
+  },
+  {
+    "id": "prep-ma-057",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓 🍓\nぜんぶで いくつ？",
+    "choices": [
+      "17",
+      "16",
+      "18",
+      "15"
+    ],
+    "answer": "17",
+    "explanation": "ひとつずつ かぞえると 17こです。"
+  },
+  {
+    "id": "prep-ma-058",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋 🦋\nぜんぶで いくつ？",
+    "choices": [
+      "16",
+      "17",
+      "19",
+      "18"
+    ],
+    "answer": "18",
+    "explanation": "ひとつずつ かぞえると 18こです。"
+  },
+  {
+    "id": "prep-ma-059",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸 🧸\nぜんぶで いくつ？",
+    "choices": [
+      "20",
+      "19",
+      "17",
+      "18"
+    ],
+    "answer": "19",
+    "explanation": "ひとつずつ かぞえると 19こです。"
+  },
+  {
+    "id": "prep-ma-060",
+    "subject": "math",
+    "unit": "かずを かぞえよう",
+    "type": "choice",
+    "question": "🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪 🍪\nぜんぶで いくつ？",
+    "choices": [
+      "18",
+      "21",
+      "19",
+      "20"
+    ],
+    "answer": "20",
+    "explanation": "ひとつずつ かぞえると 20こです。"
+  },
+  {
+    "id": "prep-ma-061",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 1こ。みぎは 2こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "みぎ",
+    "explanation": "2この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-062",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 4こ。みぎは 8こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "みぎ",
+    "explanation": "8この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-063",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 7こ。みぎは 15こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "みぎ",
+    "explanation": "15この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-064",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 10こ。みぎは 2こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "ひだり",
+    "explanation": "10この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-065",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 13こ。みぎは 9こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "ひだり",
+    "explanation": "13この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-066",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 16こ。みぎは 17こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "みぎ",
+    "explanation": "17この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-067",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 19こ。みぎは 3こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "ひだり",
+    "explanation": "19この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-068",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 2こ。みぎは 10こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "みぎ",
+    "explanation": "10この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-069",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 5こ。みぎは 17こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "みぎ",
+    "explanation": "17この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-070",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 8こ。みぎは 4こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "ひだり",
+    "explanation": "8この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-071",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 11こ。みぎは 12こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "みぎ",
+    "explanation": "12この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-072",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 14こ。みぎは 18こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "みぎ",
+    "explanation": "18この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-073",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 17こ。みぎは 5こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "ひだり",
+    "explanation": "17この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-074",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 20こ。みぎは 12こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "ひだり",
+    "explanation": "20この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-075",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 3こ。みぎは 19こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "みぎ",
+    "explanation": "19この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-076",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 6こ。みぎは 7こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "みぎ",
+    "explanation": "7この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-077",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 9こ。みぎは 13こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "みぎ",
+    "explanation": "13この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-078",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 12こ。みぎは 20こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "みぎ",
+    "explanation": "20この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-079",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 15こ。みぎは 7こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "ひだり",
+    "explanation": "15この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-080",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 18こ。みぎは 14こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "ひだり",
+    "explanation": "18この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-081",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 1こ。みぎは 2こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "みぎ",
+    "explanation": "2この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-082",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 4こ。みぎは 8こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "みぎ",
+    "explanation": "8この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-083",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 7こ。みぎは 15こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "みぎ",
+    "explanation": "15この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-084",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 10こ。みぎは 2こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "ひだり",
+    "explanation": "10この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-085",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 13こ。みぎは 9こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "ひだり",
+    "explanation": "13この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-086",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 16こ。みぎは 17こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "みぎ",
+    "explanation": "17この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-087",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 19こ。みぎは 3こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "ひだり",
+    "explanation": "19この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-088",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 2こ。みぎは 10こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "みぎ",
+    "explanation": "10この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-089",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 5こ。みぎは 17こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "みぎ",
+    "explanation": "17この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-090",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 8こ。みぎは 4こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "ひだり",
+    "explanation": "8この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-091",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 11こ。みぎは 12こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "みぎ",
+    "explanation": "12この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-092",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 14こ。みぎは 18こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "みぎ",
+    "explanation": "18この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-093",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 17こ。みぎは 5こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "ひだり",
+    "explanation": "17この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-094",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 20こ。みぎは 12こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "ひだり",
+    "explanation": "20この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-095",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 3こ。みぎは 19こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "みぎ",
+    "explanation": "19この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-096",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 6こ。みぎは 7こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "みぎ",
+    "explanation": "7この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-097",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 9こ。みぎは 13こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "みぎ",
+    "explanation": "13この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-098",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 12こ。みぎは 20こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "みぎ",
+    "explanation": "20この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-099",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 15こ。みぎは 7こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "ひだり",
+    "explanation": "15この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-100",
+    "subject": "math",
+    "unit": "おおい・すくない",
+    "type": "choice",
+    "question": "ひだりは 18こ。みぎは 14こ。どちらが おおい？",
+    "choices": [
+      "ひだり",
+      "みぎ"
+    ],
+    "answer": "ひだり",
+    "explanation": "18この ほうが おおいです。"
+  },
+  {
+    "id": "prep-ma-101",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "1、2、3、□、5\n□に はいる かずは？",
+    "choices": [
+      "4",
+      "6",
+      "5",
+      "3"
+    ],
+    "answer": "4",
+    "explanation": "1から 1ずつ ふえているので 4です。"
+  },
+  {
+    "id": "prep-ma-102",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "2、3、4、□、6\n□に はいる かずは？",
+    "choices": [
+      "6",
+      "7",
+      "5",
+      "4"
+    ],
+    "answer": "5",
+    "explanation": "2から 1ずつ ふえているので 5です。"
+  },
+  {
+    "id": "prep-ma-103",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "3、4、5、□、7\n□に はいる かずは？",
+    "choices": [
+      "8",
+      "6",
+      "7",
+      "5"
+    ],
+    "answer": "6",
+    "explanation": "3から 1ずつ ふえているので 6です。"
+  },
+  {
+    "id": "prep-ma-104",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "4、5、6、□、8\n□に はいる かずは？",
+    "choices": [
+      "8",
+      "9",
+      "7",
+      "6"
+    ],
+    "answer": "7",
+    "explanation": "4から 1ずつ ふえているので 7です。"
+  },
+  {
+    "id": "prep-ma-105",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "5、6、7、□、9\n□に はいる かずは？",
+    "choices": [
+      "9",
+      "10",
+      "7",
+      "8"
+    ],
+    "answer": "8",
+    "explanation": "5から 1ずつ ふえているので 8です。"
+  },
+  {
+    "id": "prep-ma-106",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "6、7、8、□、10\n□に はいる かずは？",
+    "choices": [
+      "10",
+      "11",
+      "9",
+      "8"
+    ],
+    "answer": "9",
+    "explanation": "6から 1ずつ ふえているので 9です。"
+  },
+  {
+    "id": "prep-ma-107",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "7、8、9、□、11\n□に はいる かずは？",
+    "choices": [
+      "10",
+      "11",
+      "9",
+      "12"
+    ],
+    "answer": "10",
+    "explanation": "7から 1ずつ ふえているので 10です。"
+  },
+  {
+    "id": "prep-ma-108",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "8、9、10、□、12\n□に はいる かずは？",
+    "choices": [
+      "10",
+      "12",
+      "13",
+      "11"
+    ],
+    "answer": "11",
+    "explanation": "8から 1ずつ ふえているので 11です。"
+  },
+  {
+    "id": "prep-ma-109",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "9、10、11、□、13\n□に はいる かずは？",
+    "choices": [
+      "11",
+      "13",
+      "12",
+      "14"
+    ],
+    "answer": "12",
+    "explanation": "9から 1ずつ ふえているので 12です。"
+  },
+  {
+    "id": "prep-ma-110",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "10、11、12、□、14\n□に はいる かずは？",
+    "choices": [
+      "12",
+      "14",
+      "15",
+      "13"
+    ],
+    "answer": "13",
+    "explanation": "10から 1ずつ ふえているので 13です。"
+  },
+  {
+    "id": "prep-ma-111",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "11、12、13、□、15\n□に はいる かずは？",
+    "choices": [
+      "15",
+      "14",
+      "13",
+      "16"
+    ],
+    "answer": "14",
+    "explanation": "11から 1ずつ ふえているので 14です。"
+  },
+  {
+    "id": "prep-ma-112",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "12、13、14、□、16\n□に はいる かずは？",
+    "choices": [
+      "14",
+      "16",
+      "17",
+      "15"
+    ],
+    "answer": "15",
+    "explanation": "12から 1ずつ ふえているので 15です。"
+  },
+  {
+    "id": "prep-ma-113",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "13、14、15、□、17\n□に はいる かずは？",
+    "choices": [
+      "17",
+      "18",
+      "15",
+      "16"
+    ],
+    "answer": "16",
+    "explanation": "13から 1ずつ ふえているので 16です。"
+  },
+  {
+    "id": "prep-ma-114",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "14、15、16、□、18\n□に はいる かずは？",
+    "choices": [
+      "16",
+      "18",
+      "17",
+      "19"
+    ],
+    "answer": "17",
+    "explanation": "14から 1ずつ ふえているので 17です。"
+  },
+  {
+    "id": "prep-ma-115",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "15、16、17、□、19\n□に はいる かずは？",
+    "choices": [
+      "18",
+      "19",
+      "17",
+      "20"
+    ],
+    "answer": "18",
+    "explanation": "15から 1ずつ ふえているので 18です。"
+  },
+  {
+    "id": "prep-ma-116",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "1、2、3、□、5\n□に はいる かずは？",
+    "choices": [
+      "3",
+      "6",
+      "4",
+      "5"
+    ],
+    "answer": "4",
+    "explanation": "1から 1ずつ ふえているので 4です。"
+  },
+  {
+    "id": "prep-ma-117",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "2、3、4、□、6\n□に はいる かずは？",
+    "choices": [
+      "5",
+      "7",
+      "6",
+      "4"
+    ],
+    "answer": "5",
+    "explanation": "2から 1ずつ ふえているので 5です。"
+  },
+  {
+    "id": "prep-ma-118",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "3、4、5、□、7\n□に はいる かずは？",
+    "choices": [
+      "7",
+      "5",
+      "8",
+      "6"
+    ],
+    "answer": "6",
+    "explanation": "3から 1ずつ ふえているので 6です。"
+  },
+  {
+    "id": "prep-ma-119",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "4、5、6、□、8\n□に はいる かずは？",
+    "choices": [
+      "6",
+      "7",
+      "9",
+      "8"
+    ],
+    "answer": "7",
+    "explanation": "4から 1ずつ ふえているので 7です。"
+  },
+  {
+    "id": "prep-ma-120",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "5、6、7、□、9\n□に はいる かずは？",
+    "choices": [
+      "10",
+      "7",
+      "8",
+      "9"
+    ],
+    "answer": "8",
+    "explanation": "5から 1ずつ ふえているので 8です。"
+  },
+  {
+    "id": "prep-ma-121",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "6、7、8、□、10\n□に はいる かずは？",
+    "choices": [
+      "8",
+      "10",
+      "11",
+      "9"
+    ],
+    "answer": "9",
+    "explanation": "6から 1ずつ ふえているので 9です。"
+  },
+  {
+    "id": "prep-ma-122",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "7、8、9、□、11\n□に はいる かずは？",
+    "choices": [
+      "11",
+      "10",
+      "12",
+      "9"
+    ],
+    "answer": "10",
+    "explanation": "7から 1ずつ ふえているので 10です。"
+  },
+  {
+    "id": "prep-ma-123",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "8、9、10、□、12\n□に はいる かずは？",
+    "choices": [
+      "10",
+      "12",
+      "13",
+      "11"
+    ],
+    "answer": "11",
+    "explanation": "8から 1ずつ ふえているので 11です。"
+  },
+  {
+    "id": "prep-ma-124",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "9、10、11、□、13\n□に はいる かずは？",
+    "choices": [
+      "13",
+      "12",
+      "14",
+      "11"
+    ],
+    "answer": "12",
+    "explanation": "9から 1ずつ ふえているので 12です。"
+  },
+  {
+    "id": "prep-ma-125",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "10、11、12、□、14\n□に はいる かずは？",
+    "choices": [
+      "12",
+      "13",
+      "15",
+      "14"
+    ],
+    "answer": "13",
+    "explanation": "10から 1ずつ ふえているので 13です。"
+  },
+  {
+    "id": "prep-ma-126",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "11、12、13、□、15\n□に はいる かずは？",
+    "choices": [
+      "16",
+      "15",
+      "14",
+      "13"
+    ],
+    "answer": "14",
+    "explanation": "11から 1ずつ ふえているので 14です。"
+  },
+  {
+    "id": "prep-ma-127",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "12、13、14、□、16\n□に はいる かずは？",
+    "choices": [
+      "16",
+      "17",
+      "15",
+      "14"
+    ],
+    "answer": "15",
+    "explanation": "12から 1ずつ ふえているので 15です。"
+  },
+  {
+    "id": "prep-ma-128",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "13、14、15、□、17\n□に はいる かずは？",
+    "choices": [
+      "18",
+      "16",
+      "15",
+      "17"
+    ],
+    "answer": "16",
+    "explanation": "13から 1ずつ ふえているので 16です。"
+  },
+  {
+    "id": "prep-ma-129",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "14、15、16、□、18\n□に はいる かずは？",
+    "choices": [
+      "18",
+      "16",
+      "17",
+      "19"
+    ],
+    "answer": "17",
+    "explanation": "14から 1ずつ ふえているので 17です。"
+  },
+  {
+    "id": "prep-ma-130",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "15、16、17、□、19\n□に はいる かずは？",
+    "choices": [
+      "18",
+      "20",
+      "19",
+      "17"
+    ],
+    "answer": "18",
+    "explanation": "15から 1ずつ ふえているので 18です。"
+  },
+  {
+    "id": "prep-ma-131",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "1、2、3、□、5\n□に はいる かずは？",
+    "choices": [
+      "4",
+      "6",
+      "5",
+      "3"
+    ],
+    "answer": "4",
+    "explanation": "1から 1ずつ ふえているので 4です。"
+  },
+  {
+    "id": "prep-ma-132",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "2、3、4、□、6\n□に はいる かずは？",
+    "choices": [
+      "4",
+      "7",
+      "5",
+      "6"
+    ],
+    "answer": "5",
+    "explanation": "2から 1ずつ ふえているので 5です。"
+  },
+  {
+    "id": "prep-ma-133",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "3、4、5、□、7\n□に はいる かずは？",
+    "choices": [
+      "7",
+      "5",
+      "8",
+      "6"
+    ],
+    "answer": "6",
+    "explanation": "3から 1ずつ ふえているので 6です。"
+  },
+  {
+    "id": "prep-ma-134",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "4、5、6、□、8\n□に はいる かずは？",
+    "choices": [
+      "9",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": "7",
+    "explanation": "4から 1ずつ ふえているので 7です。"
+  },
+  {
+    "id": "prep-ma-135",
+    "subject": "math",
+    "unit": "かずの じゅんばん",
+    "type": "choice",
+    "question": "5、6、7、□、9\n□に はいる かずは？",
+    "choices": [
+      "8",
+      "10",
+      "7",
+      "9"
+    ],
+    "answer": "8",
+    "explanation": "5から 1ずつ ふえているので 8です。"
+  },
+  {
+    "id": "prep-ma-136",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "3 ＋ 7 は いくつ？",
+    "choices": [
+      "9",
+      "11",
+      "10",
+      "4"
+    ],
+    "answer": "10",
+    "explanation": "3と 7を あわせると 10です。"
+  },
+  {
+    "id": "prep-ma-137",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "5 ＋ 4 は いくつ？",
+    "choices": [
+      "9",
+      "10",
+      "8",
+      "1"
+    ],
+    "answer": "9",
+    "explanation": "5と 4を あわせると 9です。"
+  },
+  {
+    "id": "prep-ma-138",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "6 ＋ 3 は いくつ？",
+    "choices": [
+      "10",
+      "9",
+      "3",
+      "8"
+    ],
+    "answer": "9",
+    "explanation": "6と 3を あわせると 9です。"
+  },
+  {
+    "id": "prep-ma-139",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "10 ＋ 0 は いくつ？",
+    "choices": [
+      "9",
+      "11",
+      "わからない",
+      "10"
+    ],
+    "answer": "10",
+    "explanation": "10と 0を あわせると 10です。"
+  },
+  {
+    "id": "prep-ma-140",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "4 ＋ 2 は いくつ？",
+    "choices": [
+      "6",
+      "2",
+      "5",
+      "7"
+    ],
+    "answer": "6",
+    "explanation": "4と 2を あわせると 6です。"
+  },
+  {
+    "id": "prep-ma-141",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "6 ＋ 2 は いくつ？",
+    "choices": [
+      "9",
+      "7",
+      "8",
+      "4"
+    ],
+    "answer": "8",
+    "explanation": "6と 2を あわせると 8です。"
+  },
+  {
+    "id": "prep-ma-142",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "5 ＋ 1 は いくつ？",
+    "choices": [
+      "6",
+      "7",
+      "5",
+      "4"
+    ],
+    "answer": "6",
+    "explanation": "5と 1を あわせると 6です。"
+  },
+  {
+    "id": "prep-ma-143",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "1 ＋ 3 は いくつ？",
+    "choices": [
+      "2",
+      "5",
+      "3",
+      "4"
+    ],
+    "answer": "4",
+    "explanation": "1と 3を あわせると 4です。"
+  },
+  {
+    "id": "prep-ma-144",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "3 ＋ 3 は いくつ？",
+    "choices": [
+      "6",
+      "7",
+      "5",
+      "0"
+    ],
+    "answer": "6",
+    "explanation": "3と 3を あわせると 6です。"
+  },
+  {
+    "id": "prep-ma-145",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "2 ＋ 0 は いくつ？",
+    "choices": [
+      "1",
+      "わからない",
+      "3",
+      "2"
+    ],
+    "answer": "2",
+    "explanation": "2と 0を あわせると 2です。"
+  },
+  {
+    "id": "prep-ma-146",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "5 ＋ 0 は いくつ？",
+    "choices": [
+      "わからない",
+      "6",
+      "4",
+      "5"
+    ],
+    "answer": "5",
+    "explanation": "5と 0を あわせると 5です。"
+  },
+  {
+    "id": "prep-ma-147",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "0 ＋ 10 は いくつ？",
+    "choices": [
+      "9",
+      "11",
+      "10",
+      "わからない"
+    ],
+    "answer": "10",
+    "explanation": "0と 10を あわせると 10です。"
+  },
+  {
+    "id": "prep-ma-148",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "2 ＋ 2 は いくつ？",
+    "choices": [
+      "3",
+      "4",
+      "0",
+      "5"
+    ],
+    "answer": "4",
+    "explanation": "2と 2を あわせると 4です。"
+  },
+  {
+    "id": "prep-ma-149",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "0 ＋ 6 は いくつ？",
+    "choices": [
+      "わからない",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": "6",
+    "explanation": "0と 6を あわせると 6です。"
+  },
+  {
+    "id": "prep-ma-150",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "1 ＋ 1 は いくつ？",
+    "choices": [
+      "2",
+      "3",
+      "1",
+      "0"
+    ],
+    "answer": "2",
+    "explanation": "1と 1を あわせると 2です。"
+  },
+  {
+    "id": "prep-ma-151",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "2 ＋ 8 は いくつ？",
+    "choices": [
+      "6",
+      "9",
+      "10",
+      "11"
+    ],
+    "answer": "10",
+    "explanation": "2と 8を あわせると 10です。"
+  },
+  {
+    "id": "prep-ma-152",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "8 ＋ 1 は いくつ？",
+    "choices": [
+      "10",
+      "7",
+      "9",
+      "8"
+    ],
+    "answer": "9",
+    "explanation": "8と 1を あわせると 9です。"
+  },
+  {
+    "id": "prep-ma-153",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "4 ＋ 3 は いくつ？",
+    "choices": [
+      "8",
+      "7",
+      "6",
+      "1"
+    ],
+    "answer": "7",
+    "explanation": "4と 3を あわせると 7です。"
+  },
+  {
+    "id": "prep-ma-154",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "3 ＋ 4 は いくつ？",
+    "choices": [
+      "8",
+      "6",
+      "1",
+      "7"
+    ],
+    "answer": "7",
+    "explanation": "3と 4を あわせると 7です。"
+  },
+  {
+    "id": "prep-ma-155",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "4 ＋ 1 は いくつ？",
+    "choices": [
+      "3",
+      "4",
+      "6",
+      "5"
+    ],
+    "answer": "5",
+    "explanation": "4と 1を あわせると 5です。"
+  },
+  {
+    "id": "prep-ma-156",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "0 ＋ 3 は いくつ？",
+    "choices": [
+      "わからない",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": "3",
+    "explanation": "0と 3を あわせると 3です。"
+  },
+  {
+    "id": "prep-ma-157",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "0 ＋ 5 は いくつ？",
+    "choices": [
+      "6",
+      "わからない",
+      "4",
+      "5"
+    ],
+    "answer": "5",
+    "explanation": "0と 5を あわせると 5です。"
+  },
+  {
+    "id": "prep-ma-158",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "4 ＋ 5 は いくつ？",
+    "choices": [
+      "9",
+      "10",
+      "8",
+      "1"
+    ],
+    "answer": "9",
+    "explanation": "4と 5を あわせると 9です。"
+  },
+  {
+    "id": "prep-ma-159",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "2 ＋ 6 は いくつ？",
+    "choices": [
+      "7",
+      "4",
+      "8",
+      "9"
+    ],
+    "answer": "8",
+    "explanation": "2と 6を あわせると 8です。"
+  },
+  {
+    "id": "prep-ma-160",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "3 ＋ 6 は いくつ？",
+    "choices": [
+      "9",
+      "10",
+      "3",
+      "8"
+    ],
+    "answer": "9",
+    "explanation": "3と 6を あわせると 9です。"
+  },
+  {
+    "id": "prep-ma-161",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "0 ＋ 4 は いくつ？",
+    "choices": [
+      "4",
+      "5",
+      "3",
+      "わからない"
+    ],
+    "answer": "4",
+    "explanation": "0と 4を あわせると 4です。"
+  },
+  {
+    "id": "prep-ma-162",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "7 ＋ 2 は いくつ？",
+    "choices": [
+      "10",
+      "8",
+      "5",
+      "9"
+    ],
+    "answer": "9",
+    "explanation": "7と 2を あわせると 9です。"
+  },
+  {
+    "id": "prep-ma-163",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "5 ＋ 2 は いくつ？",
+    "choices": [
+      "7",
+      "8",
+      "6",
+      "3"
+    ],
+    "answer": "7",
+    "explanation": "5と 2を あわせると 7です。"
+  },
+  {
+    "id": "prep-ma-164",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "3 ＋ 2 は いくつ？",
+    "choices": [
+      "6",
+      "4",
+      "5",
+      "1"
+    ],
+    "answer": "5",
+    "explanation": "3と 2を あわせると 5です。"
+  },
+  {
+    "id": "prep-ma-165",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "3 ＋ 0 は いくつ？",
+    "choices": [
+      "4",
+      "わからない",
+      "3",
+      "2"
+    ],
+    "answer": "3",
+    "explanation": "3と 0を あわせると 3です。"
+  },
+  {
+    "id": "prep-ma-166",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "1 ＋ 5 は いくつ？",
+    "choices": [
+      "7",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": "6",
+    "explanation": "1と 5を あわせると 6です。"
+  },
+  {
+    "id": "prep-ma-167",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "2 ＋ 7 は いくつ？",
+    "choices": [
+      "9",
+      "8",
+      "5",
+      "10"
+    ],
+    "answer": "9",
+    "explanation": "2と 7を あわせると 9です。"
+  },
+  {
+    "id": "prep-ma-168",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "6 ＋ 4 は いくつ？",
+    "choices": [
+      "10",
+      "9",
+      "2",
+      "11"
+    ],
+    "answer": "10",
+    "explanation": "6と 4を あわせると 10です。"
+  },
+  {
+    "id": "prep-ma-169",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "0 ＋ 0 は いくつ？",
+    "choices": [
+      "わからない",
+      "どれでもない",
+      "1",
+      "0"
+    ],
+    "answer": "0",
+    "explanation": "0と 0を あわせると 0です。"
+  },
+  {
+    "id": "prep-ma-170",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "2 ＋ 5 は いくつ？",
+    "choices": [
+      "7",
+      "8",
+      "6",
+      "3"
+    ],
+    "answer": "7",
+    "explanation": "2と 5を あわせると 7です。"
+  },
+  {
+    "id": "prep-ma-171",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "7 ＋ 0 は いくつ？",
+    "choices": [
+      "7",
+      "わからない",
+      "6",
+      "8"
+    ],
+    "answer": "7",
+    "explanation": "7と 0を あわせると 7です。"
+  },
+  {
+    "id": "prep-ma-172",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "9 ＋ 1 は いくつ？",
+    "choices": [
+      "10",
+      "8",
+      "11",
+      "9"
+    ],
+    "answer": "10",
+    "explanation": "9と 1を あわせると 10です。"
+  },
+  {
+    "id": "prep-ma-173",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "2 ＋ 1 は いくつ？",
+    "choices": [
+      "3",
+      "1",
+      "2",
+      "4"
+    ],
+    "answer": "3",
+    "explanation": "2と 1を あわせると 3です。"
+  },
+  {
+    "id": "prep-ma-174",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "0 ＋ 2 は いくつ？",
+    "choices": [
+      "1",
+      "わからない",
+      "2",
+      "3"
+    ],
+    "answer": "2",
+    "explanation": "0と 2を あわせると 2です。"
+  },
+  {
+    "id": "prep-ma-175",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "3 ＋ 1 は いくつ？",
+    "choices": [
+      "2",
+      "5",
+      "4",
+      "3"
+    ],
+    "answer": "4",
+    "explanation": "3と 1を あわせると 4です。"
+  },
+  {
+    "id": "prep-ma-176",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "0 ＋ 9 は いくつ？",
+    "choices": [
+      "10",
+      "わからない",
+      "8",
+      "9"
+    ],
+    "answer": "9",
+    "explanation": "0と 9を あわせると 9です。"
+  },
+  {
+    "id": "prep-ma-177",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "3 ＋ 5 は いくつ？",
+    "choices": [
+      "9",
+      "8",
+      "7",
+      "2"
+    ],
+    "answer": "8",
+    "explanation": "3と 5を あわせると 8です。"
+  },
+  {
+    "id": "prep-ma-178",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "4 ＋ 0 は いくつ？",
+    "choices": [
+      "3",
+      "わからない",
+      "5",
+      "4"
+    ],
+    "answer": "4",
+    "explanation": "4と 0を あわせると 4です。"
+  },
+  {
+    "id": "prep-ma-179",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "1 ＋ 0 は いくつ？",
+    "choices": [
+      "1",
+      "わからない",
+      "2",
+      "0"
+    ],
+    "answer": "1",
+    "explanation": "1と 0を あわせると 1です。"
+  },
+  {
+    "id": "prep-ma-180",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "0 ＋ 8 は いくつ？",
+    "choices": [
+      "7",
+      "8",
+      "わからない",
+      "9"
+    ],
+    "answer": "8",
+    "explanation": "0と 8を あわせると 8です。"
+  },
+  {
+    "id": "prep-ma-181",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "4 ＋ 4 は いくつ？",
+    "choices": [
+      "7",
+      "8",
+      "0",
+      "9"
+    ],
+    "answer": "8",
+    "explanation": "4と 4を あわせると 8です。"
+  },
+  {
+    "id": "prep-ma-182",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "6 ＋ 1 は いくつ？",
+    "choices": [
+      "7",
+      "5",
+      "8",
+      "6"
+    ],
+    "answer": "7",
+    "explanation": "6と 1を あわせると 7です。"
+  },
+  {
+    "id": "prep-ma-183",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "5 ＋ 3 は いくつ？",
+    "choices": [
+      "9",
+      "2",
+      "8",
+      "7"
+    ],
+    "answer": "8",
+    "explanation": "5と 3を あわせると 8です。"
+  },
+  {
+    "id": "prep-ma-184",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "5 ＋ 5 は いくつ？",
+    "choices": [
+      "0",
+      "11",
+      "10",
+      "9"
+    ],
+    "answer": "10",
+    "explanation": "5と 5を あわせると 10です。"
+  },
+  {
+    "id": "prep-ma-185",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "1 ＋ 4 は いくつ？",
+    "choices": [
+      "5",
+      "3",
+      "6",
+      "4"
+    ],
+    "answer": "5",
+    "explanation": "1と 4を あわせると 5です。"
+  },
+  {
+    "id": "prep-ma-186",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "1 ＋ 8 は いくつ？",
+    "choices": [
+      "10",
+      "7",
+      "9",
+      "8"
+    ],
+    "answer": "9",
+    "explanation": "1と 8を あわせると 9です。"
+  },
+  {
+    "id": "prep-ma-187",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "1 ＋ 7 は いくつ？",
+    "choices": [
+      "7",
+      "9",
+      "6",
+      "8"
+    ],
+    "answer": "8",
+    "explanation": "1と 7を あわせると 8です。"
+  },
+  {
+    "id": "prep-ma-188",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "6 ＋ 0 は いくつ？",
+    "choices": [
+      "7",
+      "5",
+      "わからない",
+      "6"
+    ],
+    "answer": "6",
+    "explanation": "6と 0を あわせると 6です。"
+  },
+  {
+    "id": "prep-ma-189",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "9 ＋ 0 は いくつ？",
+    "choices": [
+      "10",
+      "9",
+      "わからない",
+      "8"
+    ],
+    "answer": "9",
+    "explanation": "9と 0を あわせると 9です。"
+  },
+  {
+    "id": "prep-ma-190",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "7 ＋ 3 は いくつ？",
+    "choices": [
+      "11",
+      "9",
+      "10",
+      "4"
+    ],
+    "answer": "10",
+    "explanation": "7と 3を あわせると 10です。"
+  },
+  {
+    "id": "prep-ma-191",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "2 ＋ 3 は いくつ？",
+    "choices": [
+      "6",
+      "1",
+      "4",
+      "5"
+    ],
+    "answer": "5",
+    "explanation": "2と 3を あわせると 5です。"
+  },
+  {
+    "id": "prep-ma-192",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "8 ＋ 0 は いくつ？",
+    "choices": [
+      "7",
+      "わからない",
+      "8",
+      "9"
+    ],
+    "answer": "8",
+    "explanation": "8と 0を あわせると 8です。"
+  },
+  {
+    "id": "prep-ma-193",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "0 ＋ 7 は いくつ？",
+    "choices": [
+      "7",
+      "6",
+      "8",
+      "わからない"
+    ],
+    "answer": "7",
+    "explanation": "0と 7を あわせると 7です。"
+  },
+  {
+    "id": "prep-ma-194",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "1 ＋ 6 は いくつ？",
+    "choices": [
+      "5",
+      "8",
+      "7",
+      "6"
+    ],
+    "answer": "7",
+    "explanation": "1と 6を あわせると 7です。"
+  },
+  {
+    "id": "prep-ma-195",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "2 ＋ 4 は いくつ？",
+    "choices": [
+      "7",
+      "6",
+      "2",
+      "5"
+    ],
+    "answer": "6",
+    "explanation": "2と 4を あわせると 6です。"
+  },
+  {
+    "id": "prep-ma-196",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "7 ＋ 1 は いくつ？",
+    "choices": [
+      "9",
+      "7",
+      "6",
+      "8"
+    ],
+    "answer": "8",
+    "explanation": "7と 1を あわせると 8です。"
+  },
+  {
+    "id": "prep-ma-197",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "1 ＋ 2 は いくつ？",
+    "choices": [
+      "3",
+      "1",
+      "4",
+      "2"
+    ],
+    "answer": "3",
+    "explanation": "1と 2を あわせると 3です。"
+  },
+  {
+    "id": "prep-ma-198",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "4 ＋ 6 は いくつ？",
+    "choices": [
+      "9",
+      "10",
+      "2",
+      "11"
+    ],
+    "answer": "10",
+    "explanation": "4と 6を あわせると 10です。"
+  },
+  {
+    "id": "prep-ma-199",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "0 ＋ 1 は いくつ？",
+    "choices": [
+      "2",
+      "1",
+      "わからない",
+      "0"
+    ],
+    "answer": "1",
+    "explanation": "0と 1を あわせると 1です。"
+  },
+  {
+    "id": "prep-ma-200",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "8 ＋ 2 は いくつ？",
+    "choices": [
+      "9",
+      "10",
+      "6",
+      "11"
+    ],
+    "answer": "10",
+    "explanation": "8と 2を あわせると 10です。"
+  },
+  {
+    "id": "prep-ma-201",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "1 ＋ 9 は いくつ？",
+    "choices": [
+      "8",
+      "10",
+      "11",
+      "9"
+    ],
+    "answer": "10",
+    "explanation": "1と 9を あわせると 10です。"
+  },
+  {
+    "id": "prep-ma-202",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "3 ＋ 7 は いくつ？",
+    "choices": [
+      "4",
+      "10",
+      "9",
+      "11"
+    ],
+    "answer": "10",
+    "explanation": "3と 7を あわせると 10です。"
+  },
+  {
+    "id": "prep-ma-203",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "5 ＋ 4 は いくつ？",
+    "choices": [
+      "8",
+      "10",
+      "9",
+      "1"
+    ],
+    "answer": "9",
+    "explanation": "5と 4を あわせると 9です。"
+  },
+  {
+    "id": "prep-ma-204",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "6 ＋ 3 は いくつ？",
+    "choices": [
+      "8",
+      "10",
+      "3",
+      "9"
+    ],
+    "answer": "9",
+    "explanation": "6と 3を あわせると 9です。"
+  },
+  {
+    "id": "prep-ma-205",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "10 ＋ 0 は いくつ？",
+    "choices": [
+      "わからない",
+      "10",
+      "11",
+      "9"
+    ],
+    "answer": "10",
+    "explanation": "10と 0を あわせると 10です。"
+  },
+  {
+    "id": "prep-ma-206",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "4 ＋ 2 は いくつ？",
+    "choices": [
+      "5",
+      "6",
+      "7",
+      "2"
+    ],
+    "answer": "6",
+    "explanation": "4と 2を あわせると 6です。"
+  },
+  {
+    "id": "prep-ma-207",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "6 ＋ 2 は いくつ？",
+    "choices": [
+      "7",
+      "4",
+      "8",
+      "9"
+    ],
+    "answer": "8",
+    "explanation": "6と 2を あわせると 8です。"
+  },
+  {
+    "id": "prep-ma-208",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "5 ＋ 1 は いくつ？",
+    "choices": [
+      "4",
+      "6",
+      "7",
+      "5"
+    ],
+    "answer": "6",
+    "explanation": "5と 1を あわせると 6です。"
+  },
+  {
+    "id": "prep-ma-209",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "1 ＋ 3 は いくつ？",
+    "choices": [
+      "3",
+      "5",
+      "2",
+      "4"
+    ],
+    "answer": "4",
+    "explanation": "1と 3を あわせると 4です。"
+  },
+  {
+    "id": "prep-ma-210",
+    "subject": "math",
+    "unit": "たしざん",
+    "type": "choice",
+    "question": "3 ＋ 3 は いくつ？",
+    "choices": [
+      "7",
+      "5",
+      "6",
+      "0"
+    ],
+    "answer": "6",
+    "explanation": "3と 3を あわせると 6です。"
+  },
+  {
+    "id": "prep-ma-211",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "10 － 4 は いくつ？",
+    "choices": [
+      "5",
+      "6",
+      "14",
+      "7"
+    ],
+    "answer": "6",
+    "explanation": "10から 4を とると 6です。"
+  },
+  {
+    "id": "prep-ma-212",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "6 － 2 は いくつ？",
+    "choices": [
+      "4",
+      "5",
+      "3",
+      "8"
+    ],
+    "answer": "4",
+    "explanation": "6から 2を とると 4です。"
+  },
+  {
+    "id": "prep-ma-213",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "7 － 7 は いくつ？",
+    "choices": [
+      "0",
+      "わからない",
+      "14",
+      "1"
+    ],
+    "answer": "0",
+    "explanation": "7から 7を とると 0です。"
+  },
+  {
+    "id": "prep-ma-214",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "6 － 1 は いくつ？",
+    "choices": [
+      "5",
+      "4",
+      "7",
+      "6"
+    ],
+    "answer": "5",
+    "explanation": "6から 1を とると 5です。"
+  },
+  {
+    "id": "prep-ma-215",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "9 － 6 は いくつ？",
+    "choices": [
+      "4",
+      "3",
+      "15",
+      "2"
+    ],
+    "answer": "3",
+    "explanation": "9から 6を とると 3です。"
+  },
+  {
+    "id": "prep-ma-216",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "9 － 7 は いくつ？",
+    "choices": [
+      "2",
+      "16",
+      "3",
+      "1"
+    ],
+    "answer": "2",
+    "explanation": "9から 7を とると 2です。"
+  },
+  {
+    "id": "prep-ma-217",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "9 － 0 は いくつ？",
+    "choices": [
+      "10",
+      "9",
+      "8",
+      "わからない"
+    ],
+    "answer": "9",
+    "explanation": "9から 0を とると 9です。"
+  },
+  {
+    "id": "prep-ma-218",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "10 － 0 は いくつ？",
+    "choices": [
+      "11",
+      "10",
+      "わからない",
+      "9"
+    ],
+    "answer": "10",
+    "explanation": "10から 0を とると 10です。"
+  },
+  {
+    "id": "prep-ma-219",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "7 － 2 は いくつ？",
+    "choices": [
+      "9",
+      "6",
+      "4",
+      "5"
+    ],
+    "answer": "5",
+    "explanation": "7から 2を とると 5です。"
+  },
+  {
+    "id": "prep-ma-220",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "10 － 6 は いくつ？",
+    "choices": [
+      "3",
+      "5",
+      "4",
+      "16"
+    ],
+    "answer": "4",
+    "explanation": "10から 6を とると 4です。"
+  },
+  {
+    "id": "prep-ma-221",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "4 － 0 は いくつ？",
+    "choices": [
+      "わからない",
+      "3",
+      "5",
+      "4"
+    ],
+    "answer": "4",
+    "explanation": "4から 0を とると 4です。"
+  },
+  {
+    "id": "prep-ma-222",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "9 － 9 は いくつ？",
+    "choices": [
+      "1",
+      "0",
+      "わからない",
+      "18"
+    ],
+    "answer": "0",
+    "explanation": "9から 9を とると 0です。"
+  },
+  {
+    "id": "prep-ma-223",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "8 － 5 は いくつ？",
+    "choices": [
+      "4",
+      "13",
+      "2",
+      "3"
+    ],
+    "answer": "3",
+    "explanation": "8から 5を とると 3です。"
+  },
+  {
+    "id": "prep-ma-224",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "4 － 4 は いくつ？",
+    "choices": [
+      "0",
+      "1",
+      "8",
+      "わからない"
+    ],
+    "answer": "0",
+    "explanation": "4から 4を とると 0です。"
+  },
+  {
+    "id": "prep-ma-225",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "8 － 3 は いくつ？",
+    "choices": [
+      "5",
+      "4",
+      "6",
+      "11"
+    ],
+    "answer": "5",
+    "explanation": "8から 3を とると 5です。"
+  },
+  {
+    "id": "prep-ma-226",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "6 － 4 は いくつ？",
+    "choices": [
+      "2",
+      "1",
+      "10",
+      "3"
+    ],
+    "answer": "2",
+    "explanation": "6から 4を とると 2です。"
+  },
+  {
+    "id": "prep-ma-227",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "6 － 3 は いくつ？",
+    "choices": [
+      "9",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": "3",
+    "explanation": "6から 3を とると 3です。"
+  },
+  {
+    "id": "prep-ma-228",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "10 － 2 は いくつ？",
+    "choices": [
+      "9",
+      "7",
+      "12",
+      "8"
+    ],
+    "answer": "8",
+    "explanation": "10から 2を とると 8です。"
+  },
+  {
+    "id": "prep-ma-229",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "3 － 0 は いくつ？",
+    "choices": [
+      "4",
+      "3",
+      "2",
+      "わからない"
+    ],
+    "answer": "3",
+    "explanation": "3から 0を とると 3です。"
+  },
+  {
+    "id": "prep-ma-230",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "8 － 6 は いくつ？",
+    "choices": [
+      "2",
+      "3",
+      "1",
+      "14"
+    ],
+    "answer": "2",
+    "explanation": "8から 6を とると 2です。"
+  },
+  {
+    "id": "prep-ma-231",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "7 － 0 は いくつ？",
+    "choices": [
+      "6",
+      "わからない",
+      "7",
+      "8"
+    ],
+    "answer": "7",
+    "explanation": "7から 0を とると 7です。"
+  },
+  {
+    "id": "prep-ma-232",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "5 － 1 は いくつ？",
+    "choices": [
+      "6",
+      "5",
+      "4",
+      "3"
+    ],
+    "answer": "4",
+    "explanation": "5から 1を とると 4です。"
+  },
+  {
+    "id": "prep-ma-233",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "2 － 1 は いくつ？",
+    "choices": [
+      "3",
+      "0",
+      "2",
+      "1"
+    ],
+    "answer": "1",
+    "explanation": "2から 1を とると 1です。"
+  },
+  {
+    "id": "prep-ma-234",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "8 － 8 は いくつ？",
+    "choices": [
+      "1",
+      "わからない",
+      "16",
+      "0"
+    ],
+    "answer": "0",
+    "explanation": "8から 8を とると 0です。"
+  },
+  {
+    "id": "prep-ma-235",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "8 － 0 は いくつ？",
+    "choices": [
+      "8",
+      "9",
+      "7",
+      "わからない"
+    ],
+    "answer": "8",
+    "explanation": "8から 0を とると 8です。"
+  },
+  {
+    "id": "prep-ma-236",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "5 － 3 は いくつ？",
+    "choices": [
+      "2",
+      "8",
+      "1",
+      "3"
+    ],
+    "answer": "2",
+    "explanation": "5から 3を とると 2です。"
+  },
+  {
+    "id": "prep-ma-237",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "7 － 5 は いくつ？",
+    "choices": [
+      "2",
+      "12",
+      "1",
+      "3"
+    ],
+    "answer": "2",
+    "explanation": "7から 5を とると 2です。"
+  },
+  {
+    "id": "prep-ma-238",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "1 － 0 は いくつ？",
+    "choices": [
+      "わからない",
+      "0",
+      "1",
+      "2"
+    ],
+    "answer": "1",
+    "explanation": "1から 0を とると 1です。"
+  },
+  {
+    "id": "prep-ma-239",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "7 － 3 は いくつ？",
+    "choices": [
+      "10",
+      "5",
+      "3",
+      "4"
+    ],
+    "answer": "4",
+    "explanation": "7から 3を とると 4です。"
+  },
+  {
+    "id": "prep-ma-240",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "9 － 8 は いくつ？",
+    "choices": [
+      "1",
+      "0",
+      "2",
+      "17"
+    ],
+    "answer": "1",
+    "explanation": "9から 8を とると 1です。"
+  },
+  {
+    "id": "prep-ma-241",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "8 － 1 は いくつ？",
+    "choices": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "answer": "7",
+    "explanation": "8から 1を とると 7です。"
+  },
+  {
+    "id": "prep-ma-242",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "10 － 9 は いくつ？",
+    "choices": [
+      "0",
+      "1",
+      "2",
+      "19"
+    ],
+    "answer": "1",
+    "explanation": "10から 9を とると 1です。"
+  },
+  {
+    "id": "prep-ma-243",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "8 － 2 は いくつ？",
+    "choices": [
+      "10",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": "6",
+    "explanation": "8から 2を とると 6です。"
+  },
+  {
+    "id": "prep-ma-244",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "7 － 6 は いくつ？",
+    "choices": [
+      "13",
+      "1",
+      "2",
+      "0"
+    ],
+    "answer": "1",
+    "explanation": "7から 6を とると 1です。"
+  },
+  {
+    "id": "prep-ma-245",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "9 － 4 は いくつ？",
+    "choices": [
+      "13",
+      "5",
+      "6",
+      "4"
+    ],
+    "answer": "5",
+    "explanation": "9から 4を とると 5です。"
+  },
+  {
+    "id": "prep-ma-246",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "4 － 1 は いくつ？",
+    "choices": [
+      "3",
+      "5",
+      "4",
+      "2"
+    ],
+    "answer": "3",
+    "explanation": "4から 1を とると 3です。"
+  },
+  {
+    "id": "prep-ma-247",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "3 － 3 は いくつ？",
+    "choices": [
+      "わからない",
+      "6",
+      "0",
+      "1"
+    ],
+    "answer": "0",
+    "explanation": "3から 3を とると 0です。"
+  },
+  {
+    "id": "prep-ma-248",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "5 － 5 は いくつ？",
+    "choices": [
+      "0",
+      "1",
+      "わからない",
+      "10"
+    ],
+    "answer": "0",
+    "explanation": "5から 5を とると 0です。"
+  },
+  {
+    "id": "prep-ma-249",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "10 － 8 は いくつ？",
+    "choices": [
+      "1",
+      "18",
+      "3",
+      "2"
+    ],
+    "answer": "2",
+    "explanation": "10から 8を とると 2です。"
+  },
+  {
+    "id": "prep-ma-250",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "4 － 3 は いくつ？",
+    "choices": [
+      "0",
+      "1",
+      "2",
+      "7"
+    ],
+    "answer": "1",
+    "explanation": "4から 3を とると 1です。"
+  },
+  {
+    "id": "prep-ma-251",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "7 － 4 は いくつ？",
+    "choices": [
+      "11",
+      "3",
+      "4",
+      "2"
+    ],
+    "answer": "3",
+    "explanation": "7から 4を とると 3です。"
+  },
+  {
+    "id": "prep-ma-252",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "5 － 0 は いくつ？",
+    "choices": [
+      "わからない",
+      "5",
+      "6",
+      "4"
+    ],
+    "answer": "5",
+    "explanation": "5から 0を とると 5です。"
+  },
+  {
+    "id": "prep-ma-253",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "10 － 1 は いくつ？",
+    "choices": [
+      "11",
+      "9",
+      "10",
+      "8"
+    ],
+    "answer": "9",
+    "explanation": "10から 1を とると 9です。"
+  },
+  {
+    "id": "prep-ma-254",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "10 － 3 は いくつ？",
+    "choices": [
+      "6",
+      "13",
+      "7",
+      "8"
+    ],
+    "answer": "7",
+    "explanation": "10から 3を とると 7です。"
+  },
+  {
+    "id": "prep-ma-255",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "8 － 4 は いくつ？",
+    "choices": [
+      "3",
+      "12",
+      "5",
+      "4"
+    ],
+    "answer": "4",
+    "explanation": "8から 4を とると 4です。"
+  },
+  {
+    "id": "prep-ma-256",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "2 － 0 は いくつ？",
+    "choices": [
+      "2",
+      "わからない",
+      "1",
+      "3"
+    ],
+    "answer": "2",
+    "explanation": "2から 0を とると 2です。"
+  },
+  {
+    "id": "prep-ma-257",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "6 － 5 は いくつ？",
+    "choices": [
+      "11",
+      "0",
+      "1",
+      "2"
+    ],
+    "answer": "1",
+    "explanation": "6から 5を とると 1です。"
+  },
+  {
+    "id": "prep-ma-258",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "10 － 10 は いくつ？",
+    "choices": [
+      "0",
+      "わからない",
+      "1",
+      "20"
+    ],
+    "answer": "0",
+    "explanation": "10から 10を とると 0です。"
+  },
+  {
+    "id": "prep-ma-259",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "10 － 5 は いくつ？",
+    "choices": [
+      "5",
+      "4",
+      "6",
+      "15"
+    ],
+    "answer": "5",
+    "explanation": "10から 5を とると 5です。"
+  },
+  {
+    "id": "prep-ma-260",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "9 － 5 は いくつ？",
+    "choices": [
+      "3",
+      "4",
+      "14",
+      "5"
+    ],
+    "answer": "4",
+    "explanation": "9から 5を とると 4です。"
+  },
+  {
+    "id": "prep-ma-261",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "9 － 2 は いくつ？",
+    "choices": [
+      "7",
+      "8",
+      "6",
+      "11"
+    ],
+    "answer": "7",
+    "explanation": "9から 2を とると 7です。"
+  },
+  {
+    "id": "prep-ma-262",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "9 － 1 は いくつ？",
+    "choices": [
+      "9",
+      "7",
+      "10",
+      "8"
+    ],
+    "answer": "8",
+    "explanation": "9から 1を とると 8です。"
+  },
+  {
+    "id": "prep-ma-263",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "4 － 2 は いくつ？",
+    "choices": [
+      "1",
+      "6",
+      "3",
+      "2"
+    ],
+    "answer": "2",
+    "explanation": "4から 2を とると 2です。"
+  },
+  {
+    "id": "prep-ma-264",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "5 － 2 は いくつ？",
+    "choices": [
+      "3",
+      "4",
+      "7",
+      "2"
+    ],
+    "answer": "3",
+    "explanation": "5から 2を とると 3です。"
+  },
+  {
+    "id": "prep-ma-265",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "2 － 2 は いくつ？",
+    "choices": [
+      "1",
+      "0",
+      "わからない",
+      "4"
+    ],
+    "answer": "0",
+    "explanation": "2から 2を とると 0です。"
+  },
+  {
+    "id": "prep-ma-266",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "5 － 4 は いくつ？",
+    "choices": [
+      "2",
+      "0",
+      "9",
+      "1"
+    ],
+    "answer": "1",
+    "explanation": "5から 4を とると 1です。"
+  },
+  {
+    "id": "prep-ma-267",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "1 － 1 は いくつ？",
+    "choices": [
+      "1",
+      "2",
+      "0",
+      "わからない"
+    ],
+    "answer": "0",
+    "explanation": "1から 1を とると 0です。"
+  },
+  {
+    "id": "prep-ma-268",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "8 － 7 は いくつ？",
+    "choices": [
+      "1",
+      "15",
+      "2",
+      "0"
+    ],
+    "answer": "1",
+    "explanation": "8から 7を とると 1です。"
+  },
+  {
+    "id": "prep-ma-269",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "7 － 1 は いくつ？",
+    "choices": [
+      "7",
+      "5",
+      "8",
+      "6"
+    ],
+    "answer": "6",
+    "explanation": "7から 1を とると 6です。"
+  },
+  {
+    "id": "prep-ma-270",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "3 － 2 は いくつ？",
+    "choices": [
+      "1",
+      "2",
+      "0",
+      "5"
+    ],
+    "answer": "1",
+    "explanation": "3から 2を とると 1です。"
+  },
+  {
+    "id": "prep-ma-271",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "9 － 3 は いくつ？",
+    "choices": [
+      "12",
+      "6",
+      "7",
+      "5"
+    ],
+    "answer": "6",
+    "explanation": "9から 3を とると 6です。"
+  },
+  {
+    "id": "prep-ma-272",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "10 － 7 は いくつ？",
+    "choices": [
+      "3",
+      "4",
+      "17",
+      "2"
+    ],
+    "answer": "3",
+    "explanation": "10から 7を とると 3です。"
+  },
+  {
+    "id": "prep-ma-273",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "3 － 1 は いくつ？",
+    "choices": [
+      "1",
+      "4",
+      "2",
+      "3"
+    ],
+    "answer": "2",
+    "explanation": "3から 1を とると 2です。"
+  },
+  {
+    "id": "prep-ma-274",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "6 － 0 は いくつ？",
+    "choices": [
+      "6",
+      "わからない",
+      "7",
+      "5"
+    ],
+    "answer": "6",
+    "explanation": "6から 0を とると 6です。"
+  },
+  {
+    "id": "prep-ma-275",
+    "subject": "math",
+    "unit": "ひきざん",
+    "type": "choice",
+    "question": "6 － 6 は いくつ？",
+    "choices": [
+      "0",
+      "1",
+      "12",
+      "わからない"
+    ],
+    "answer": "0",
+    "explanation": "6から 6を とると 0です。"
+  },
+  {
+    "id": "prep-ma-276",
+    "subject": "math",
+    "unit": "かたち",
+    "type": "choice",
+    "question": "この かたち「○」の なまえは？",
+    "choices": [
+      "しかく",
+      "まる",
+      "さんかく",
+      "ながしかく"
+    ],
+    "answer": "まる",
+    "explanation": "「○」は まるです。"
+  },
+  {
+    "id": "prep-ma-277",
+    "subject": "math",
+    "unit": "かたち",
+    "type": "choice",
+    "question": "この かたち「△」の なまえは？",
+    "choices": [
+      "ながしかく",
+      "さんかく",
+      "まる",
+      "しかく"
+    ],
+    "answer": "さんかく",
+    "explanation": "「△」は さんかくです。"
+  },
+  {
+    "id": "prep-ma-278",
+    "subject": "math",
+    "unit": "かたち",
+    "type": "choice",
+    "question": "この かたち「□」の なまえは？",
+    "choices": [
+      "ながしかく",
+      "さんかく",
+      "しかく",
+      "まる"
+    ],
+    "answer": "しかく",
+    "explanation": "「□」は しかくです。"
+  },
+  {
+    "id": "prep-ma-279",
+    "subject": "math",
+    "unit": "かたち",
+    "type": "choice",
+    "question": "この かたち「▭」の なまえは？",
+    "choices": [
+      "ながしかく",
+      "さんかく",
+      "しかく",
+      "まる"
+    ],
+    "answer": "ながしかく",
+    "explanation": "「▭」は ながしかくです。"
+  },
+  {
+    "id": "prep-ma-280",
+    "subject": "math",
+    "unit": "かたち",
+    "type": "choice",
+    "question": "この かたち「☆」の なまえは？",
+    "choices": [
+      "さんかく",
+      "まる",
+      "ほし",
+      "しかく"
+    ],
+    "answer": "ほし",
+    "explanation": "「☆」は ほしです。"
+  },
+  {
+    "id": "prep-ma-281",
+    "subject": "math",
+    "unit": "かたち",
+    "type": "choice",
+    "question": "この かたち「○」の なまえは？",
+    "choices": [
+      "さんかく",
+      "ながしかく",
+      "しかく",
+      "まる"
+    ],
+    "answer": "まる",
+    "explanation": "「○」は まるです。"
+  },
+  {
+    "id": "prep-ma-282",
+    "subject": "math",
+    "unit": "かたち",
+    "type": "choice",
+    "question": "この かたち「△」の なまえは？",
+    "choices": [
+      "さんかく",
+      "しかく",
+      "まる",
+      "ながしかく"
+    ],
+    "answer": "さんかく",
+    "explanation": "「△」は さんかくです。"
+  },
+  {
+    "id": "prep-ma-283",
+    "subject": "math",
+    "unit": "かたち",
+    "type": "choice",
+    "question": "この かたち「□」の なまえは？",
+    "choices": [
+      "ながしかく",
+      "さんかく",
+      "まる",
+      "しかく"
+    ],
+    "answer": "しかく",
+    "explanation": "「□」は しかくです。"
+  },
+  {
+    "id": "prep-ma-284",
+    "subject": "math",
+    "unit": "かたち",
+    "type": "choice",
+    "question": "この かたち「▭」の なまえは？",
+    "choices": [
+      "さんかく",
+      "しかく",
+      "ながしかく",
+      "まる"
+    ],
+    "answer": "ながしかく",
+    "explanation": "「▭」は ながしかくです。"
+  },
+  {
+    "id": "prep-ma-285",
+    "subject": "math",
+    "unit": "かたち",
+    "type": "choice",
+    "question": "この かたち「☆」の なまえは？",
+    "choices": [
+      "さんかく",
+      "まる",
+      "しかく",
+      "ほし"
+    ],
+    "answer": "ほし",
+    "explanation": "「☆」は ほしです。"
+  },
+  {
+    "id": "prep-ma-286",
+    "subject": "math",
+    "unit": "かたち",
+    "type": "choice",
+    "question": "この かたち「○」の なまえは？",
+    "choices": [
+      "ながしかく",
+      "しかく",
+      "さんかく",
+      "まる"
+    ],
+    "answer": "まる",
+    "explanation": "「○」は まるです。"
+  },
+  {
+    "id": "prep-ma-287",
+    "subject": "math",
+    "unit": "かたち",
+    "type": "choice",
+    "question": "この かたち「△」の なまえは？",
+    "choices": [
+      "ながしかく",
+      "しかく",
+      "まる",
+      "さんかく"
+    ],
+    "answer": "さんかく",
+    "explanation": "「△」は さんかくです。"
+  },
+  {
+    "id": "prep-ma-288",
+    "subject": "math",
+    "unit": "かたち",
+    "type": "choice",
+    "question": "この かたち「□」の なまえは？",
+    "choices": [
+      "ながしかく",
+      "しかく",
+      "まる",
+      "さんかく"
+    ],
+    "answer": "しかく",
+    "explanation": "「□」は しかくです。"
+  },
+  {
+    "id": "prep-ma-289",
+    "subject": "math",
+    "unit": "かたち",
+    "type": "choice",
+    "question": "この かたち「▭」の なまえは？",
+    "choices": [
+      "しかく",
+      "まる",
+      "ながしかく",
+      "さんかく"
+    ],
+    "answer": "ながしかく",
+    "explanation": "「▭」は ながしかくです。"
+  },
+  {
+    "id": "prep-ma-290",
+    "subject": "math",
+    "unit": "かたち",
+    "type": "choice",
+    "question": "この かたち「☆」の なまえは？",
+    "choices": [
+      "さんかく",
+      "ほし",
+      "しかく",
+      "まる"
+    ],
+    "answer": "ほし",
+    "explanation": "「☆」は ほしです。"
+  },
+  {
+    "id": "prep-ma-291",
+    "subject": "math",
+    "unit": "かたち",
+    "type": "choice",
+    "question": "この かたち「○」の なまえは？",
+    "choices": [
+      "さんかく",
+      "ながしかく",
+      "しかく",
+      "まる"
+    ],
+    "answer": "まる",
+    "explanation": "「○」は まるです。"
+  },
+  {
+    "id": "prep-ma-292",
+    "subject": "math",
+    "unit": "かたち",
+    "type": "choice",
+    "question": "この かたち「△」の なまえは？",
+    "choices": [
+      "さんかく",
+      "ながしかく",
+      "しかく",
+      "まる"
+    ],
+    "answer": "さんかく",
+    "explanation": "「△」は さんかくです。"
+  },
+  {
+    "id": "prep-ma-293",
+    "subject": "math",
+    "unit": "かたち",
+    "type": "choice",
+    "question": "この かたち「□」の なまえは？",
+    "choices": [
+      "しかく",
+      "まる",
+      "ながしかく",
+      "さんかく"
+    ],
+    "answer": "しかく",
+    "explanation": "「□」は しかくです。"
+  },
+  {
+    "id": "prep-ma-294",
+    "subject": "math",
+    "unit": "かたち",
+    "type": "choice",
+    "question": "この かたち「▭」の なまえは？",
+    "choices": [
+      "まる",
+      "ながしかく",
+      "しかく",
+      "さんかく"
+    ],
+    "answer": "ながしかく",
+    "explanation": "「▭」は ながしかくです。"
+  },
+  {
+    "id": "prep-ma-295",
+    "subject": "math",
+    "unit": "かたち",
+    "type": "choice",
+    "question": "この かたち「☆」の なまえは？",
+    "choices": [
+      "さんかく",
+      "しかく",
+      "ほし",
+      "まる"
+    ],
+    "answer": "ほし",
+    "explanation": "「☆」は ほしです。"
+  },
+  {
+    "id": "prep-ma-296",
+    "subject": "math",
+    "unit": "かたち",
+    "type": "choice",
+    "question": "この かたち「○」の なまえは？",
+    "choices": [
+      "しかく",
+      "ながしかく",
+      "まる",
+      "さんかく"
+    ],
+    "answer": "まる",
+    "explanation": "「○」は まるです。"
+  },
+  {
+    "id": "prep-ma-297",
+    "subject": "math",
+    "unit": "かたち",
+    "type": "choice",
+    "question": "この かたち「△」の なまえは？",
+    "choices": [
+      "しかく",
+      "さんかく",
+      "まる",
+      "ながしかく"
+    ],
+    "answer": "さんかく",
+    "explanation": "「△」は さんかくです。"
+  },
+  {
+    "id": "prep-ma-298",
+    "subject": "math",
+    "unit": "かたち",
+    "type": "choice",
+    "question": "この かたち「□」の なまえは？",
+    "choices": [
+      "しかく",
+      "ながしかく",
+      "まる",
+      "さんかく"
+    ],
+    "answer": "しかく",
+    "explanation": "「□」は しかくです。"
+  },
+  {
+    "id": "prep-ma-299",
+    "subject": "math",
+    "unit": "かたち",
+    "type": "choice",
+    "question": "この かたち「▭」の なまえは？",
+    "choices": [
+      "さんかく",
+      "しかく",
+      "ながしかく",
+      "まる"
+    ],
+    "answer": "ながしかく",
+    "explanation": "「▭」は ながしかくです。"
+  },
+  {
+    "id": "prep-ma-300",
+    "subject": "math",
+    "unit": "かたち",
+    "type": "choice",
+    "question": "この かたち「☆」の なまえは？",
+    "choices": [
+      "さんかく",
+      "まる",
+      "ほし",
+      "しかく"
+    ],
+    "answer": "ほし",
+    "explanation": "「☆」は ほしです。"
+  },
+  {
+    "id": "prep-ma-301",
+    "subject": "math",
+    "unit": "とけい",
+    "type": "choice",
+    "question": "みじかい はりが 1、ながい はりが 12。なんじ？",
+    "choices": [
+      "2じ",
+      "わからない",
+      "1じはん",
+      "1じ"
+    ],
+    "answer": "1じ",
+    "explanation": "ながい はりが 12の ときは、みじかい はりの かずを よみます。"
+  },
+  {
+    "id": "prep-ma-302",
+    "subject": "math",
+    "unit": "とけい",
+    "type": "choice",
+    "question": "みじかい はりが 2、ながい はりが 12。なんじ？",
+    "choices": [
+      "2じ",
+      "2じはん",
+      "1じ",
+      "3じ"
+    ],
+    "answer": "2じ",
+    "explanation": "ながい はりが 12の ときは、みじかい はりの かずを よみます。"
+  },
+  {
+    "id": "prep-ma-303",
+    "subject": "math",
+    "unit": "とけい",
+    "type": "choice",
+    "question": "みじかい はりが 3、ながい はりが 12。なんじ？",
+    "choices": [
+      "4じ",
+      "2じ",
+      "3じはん",
+      "3じ"
+    ],
+    "answer": "3じ",
+    "explanation": "ながい はりが 12の ときは、みじかい はりの かずを よみます。"
+  },
+  {
+    "id": "prep-ma-304",
+    "subject": "math",
+    "unit": "とけい",
+    "type": "choice",
+    "question": "みじかい はりが 4、ながい はりが 12。なんじ？",
+    "choices": [
+      "4じはん",
+      "5じ",
+      "4じ",
+      "3じ"
+    ],
+    "answer": "4じ",
+    "explanation": "ながい はりが 12の ときは、みじかい はりの かずを よみます。"
+  },
+  {
+    "id": "prep-ma-305",
+    "subject": "math",
+    "unit": "とけい",
+    "type": "choice",
+    "question": "みじかい はりが 5、ながい はりが 12。なんじ？",
+    "choices": [
+      "5じ",
+      "4じ",
+      "5じはん",
+      "6じ"
+    ],
+    "answer": "5じ",
+    "explanation": "ながい はりが 12の ときは、みじかい はりの かずを よみます。"
+  },
+  {
+    "id": "prep-ma-306",
+    "subject": "math",
+    "unit": "とけい",
+    "type": "choice",
+    "question": "みじかい はりが 6、ながい はりが 12。なんじ？",
+    "choices": [
+      "7じ",
+      "6じ",
+      "5じ",
+      "6じはん"
+    ],
+    "answer": "6じ",
+    "explanation": "ながい はりが 12の ときは、みじかい はりの かずを よみます。"
+  },
+  {
+    "id": "prep-ma-307",
+    "subject": "math",
+    "unit": "とけい",
+    "type": "choice",
+    "question": "みじかい はりが 7、ながい はりが 12。なんじ？",
+    "choices": [
+      "7じ",
+      "7じはん",
+      "8じ",
+      "6じ"
+    ],
+    "answer": "7じ",
+    "explanation": "ながい はりが 12の ときは、みじかい はりの かずを よみます。"
+  },
+  {
+    "id": "prep-ma-308",
+    "subject": "math",
+    "unit": "とけい",
+    "type": "choice",
+    "question": "みじかい はりが 8、ながい はりが 12。なんじ？",
+    "choices": [
+      "8じはん",
+      "8じ",
+      "7じ",
+      "9じ"
+    ],
+    "answer": "8じ",
+    "explanation": "ながい はりが 12の ときは、みじかい はりの かずを よみます。"
+  },
+  {
+    "id": "prep-ma-309",
+    "subject": "math",
+    "unit": "とけい",
+    "type": "choice",
+    "question": "みじかい はりが 9、ながい はりが 12。なんじ？",
+    "choices": [
+      "9じ",
+      "8じ",
+      "9じはん",
+      "10じ"
+    ],
+    "answer": "9じ",
+    "explanation": "ながい はりが 12の ときは、みじかい はりの かずを よみます。"
+  },
+  {
+    "id": "prep-ma-310",
+    "subject": "math",
+    "unit": "とけい",
+    "type": "choice",
+    "question": "みじかい はりが 1と2の あいだ、ながい はりが 6。なんじはん？",
+    "choices": [
+      "1じ",
+      "1じはん",
+      "2じはん",
+      "わからない"
+    ],
+    "answer": "1じはん",
+    "explanation": "ながい はりが 6の ときは「はん」です。"
+  },
+  {
+    "id": "prep-ma-311",
+    "subject": "math",
+    "unit": "とけい",
+    "type": "choice",
+    "question": "みじかい はりが 2と3の あいだ、ながい はりが 6。なんじはん？",
+    "choices": [
+      "1じはん",
+      "2じ",
+      "3じはん",
+      "2じはん"
+    ],
+    "answer": "2じはん",
+    "explanation": "ながい はりが 6の ときは「はん」です。"
+  },
+  {
+    "id": "prep-ma-312",
+    "subject": "math",
+    "unit": "とけい",
+    "type": "choice",
+    "question": "みじかい はりが 3と4の あいだ、ながい はりが 6。なんじはん？",
+    "choices": [
+      "3じ",
+      "4じはん",
+      "3じはん",
+      "2じはん"
+    ],
+    "answer": "3じはん",
+    "explanation": "ながい はりが 6の ときは「はん」です。"
+  },
+  {
+    "id": "prep-ma-313",
+    "subject": "math",
+    "unit": "とけい",
+    "type": "choice",
+    "question": "みじかい はりが 4と5の あいだ、ながい はりが 6。なんじはん？",
+    "choices": [
+      "4じはん",
+      "3じはん",
+      "5じはん",
+      "4じ"
+    ],
+    "answer": "4じはん",
+    "explanation": "ながい はりが 6の ときは「はん」です。"
+  },
+  {
+    "id": "prep-ma-314",
+    "subject": "math",
+    "unit": "とけい",
+    "type": "choice",
+    "question": "みじかい はりが 5と6の あいだ、ながい はりが 6。なんじはん？",
+    "choices": [
+      "4じはん",
+      "6じはん",
+      "5じはん",
+      "5じ"
+    ],
+    "answer": "5じはん",
+    "explanation": "ながい はりが 6の ときは「はん」です。"
+  },
+  {
+    "id": "prep-ma-315",
+    "subject": "math",
+    "unit": "とけい",
+    "type": "choice",
+    "question": "みじかい はりが 6と7の あいだ、ながい はりが 6。なんじはん？",
+    "choices": [
+      "5じはん",
+      "6じはん",
+      "6じ",
+      "7じはん"
+    ],
+    "answer": "6じはん",
+    "explanation": "ながい はりが 6の ときは「はん」です。"
+  },
+  {
+    "id": "prep-ma-316",
+    "subject": "math",
+    "unit": "とけい",
+    "type": "choice",
+    "question": "みじかい はりが 7と8の あいだ、ながい はりが 6。なんじはん？",
+    "choices": [
+      "7じ",
+      "7じはん",
+      "8じはん",
+      "6じはん"
+    ],
+    "answer": "7じはん",
+    "explanation": "ながい はりが 6の ときは「はん」です。"
+  },
+  {
+    "id": "prep-ma-317",
+    "subject": "math",
+    "unit": "とけい",
+    "type": "choice",
+    "question": "みじかい はりが 8と9の あいだ、ながい はりが 6。なんじはん？",
+    "choices": [
+      "9じはん",
+      "7じはん",
+      "8じはん",
+      "8じ"
+    ],
+    "answer": "8じはん",
+    "explanation": "ながい はりが 6の ときは「はん」です。"
+  },
+  {
+    "id": "prep-ma-318",
+    "subject": "math",
+    "unit": "とけい",
+    "type": "choice",
+    "question": "みじかい はりが 9と10の あいだ、ながい はりが 6。なんじはん？",
+    "choices": [
+      "9じはん",
+      "8じはん",
+      "9じ",
+      "10じはん"
+    ],
+    "answer": "9じはん",
+    "explanation": "ながい はりが 6の ときは「はん」です。"
+  },
+  {
+    "id": "prep-ma-319",
+    "subject": "math",
+    "unit": "くらべよう",
+    "type": "choice",
+    "question": "ぞうと あり。おおきいのは どちら？",
+    "choices": [
+      "ぞう",
+      "あり"
+    ],
+    "answer": "ぞう",
+    "explanation": "ぞうの ほうが おおきいです。"
+  },
+  {
+    "id": "prep-ma-320",
+    "subject": "math",
+    "unit": "くらべよう",
+    "type": "choice",
+    "question": "えんぴつと けしごむ。ながいのは どちら？",
+    "choices": [
+      "えんぴつ",
+      "けしごむ"
+    ],
+    "answer": "えんぴつ",
+    "explanation": "えんぴつの ほうが ながいです。"
+  },
+  {
+    "id": "prep-ma-321",
+    "subject": "math",
+    "unit": "くらべよう",
+    "type": "choice",
+    "question": "ばすと じてんしゃ。おおきいのは どちら？",
+    "choices": [
+      "ばす",
+      "じてんしゃ"
+    ],
+    "answer": "ばす",
+    "explanation": "ばすの ほうが おおきいです。"
+  },
+  {
+    "id": "prep-ma-322",
+    "subject": "math",
+    "unit": "くらべよう",
+    "type": "choice",
+    "question": "きりんと ねこ。せが たかいのは どちら？",
+    "choices": [
+      "きりん",
+      "ねこ"
+    ],
+    "answer": "きりん",
+    "explanation": "きりんの ほうが せが たかいです。"
+  },
+  {
+    "id": "prep-ma-323",
+    "subject": "math",
+    "unit": "くらべよう",
+    "type": "choice",
+    "question": "すいかと いちご。おもいのは どちら？",
+    "choices": [
+      "すいか",
+      "いちご"
+    ],
+    "answer": "すいか",
+    "explanation": "すいかの ほうが おもいです。"
+  },
+  {
+    "id": "prep-ma-324",
+    "subject": "math",
+    "unit": "くらべよう",
+    "type": "choice",
+    "question": "ぞうと あり。おおきいのは どちら？",
+    "choices": [
+      "ぞう",
+      "あり"
+    ],
+    "answer": "ぞう",
+    "explanation": "ぞうの ほうが おおきいです。"
+  },
+  {
+    "id": "prep-ma-325",
+    "subject": "math",
+    "unit": "くらべよう",
+    "type": "choice",
+    "question": "えんぴつと けしごむ。ながいのは どちら？",
+    "choices": [
+      "えんぴつ",
+      "けしごむ"
+    ],
+    "answer": "えんぴつ",
+    "explanation": "えんぴつの ほうが ながいです。"
+  },
+  {
+    "id": "prep-ma-326",
+    "subject": "math",
+    "unit": "くらべよう",
+    "type": "choice",
+    "question": "ばすと じてんしゃ。おおきいのは どちら？",
+    "choices": [
+      "ばす",
+      "じてんしゃ"
+    ],
+    "answer": "ばす",
+    "explanation": "ばすの ほうが おおきいです。"
+  },
+  {
+    "id": "prep-ma-327",
+    "subject": "math",
+    "unit": "くらべよう",
+    "type": "choice",
+    "question": "きりんと ねこ。せが たかいのは どちら？",
+    "choices": [
+      "きりん",
+      "ねこ"
+    ],
+    "answer": "きりん",
+    "explanation": "きりんの ほうが せが たかいです。"
+  },
+  {
+    "id": "prep-ma-328",
+    "subject": "math",
+    "unit": "くらべよう",
+    "type": "choice",
+    "question": "すいかと いちご。おもいのは どちら？",
+    "choices": [
+      "すいか",
+      "いちご"
+    ],
+    "answer": "すいか",
+    "explanation": "すいかの ほうが おもいです。"
+  },
+  {
+    "id": "prep-ma-329",
+    "subject": "math",
+    "unit": "くらべよう",
+    "type": "choice",
+    "question": "ぞうと あり。おおきいのは どちら？",
+    "choices": [
+      "ぞう",
+      "あり"
+    ],
+    "answer": "ぞう",
+    "explanation": "ぞうの ほうが おおきいです。"
+  },
+  {
+    "id": "prep-ma-330",
+    "subject": "math",
+    "unit": "くらべよう",
+    "type": "choice",
+    "question": "えんぴつと けしごむ。ながいのは どちら？",
+    "choices": [
+      "えんぴつ",
+      "けしごむ"
+    ],
+    "answer": "えんぴつ",
+    "explanation": "えんぴつの ほうが ながいです。"
+  },
+  {
+    "id": "prep-ma-331",
+    "subject": "math",
+    "unit": "くらべよう",
+    "type": "choice",
+    "question": "ばすと じてんしゃ。おおきいのは どちら？",
+    "choices": [
+      "ばす",
+      "じてんしゃ"
+    ],
+    "answer": "ばす",
+    "explanation": "ばすの ほうが おおきいです。"
+  },
+  {
+    "id": "prep-ma-332",
+    "subject": "math",
+    "unit": "くらべよう",
+    "type": "choice",
+    "question": "きりんと ねこ。せが たかいのは どちら？",
+    "choices": [
+      "きりん",
+      "ねこ"
+    ],
+    "answer": "きりん",
+    "explanation": "きりんの ほうが せが たかいです。"
+  },
+  {
+    "id": "prep-ma-333",
+    "subject": "math",
+    "unit": "くらべよう",
+    "type": "choice",
+    "question": "すいかと いちご。おもいのは どちら？",
+    "choices": [
+      "すいか",
+      "いちご"
+    ],
+    "answer": "すいか",
+    "explanation": "すいかの ほうが おもいです。"
+  }
+]
