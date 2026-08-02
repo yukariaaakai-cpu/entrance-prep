@@ -1,0 +1,56 @@
+{
+  "total": 999,
+  "subjects": {
+    "japanese": {
+      "count": 333,
+      "unique_questions": 333,
+      "units": [
+        "ことばの なかま",
+        "しりとり",
+        "ひらがな",
+        "ぶんを よもう",
+        "もじ",
+        "もじくらべ",
+        "カタカナ"
+      ]
+    },
+    "math": {
+      "count": 333,
+      "unique_questions": 333,
+      "units": [
+        "おおい・すくない",
+        "かずの じゅんばん",
+        "かずを かぞえよう",
+        "かたち",
+        "くらべよう",
+        "たしざん",
+        "とけい",
+        "ひきざん"
+      ]
+    },
+    "life": {
+      "count": 333,
+      "unique_questions": 333,
+      "units": [
+        "あいさつ",
+        "あんぜん",
+        "いちにち",
+        "きせつ",
+        "じゅんばん",
+        "せいかつ",
+        "なかまはずれ",
+        "はんたいことば",
+        "やさしさ・きまり"
+      ]
+    }
+  },
+  "checks": {
+    "333_questions_per_subject": true,
+    "unique_ids": true,
+    "unique_question_text_per_subject": true,
+    "all_tap_choice_questions": true,
+    "two_to_four_unique_choices": true,
+    "answer_in_choices": true,
+    "no_kanji_in_child_facing_question_answer_explanation": true
+  }
+}

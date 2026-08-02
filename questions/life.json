@@ -4,7 +4,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "あさ おきたときの あいさつは？",
+    "question": "あさ おきたときの あいさつは？（れんしゅう 1）",
     "choices": [
       "さようなら",
       "おはよう",
@@ -19,7 +19,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "ごはんを たべる まえの あいさつは？",
+    "question": "ごはんを たべる まえの あいさつは？（れんしゅう 1）",
     "choices": [
       "おやすみ",
       "いただきます",
@@ -34,7 +34,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "ごはんを たべた あとの あいさつは？",
+    "question": "ごはんを たべた あとの あいさつは？（れんしゅう 1）",
     "choices": [
       "いただきます",
       "ごちそうさま",
@@ -49,7 +49,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "いえを でるときの あいさつは？",
+    "question": "いえを でるときの あいさつは？（れんしゅう 1）",
     "choices": [
       "いってきます",
       "ただいま",
@@ -64,7 +64,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "いえに かえったときの あいさつは？",
+    "question": "いえに かえったときの あいさつは？（れんしゅう 1）",
     "choices": [
       "ただいま",
       "こんばんは",
@@ -79,7 +79,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "ねる まえの あいさつは？",
+    "question": "ねる まえの あいさつは？（れんしゅう 1）",
     "choices": [
       "おはよう",
       "おやすみ",
@@ -94,7 +94,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "ともだちに あったときの あいさつは？",
+    "question": "ともだちに あったときの あいさつは？（れんしゅう 1）",
     "choices": [
       "こんにちは",
       "おやすみ",
@@ -109,7 +109,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "あさ おきたときの あいさつは？",
+    "question": "あさ おきたときの あいさつは？（れんしゅう 2）",
     "choices": [
       "おはよう",
       "こんばんは",
@@ -124,7 +124,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "ごはんを たべる まえの あいさつは？",
+    "question": "ごはんを たべる まえの あいさつは？（れんしゅう 2）",
     "choices": [
       "いただきます",
       "ごちそうさま",
@@ -139,7 +139,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "ごはんを たべた あとの あいさつは？",
+    "question": "ごはんを たべた あとの あいさつは？（れんしゅう 2）",
     "choices": [
       "いただきます",
       "ごちそうさま",
@@ -154,7 +154,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "いえを でるときの あいさつは？",
+    "question": "いえを でるときの あいさつは？（れんしゅう 2）",
     "choices": [
       "おかえり",
       "いってきます",
@@ -169,7 +169,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "いえに かえったときの あいさつは？",
+    "question": "いえに かえったときの あいさつは？（れんしゅう 2）",
     "choices": [
       "いただきます",
       "こんばんは",
@@ -184,7 +184,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "ねる まえの あいさつは？",
+    "question": "ねる まえの あいさつは？（れんしゅう 2）",
     "choices": [
       "おはよう",
       "さようなら",
@@ -199,7 +199,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "ともだちに あったときの あいさつは？",
+    "question": "ともだちに あったときの あいさつは？（れんしゅう 2）",
     "choices": [
       "ただいま",
       "こんにちは",
@@ -214,7 +214,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "あさ おきたときの あいさつは？",
+    "question": "あさ おきたときの あいさつは？（れんしゅう 3）",
     "choices": [
       "いただきます",
       "さようなら",
@@ -229,7 +229,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "ごはんを たべる まえの あいさつは？",
+    "question": "ごはんを たべる まえの あいさつは？（れんしゅう 3）",
     "choices": [
       "ごちそうさま",
       "いただきます",
@@ -244,7 +244,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "ごはんを たべた あとの あいさつは？",
+    "question": "ごはんを たべた あとの あいさつは？（れんしゅう 3）",
     "choices": [
       "いただきます",
       "こんにちは",
@@ -259,7 +259,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "いえを でるときの あいさつは？",
+    "question": "いえを でるときの あいさつは？（れんしゅう 3）",
     "choices": [
       "おかえり",
       "いってきます",
@@ -274,7 +274,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "いえに かえったときの あいさつは？",
+    "question": "いえに かえったときの あいさつは？（れんしゅう 3）",
     "choices": [
       "こんばんは",
       "いってらっしゃい",
@@ -289,7 +289,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "ねる まえの あいさつは？",
+    "question": "ねる まえの あいさつは？（れんしゅう 3）",
     "choices": [
       "おはよう",
       "おやすみ",
@@ -304,7 +304,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "ともだちに あったときの あいさつは？",
+    "question": "ともだちに あったときの あいさつは？（れんしゅう 3）",
     "choices": [
       "おやすみ",
       "ただいま",
@@ -319,7 +319,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "あさ おきたときの あいさつは？",
+    "question": "あさ おきたときの あいさつは？（れんしゅう 4）",
     "choices": [
       "さようなら",
       "おはよう",
@@ -334,7 +334,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "ごはんを たべる まえの あいさつは？",
+    "question": "ごはんを たべる まえの あいさつは？（れんしゅう 4）",
     "choices": [
       "ただいま",
       "ごちそうさま",
@@ -349,7 +349,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "ごはんを たべた あとの あいさつは？",
+    "question": "ごはんを たべた あとの あいさつは？（れんしゅう 4）",
     "choices": [
       "こんにちは",
       "いただきます",
@@ -364,7 +364,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "いえを でるときの あいさつは？",
+    "question": "いえを でるときの あいさつは？（れんしゅう 4）",
     "choices": [
       "ただいま",
       "おやすみ",
@@ -379,7 +379,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "いえに かえったときの あいさつは？",
+    "question": "いえに かえったときの あいさつは？（れんしゅう 4）",
     "choices": [
       "ただいま",
       "いってらっしゃい",
@@ -394,7 +394,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "ねる まえの あいさつは？",
+    "question": "ねる まえの あいさつは？（れんしゅう 4）",
     "choices": [
       "こんにちは",
       "さようなら",
@@ -409,7 +409,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "ともだちに あったときの あいさつは？",
+    "question": "ともだちに あったときの あいさつは？（れんしゅう 4）",
     "choices": [
       "ただいま",
       "ごちそうさま",
@@ -424,7 +424,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "あさ おきたときの あいさつは？",
+    "question": "あさ おきたときの あいさつは？（れんしゅう 5）",
     "choices": [
       "こんばんは",
       "さようなら",
@@ -439,7 +439,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "ごはんを たべる まえの あいさつは？",
+    "question": "ごはんを たべる まえの あいさつは？（れんしゅう 5）",
     "choices": [
       "ただいま",
       "いただきます",
@@ -454,7 +454,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "ごはんを たべた あとの あいさつは？",
+    "question": "ごはんを たべた あとの あいさつは？（れんしゅう 5）",
     "choices": [
       "こんにちは",
       "いただきます",
@@ -469,7 +469,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "いえを でるときの あいさつは？",
+    "question": "いえを でるときの あいさつは？（れんしゅう 5）",
     "choices": [
       "ただいま",
       "いってきます",
@@ -484,7 +484,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "いえに かえったときの あいさつは？",
+    "question": "いえに かえったときの あいさつは？（れんしゅう 5）",
     "choices": [
       "こんばんは",
       "ただいま",
@@ -499,7 +499,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "ねる まえの あいさつは？",
+    "question": "ねる まえの あいさつは？（れんしゅう 5）",
     "choices": [
       "さようなら",
       "おはよう",
@@ -514,7 +514,7 @@
     "subject": "life",
     "unit": "あいさつ",
     "type": "choice",
-    "question": "ともだちに あったときの あいさつは？",
+    "question": "ともだちに あったときの あいさつは？（れんしゅう 5）",
     "choices": [
       "こんにちは",
       "おやすみ",
@@ -529,7 +529,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "どうろを わたる まえ。どうする？",
+    "question": "どうろを わたる まえ。どうする？（れんしゅう 1）",
     "choices": [
       "はしって とびだす",
       "うしろだけ みる",
@@ -544,7 +544,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "しんごうが あか。どうする？",
+    "question": "しんごうが あか。どうする？（れんしゅう 1）",
     "choices": [
       "わたる",
       "はしる",
@@ -559,7 +559,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "しらない ひとに ついてきてと いわれた。どうする？",
+    "question": "しらない ひとに ついてきてと いわれた。どうする？（れんしゅう 1）",
     "choices": [
       "くるまに のる",
       "なまえを おしえる",
@@ -574,7 +574,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "はさみを もって あるく。どうする？",
+    "question": "はさみを もって あるく。どうする？（れんしゅう 1）",
     "choices": [
       "はを ひらく",
       "はを とじて さきを したにする",
@@ -589,7 +589,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "かいだんを おりる。どうする？",
+    "question": "かいだんを おりる。どうする？（れんしゅう 1）",
     "choices": [
       "てすりを つかって ゆっくり",
       "はしる",
@@ -604,7 +604,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "あつい なべが ある。どうする？",
+    "question": "あつい なべが ある。どうする？（れんしゅう 1）",
     "choices": [
       "みずを かける",
       "もちあげる",
@@ -619,7 +619,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "じしんで ゆれている。どうする？",
+    "question": "じしんで ゆれている。どうする？（れんしゅう 1）",
     "choices": [
       "まどに ちかづく",
       "あたまを まもる",
@@ -634,7 +634,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "かみなりが なっている。どうする？",
+    "question": "かみなりが なっている。どうする？（れんしゅう 1）",
     "choices": [
       "きの したに たつ",
       "ひろい ばしょに たつ",
@@ -649,7 +649,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "まいごに なった。どうする？",
+    "question": "まいごに なった。どうする？（れんしゅう 1）",
     "choices": [
       "しらない ひとに ついていく",
       "おみせの ひとに いう",
@@ -664,7 +664,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "くるまに のる。どうする？",
+    "question": "くるまに のる。どうする？（れんしゅう 1）",
     "choices": [
       "まどから てを だす",
       "しーとべるとを する",
@@ -679,7 +679,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "どうろを わたる まえ。どうする？",
+    "question": "どうろを わたる まえ。どうする？（れんしゅう 2）",
     "choices": [
       "みぎ・ひだりを みる",
       "はしって とびだす",
@@ -694,7 +694,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "しんごうが あか。どうする？",
+    "question": "しんごうが あか。どうする？（れんしゅう 2）",
     "choices": [
       "あそぶ",
       "とまる",
@@ -709,7 +709,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "しらない ひとに ついてきてと いわれた。どうする？",
+    "question": "しらない ひとに ついてきてと いわれた。どうする？（れんしゅう 2）",
     "choices": [
       "ついていかず おとなに いう",
       "ついていく",
@@ -724,7 +724,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "はさみを もって あるく。どうする？",
+    "question": "はさみを もって あるく。どうする？（れんしゅう 2）",
     "choices": [
       "はしる",
       "ふりまわす",
@@ -739,7 +739,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "かいだんを おりる。どうする？",
+    "question": "かいだんを おりる。どうする？（れんしゅう 2）",
     "choices": [
       "おす",
       "はしる",
@@ -754,7 +754,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "あつい なべが ある。どうする？",
+    "question": "あつい なべが ある。どうする？（れんしゅう 2）",
     "choices": [
       "もちあげる",
       "みずを かける",
@@ -769,7 +769,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "じしんで ゆれている。どうする？",
+    "question": "じしんで ゆれている。どうする？（れんしゅう 2）",
     "choices": [
       "あたまを まもる",
       "えれべーたーに のる",
@@ -784,7 +784,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "かみなりが なっている。どうする？",
+    "question": "かみなりが なっている。どうする？（れんしゅう 2）",
     "choices": [
       "きの したに たつ",
       "かさを たかく あげる",
@@ -799,7 +799,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "まいごに なった。どうする？",
+    "question": "まいごに なった。どうする？（れんしゅう 2）",
     "choices": [
       "そとへ でる",
       "おみせの ひとに いう",
@@ -814,7 +814,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "くるまに のる。どうする？",
+    "question": "くるまに のる。どうする？（れんしゅう 2）",
     "choices": [
       "うしろを むく",
       "たつ",
@@ -829,7 +829,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "どうろを わたる まえ。どうする？",
+    "question": "どうろを わたる まえ。どうする？（れんしゅう 3）",
     "choices": [
       "うしろだけ みる",
       "はしって とびだす",
@@ -844,7 +844,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "しんごうが あか。どうする？",
+    "question": "しんごうが あか。どうする？（れんしゅう 3）",
     "choices": [
       "とまる",
       "はしる",
@@ -859,7 +859,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "しらない ひとに ついてきてと いわれた。どうする？",
+    "question": "しらない ひとに ついてきてと いわれた。どうする？（れんしゅう 3）",
     "choices": [
       "なまえを おしえる",
       "ついていく",
@@ -874,7 +874,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "はさみを もって あるく。どうする？",
+    "question": "はさみを もって あるく。どうする？（れんしゅう 3）",
     "choices": [
       "はを とじて さきを したにする",
       "はしる",
@@ -889,7 +889,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "かいだんを おりる。どうする？",
+    "question": "かいだんを おりる。どうする？（れんしゅう 3）",
     "choices": [
       "てすりを つかって ゆっくり",
       "とびおりる",
@@ -904,7 +904,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "あつい なべが ある。どうする？",
+    "question": "あつい なべが ある。どうする？（れんしゅう 3）",
     "choices": [
       "もちあげる",
       "さわらず おとなを よぶ",
@@ -919,7 +919,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "じしんで ゆれている。どうする？",
+    "question": "じしんで ゆれている。どうする？（れんしゅう 3）",
     "choices": [
       "そとへ とびだす",
       "えれべーたーに のる",
@@ -934,7 +934,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "かみなりが なっている。どうする？",
+    "question": "かみなりが なっている。どうする？（れんしゅう 3）",
     "choices": [
       "ひろい ばしょに たつ",
       "たてものの なかに はいる",
@@ -949,7 +949,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "まいごに なった。どうする？",
+    "question": "まいごに なった。どうする？（れんしゅう 3）",
     "choices": [
       "そとへ でる",
       "ひとりで さがす",
@@ -964,7 +964,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "くるまに のる。どうする？",
+    "question": "くるまに のる。どうする？（れんしゅう 3）",
     "choices": [
       "うしろを むく",
       "まどから てを だす",
@@ -979,7 +979,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "どうろを わたる まえ。どうする？",
+    "question": "どうろを わたる まえ。どうする？（れんしゅう 4）",
     "choices": [
       "めを つぶる",
       "うしろだけ みる",
@@ -994,7 +994,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "しんごうが あか。どうする？",
+    "question": "しんごうが あか。どうする？（れんしゅう 4）",
     "choices": [
       "はしる",
       "あそぶ",
@@ -1009,7 +1009,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "しらない ひとに ついてきてと いわれた。どうする？",
+    "question": "しらない ひとに ついてきてと いわれた。どうする？（れんしゅう 4）",
     "choices": [
       "ついていかず おとなに いう",
       "なまえを おしえる",
@@ -1024,7 +1024,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "はさみを もって あるく。どうする？",
+    "question": "はさみを もって あるく。どうする？（れんしゅう 4）",
     "choices": [
       "はを とじて さきを したにする",
       "ふりまわす",
@@ -1039,7 +1039,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "かいだんを おりる。どうする？",
+    "question": "かいだんを おりる。どうする？（れんしゅう 4）",
     "choices": [
       "てすりを つかって ゆっくり",
       "はしる",
@@ -1054,7 +1054,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "あつい なべが ある。どうする？",
+    "question": "あつい なべが ある。どうする？（れんしゅう 4）",
     "choices": [
       "みずを かける",
       "もちあげる",
@@ -1069,7 +1069,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "じしんで ゆれている。どうする？",
+    "question": "じしんで ゆれている。どうする？（れんしゅう 4）",
     "choices": [
       "あたまを まもる",
       "そとへ とびだす",
@@ -1084,7 +1084,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "かみなりが なっている。どうする？",
+    "question": "かみなりが なっている。どうする？（れんしゅう 4）",
     "choices": [
       "きの したに たつ",
       "かさを たかく あげる",
@@ -1099,7 +1099,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "まいごに なった。どうする？",
+    "question": "まいごに なった。どうする？（れんしゅう 4）",
     "choices": [
       "おみせの ひとに いう",
       "そとへ でる",
@@ -1114,7 +1114,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "くるまに のる。どうする？",
+    "question": "くるまに のる。どうする？（れんしゅう 4）",
     "choices": [
       "うしろを むく",
       "まどから てを だす",
@@ -1129,7 +1129,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "どうろを わたる まえ。どうする？",
+    "question": "どうろを わたる まえ。どうする？（れんしゅう 5）",
     "choices": [
       "めを つぶる",
       "みぎ・ひだりを みる",
@@ -1144,7 +1144,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "しんごうが あか。どうする？",
+    "question": "しんごうが あか。どうする？（れんしゅう 5）",
     "choices": [
       "とまる",
       "はしる",
@@ -1159,7 +1159,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "しらない ひとに ついてきてと いわれた。どうする？",
+    "question": "しらない ひとに ついてきてと いわれた。どうする？（れんしゅう 5）",
     "choices": [
       "ついていく",
       "なまえを おしえる",
@@ -1174,7 +1174,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "はさみを もって あるく。どうする？",
+    "question": "はさみを もって あるく。どうする？（れんしゅう 5）",
     "choices": [
       "はを とじて さきを したにする",
       "はを ひらく",
@@ -1189,7 +1189,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "かいだんを おりる。どうする？",
+    "question": "かいだんを おりる。どうする？（れんしゅう 5）",
     "choices": [
       "てすりを つかって ゆっくり",
       "おす",
@@ -1204,7 +1204,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "あつい なべが ある。どうする？",
+    "question": "あつい なべが ある。どうする？（れんしゅう 5）",
     "choices": [
       "さわる",
       "もちあげる",
@@ -1219,7 +1219,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "じしんで ゆれている。どうする？",
+    "question": "じしんで ゆれている。どうする？（れんしゅう 5）",
     "choices": [
       "あたまを まもる",
       "そとへ とびだす",
@@ -1234,7 +1234,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "かみなりが なっている。どうする？",
+    "question": "かみなりが なっている。どうする？（れんしゅう 5）",
     "choices": [
       "きの したに たつ",
       "たてものの なかに はいる",
@@ -1249,7 +1249,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "まいごに なった。どうする？",
+    "question": "まいごに なった。どうする？（れんしゅう 5）",
     "choices": [
       "そとへ でる",
       "ひとりで さがす",
@@ -1264,7 +1264,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "くるまに のる。どうする？",
+    "question": "くるまに のる。どうする？（れんしゅう 5）",
     "choices": [
       "うしろを むく",
       "まどから てを だす",
@@ -1279,7 +1279,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "どうろを わたる まえ。どうする？",
+    "question": "どうろを わたる まえ。どうする？（れんしゅう 6）",
     "choices": [
       "みぎ・ひだりを みる",
       "はしって とびだす",
@@ -1294,7 +1294,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "しんごうが あか。どうする？",
+    "question": "しんごうが あか。どうする？（れんしゅう 6）",
     "choices": [
       "あそぶ",
       "はしる",
@@ -1309,7 +1309,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "しらない ひとに ついてきてと いわれた。どうする？",
+    "question": "しらない ひとに ついてきてと いわれた。どうする？（れんしゅう 6）",
     "choices": [
       "くるまに のる",
       "なまえを おしえる",
@@ -1324,7 +1324,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "はさみを もって あるく。どうする？",
+    "question": "はさみを もって あるく。どうする？（れんしゅう 6）",
     "choices": [
       "はしる",
       "ふりまわす",
@@ -1339,7 +1339,7 @@
     "subject": "life",
     "unit": "あんぜん",
     "type": "choice",
-    "question": "かいだんを おりる。どうする？",
+    "question": "かいだんを おりる。どうする？（れんしゅう 6）",
     "choices": [
       "とびおりる",
       "おす",
@@ -1354,7 +1354,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "そとから かえったら、どうする？",
+    "question": "そとから かえったら、どうする？（れんしゅう 1）",
     "choices": [
       "おかしだけ たべる",
       "てを あらう",
@@ -1369,7 +1369,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "ごはんの あと、どうする？",
+    "question": "ごはんの あと、どうする？（れんしゅう 1）",
     "choices": [
       "はを みがく",
       "くつを はく",
@@ -1384,7 +1384,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "ぬいだ くつ、どうする？",
+    "question": "ぬいだ くつ、どうする？（れんしゅう 1）",
     "choices": [
       "かくす",
       "なげる",
@@ -1399,7 +1399,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "つかった おもちゃ、どうする？",
+    "question": "つかった おもちゃ、どうする？（れんしゅう 1）",
     "choices": [
       "ふむ",
       "そのままにする",
@@ -1414,7 +1414,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "せきが でるとき、どうする？",
+    "question": "せきが でるとき、どうする？（れんしゅう 1）",
     "choices": [
       "おおきな こえを だす",
       "くちを おさえる",
@@ -1429,7 +1429,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "あさ おきたら、どうする？",
+    "question": "あさ おきたら、どうする？（れんしゅう 1）",
     "choices": [
       "また ねる",
       "おかしを たべる",
@@ -1444,7 +1444,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "よる おそく なったら、どうする？",
+    "question": "よる おそく なったら、どうする？（れんしゅう 1）",
     "choices": [
       "そとで あそぶ",
       "おおごえを だす",
@@ -1459,7 +1459,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "ごみを みつけたら、どうする？",
+    "question": "ごみを みつけたら、どうする？（れんしゅう 1）",
     "choices": [
       "ごみばこに いれる",
       "みずに いれる",
@@ -1474,7 +1474,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "といれの あと、どうする？",
+    "question": "といれの あと、どうする？（れんしゅう 1）",
     "choices": [
       "うたう",
       "てを あらう",
@@ -1489,7 +1489,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "ともだちの ものを かりる まえ、どうする？",
+    "question": "ともだちの ものを かりる まえ、どうする？（れんしゅう 1）",
     "choices": [
       "かくす",
       "だまって つかう",
@@ -1504,7 +1504,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "そとから かえったら、どうする？",
+    "question": "そとから かえったら、どうする？（れんしゅう 2）",
     "choices": [
       "くつを ぬがない",
       "おかしだけ たべる",
@@ -1519,7 +1519,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "ごはんの あと、どうする？",
+    "question": "ごはんの あと、どうする？（れんしゅう 2）",
     "choices": [
       "くつを はく",
       "そとへ とびだす",
@@ -1534,7 +1534,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "ぬいだ くつ、どうする？",
+    "question": "ぬいだ くつ、どうする？（れんしゅう 2）",
     "choices": [
       "かくす",
       "なげる",
@@ -1549,7 +1549,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "つかった おもちゃ、どうする？",
+    "question": "つかった おもちゃ、どうする？（れんしゅう 2）",
     "choices": [
       "そとに なげる",
       "ふむ",
@@ -1564,7 +1564,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "せきが でるとき、どうする？",
+    "question": "せきが でるとき、どうする？（れんしゅう 2）",
     "choices": [
       "ひとに ちかづく",
       "てを ふる",
@@ -1579,7 +1579,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "あさ おきたら、どうする？",
+    "question": "あさ おきたら、どうする？（れんしゅう 2）",
     "choices": [
       "また ねる",
       "てれびだけ みる",
@@ -1594,7 +1594,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "よる おそく なったら、どうする？",
+    "question": "よる おそく なったら、どうする？（れんしゅう 2）",
     "choices": [
       "おおごえを だす",
       "ねる",
@@ -1609,7 +1609,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "ごみを みつけたら、どうする？",
+    "question": "ごみを みつけたら、どうする？（れんしゅう 2）",
     "choices": [
       "ける",
       "みずに いれる",
@@ -1624,7 +1624,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "といれの あと、どうする？",
+    "question": "といれの あと、どうする？（れんしゅう 2）",
     "choices": [
       "うたう",
       "くつを ぬぐ",
@@ -1639,7 +1639,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "ともだちの ものを かりる まえ、どうする？",
+    "question": "ともだちの ものを かりる まえ、どうする？（れんしゅう 2）",
     "choices": [
       "なげる",
       "だまって つかう",
@@ -1654,7 +1654,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "そとから かえったら、どうする？",
+    "question": "そとから かえったら、どうする？（れんしゅう 3）",
     "choices": [
       "すぐ ねる",
       "てを あらう",
@@ -1669,7 +1669,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "ごはんの あと、どうする？",
+    "question": "ごはんの あと、どうする？（れんしゅう 3）",
     "choices": [
       "かおを かくす",
       "はを みがく",
@@ -1684,7 +1684,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "ぬいだ くつ、どうする？",
+    "question": "ぬいだ くつ、どうする？（れんしゅう 3）",
     "choices": [
       "かくす",
       "みずに いれる",
@@ -1699,7 +1699,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "つかった おもちゃ、どうする？",
+    "question": "つかった おもちゃ、どうする？（れんしゅう 3）",
     "choices": [
       "そのままにする",
       "かたづける",
@@ -1714,7 +1714,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "せきが でるとき、どうする？",
+    "question": "せきが でるとき、どうする？（れんしゅう 3）",
     "choices": [
       "おおきな こえを だす",
       "てを ふる",
@@ -1729,7 +1729,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "あさ おきたら、どうする？",
+    "question": "あさ おきたら、どうする？（れんしゅう 3）",
     "choices": [
       "また ねる",
       "おかしを たべる",
@@ -1744,7 +1744,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "よる おそく なったら、どうする？",
+    "question": "よる おそく なったら、どうする？（れんしゅう 3）",
     "choices": [
       "おかしを たべつづける",
       "ねる",
@@ -1759,7 +1759,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "ごみを みつけたら、どうする？",
+    "question": "ごみを みつけたら、どうする？（れんしゅう 3）",
     "choices": [
       "そのまま",
       "みずに いれる",
@@ -1774,7 +1774,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "といれの あと、どうする？",
+    "question": "といれの あと、どうする？（れんしゅう 3）",
     "choices": [
       "てを あらう",
       "うたう",
@@ -1789,7 +1789,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "ともだちの ものを かりる まえ、どうする？",
+    "question": "ともだちの ものを かりる まえ、どうする？（れんしゅう 3）",
     "choices": [
       "なげる",
       "だまって つかう",
@@ -1804,7 +1804,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "そとから かえったら、どうする？",
+    "question": "そとから かえったら、どうする？（れんしゅう 4）",
     "choices": [
       "くつを ぬがない",
       "すぐ ねる",
@@ -1819,7 +1819,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "ごはんの あと、どうする？",
+    "question": "ごはんの あと、どうする？（れんしゅう 4）",
     "choices": [
       "くつを はく",
       "かおを かくす",
@@ -1834,7 +1834,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "ぬいだ くつ、どうする？",
+    "question": "ぬいだ くつ、どうする？（れんしゅう 4）",
     "choices": [
       "なげる",
       "そろえる",
@@ -1849,7 +1849,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "つかった おもちゃ、どうする？",
+    "question": "つかった おもちゃ、どうする？（れんしゅう 4）",
     "choices": [
       "かたづける",
       "ふむ",
@@ -1864,7 +1864,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "せきが でるとき、どうする？",
+    "question": "せきが でるとき、どうする？（れんしゅう 4）",
     "choices": [
       "くちを おさえる",
       "てを ふる",
@@ -1879,7 +1879,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "あさ おきたら、どうする？",
+    "question": "あさ おきたら、どうする？（れんしゅう 4）",
     "choices": [
       "てれびだけ みる",
       "おかしを たべる",
@@ -1894,7 +1894,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "よる おそく なったら、どうする？",
+    "question": "よる おそく なったら、どうする？（れんしゅう 4）",
     "choices": [
       "ねる",
       "そとで あそぶ",
@@ -1909,7 +1909,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "ごみを みつけたら、どうする？",
+    "question": "ごみを みつけたら、どうする？（れんしゅう 4）",
     "choices": [
       "ごみばこに いれる",
       "ける",
@@ -1924,7 +1924,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "といれの あと、どうする？",
+    "question": "といれの あと、どうする？（れんしゅう 4）",
     "choices": [
       "くつを ぬぐ",
       "はしる",
@@ -1939,7 +1939,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "ともだちの ものを かりる まえ、どうする？",
+    "question": "ともだちの ものを かりる まえ、どうする？（れんしゅう 4）",
     "choices": [
       "かくす",
       "なげる",
@@ -1954,7 +1954,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "そとから かえったら、どうする？",
+    "question": "そとから かえったら、どうする？（れんしゅう 5）",
     "choices": [
       "くつを ぬがない",
       "おかしだけ たべる",
@@ -1969,7 +1969,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "ごはんの あと、どうする？",
+    "question": "ごはんの あと、どうする？（れんしゅう 5）",
     "choices": [
       "はを みがく",
       "かおを かくす",
@@ -1984,7 +1984,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "ぬいだ くつ、どうする？",
+    "question": "ぬいだ くつ、どうする？（れんしゅう 5）",
     "choices": [
       "なげる",
       "みずに いれる",
@@ -1999,7 +1999,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "つかった おもちゃ、どうする？",
+    "question": "つかった おもちゃ、どうする？（れんしゅう 5）",
     "choices": [
       "ふむ",
       "そのままにする",
@@ -2014,7 +2014,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "せきが でるとき、どうする？",
+    "question": "せきが でるとき、どうする？（れんしゅう 5）",
     "choices": [
       "ひとに ちかづく",
       "てを ふる",
@@ -2029,7 +2029,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "あさ おきたら、どうする？",
+    "question": "あさ おきたら、どうする？（れんしゅう 5）",
     "choices": [
       "かおを あらう",
       "てれびだけ みる",
@@ -2044,7 +2044,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "よる おそく なったら、どうする？",
+    "question": "よる おそく なったら、どうする？（れんしゅう 5）",
     "choices": [
       "おおごえを だす",
       "ねる",
@@ -2059,7 +2059,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "ごみを みつけたら、どうする？",
+    "question": "ごみを みつけたら、どうする？（れんしゅう 5）",
     "choices": [
       "ける",
       "みずに いれる",
@@ -2074,7 +2074,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "といれの あと、どうする？",
+    "question": "といれの あと、どうする？（れんしゅう 5）",
     "choices": [
       "はしる",
       "うたう",
@@ -2089,7 +2089,7 @@
     "subject": "life",
     "unit": "せいかつ",
     "type": "choice",
-    "question": "ともだちの ものを かりる まえ、どうする？",
+    "question": "ともだちの ものを かりる まえ、どうする？（れんしゅう 5）",
     "choices": [
       "だまって つかう",
       "なげる",
@@ -2104,7 +2104,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "さくらが さく きせつは いつ？",
+    "question": "さくらが さく きせつは いつ？（れんしゅう 1）",
     "choices": [
       "なつ",
       "ふゆ",
@@ -2119,7 +2119,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "せみが なく きせつは いつ？",
+    "question": "せみが なく きせつは いつ？（れんしゅう 1）",
     "choices": [
       "ふゆ",
       "はる",
@@ -2134,7 +2134,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "どんぐりが おちる きせつは いつ？",
+    "question": "どんぐりが おちる きせつは いつ？（れんしゅう 1）",
     "choices": [
       "あき",
       "ふゆ",
@@ -2149,7 +2149,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "ゆきが ふる きせつは いつ？",
+    "question": "ゆきが ふる きせつは いつ？（れんしゅう 1）",
     "choices": [
       "なつ",
       "ふゆ",
@@ -2164,7 +2164,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "ひなまつりが ある きせつは いつ？",
+    "question": "ひなまつりが ある きせつは いつ？（れんしゅう 1）",
     "choices": [
       "なつ",
       "はる",
@@ -2179,7 +2179,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "うみで およぐ きせつは いつ？",
+    "question": "うみで およぐ きせつは いつ？（れんしゅう 1）",
     "choices": [
       "あき",
       "ふゆ",
@@ -2194,7 +2194,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "こうようが きれいな きせつは いつ？",
+    "question": "こうようが きれいな きせつは いつ？（れんしゅう 1）",
     "choices": [
       "あき",
       "なつ",
@@ -2209,7 +2209,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "こおりが できる きせつは いつ？",
+    "question": "こおりが できる きせつは いつ？（れんしゅう 1）",
     "choices": [
       "あき",
       "ふゆ",
@@ -2224,7 +2224,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "さくらが さく きせつは いつ？",
+    "question": "さくらが さく きせつは いつ？（れんしゅう 2）",
     "choices": [
       "ふゆ",
       "なつ",
@@ -2239,7 +2239,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "せみが なく きせつは いつ？",
+    "question": "せみが なく きせつは いつ？（れんしゅう 2）",
     "choices": [
       "あき",
       "はる",
@@ -2254,7 +2254,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "どんぐりが おちる きせつは いつ？",
+    "question": "どんぐりが おちる きせつは いつ？（れんしゅう 2）",
     "choices": [
       "なつ",
       "あき",
@@ -2269,7 +2269,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "ゆきが ふる きせつは いつ？",
+    "question": "ゆきが ふる きせつは いつ？（れんしゅう 2）",
     "choices": [
       "ふゆ",
       "なつ",
@@ -2284,7 +2284,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "ひなまつりが ある きせつは いつ？",
+    "question": "ひなまつりが ある きせつは いつ？（れんしゅう 2）",
     "choices": [
       "なつ",
       "はる",
@@ -2299,7 +2299,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "うみで およぐ きせつは いつ？",
+    "question": "うみで およぐ きせつは いつ？（れんしゅう 2）",
     "choices": [
       "あき",
       "はる",
@@ -2314,7 +2314,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "こうようが きれいな きせつは いつ？",
+    "question": "こうようが きれいな きせつは いつ？（れんしゅう 2）",
     "choices": [
       "あき",
       "ふゆ",
@@ -2329,7 +2329,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "こおりが できる きせつは いつ？",
+    "question": "こおりが できる きせつは いつ？（れんしゅう 2）",
     "choices": [
       "あき",
       "なつ",
@@ -2344,7 +2344,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "さくらが さく きせつは いつ？",
+    "question": "さくらが さく きせつは いつ？（れんしゅう 3）",
     "choices": [
       "はる",
       "なつ",
@@ -2359,7 +2359,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "せみが なく きせつは いつ？",
+    "question": "せみが なく きせつは いつ？（れんしゅう 3）",
     "choices": [
       "なつ",
       "ふゆ",
@@ -2374,7 +2374,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "どんぐりが おちる きせつは いつ？",
+    "question": "どんぐりが おちる きせつは いつ？（れんしゅう 3）",
     "choices": [
       "あき",
       "なつ",
@@ -2389,7 +2389,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "ゆきが ふる きせつは いつ？",
+    "question": "ゆきが ふる きせつは いつ？（れんしゅう 3）",
     "choices": [
       "なつ",
       "はる",
@@ -2404,7 +2404,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "ひなまつりが ある きせつは いつ？",
+    "question": "ひなまつりが ある きせつは いつ？（れんしゅう 3）",
     "choices": [
       "ふゆ",
       "なつ",
@@ -2419,7 +2419,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "うみで およぐ きせつは いつ？",
+    "question": "うみで およぐ きせつは いつ？（れんしゅう 3）",
     "choices": [
       "ふゆ",
       "はる",
@@ -2434,7 +2434,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "こうようが きれいな きせつは いつ？",
+    "question": "こうようが きれいな きせつは いつ？（れんしゅう 3）",
     "choices": [
       "はる",
       "なつ",
@@ -2449,7 +2449,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "こおりが できる きせつは いつ？",
+    "question": "こおりが できる きせつは いつ？（れんしゅう 3）",
     "choices": [
       "なつ",
       "あき",
@@ -2464,7 +2464,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "さくらが さく きせつは いつ？",
+    "question": "さくらが さく きせつは いつ？（れんしゅう 4）",
     "choices": [
       "なつ",
       "ふゆ",
@@ -2479,7 +2479,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "せみが なく きせつは いつ？",
+    "question": "せみが なく きせつは いつ？（れんしゅう 4）",
     "choices": [
       "あき",
       "ふゆ",
@@ -2494,7 +2494,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "どんぐりが おちる きせつは いつ？",
+    "question": "どんぐりが おちる きせつは いつ？（れんしゅう 4）",
     "choices": [
       "はる",
       "あき",
@@ -2509,7 +2509,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "ゆきが ふる きせつは いつ？",
+    "question": "ゆきが ふる きせつは いつ？（れんしゅう 4）",
     "choices": [
       "ふゆ",
       "なつ",
@@ -2524,7 +2524,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "ひなまつりが ある きせつは いつ？",
+    "question": "ひなまつりが ある きせつは いつ？（れんしゅう 4）",
     "choices": [
       "なつ",
       "はる",
@@ -2539,7 +2539,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "うみで およぐ きせつは いつ？",
+    "question": "うみで およぐ きせつは いつ？（れんしゅう 4）",
     "choices": [
       "ふゆ",
       "あき",
@@ -2554,7 +2554,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "こうようが きれいな きせつは いつ？",
+    "question": "こうようが きれいな きせつは いつ？（れんしゅう 4）",
     "choices": [
       "あき",
       "なつ",
@@ -2569,7 +2569,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "こおりが できる きせつは いつ？",
+    "question": "こおりが できる きせつは いつ？（れんしゅう 4）",
     "choices": [
       "あき",
       "はる",
@@ -2584,7 +2584,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "さくらが さく きせつは いつ？",
+    "question": "さくらが さく きせつは いつ？（れんしゅう 5）",
     "choices": [
       "ふゆ",
       "あき",
@@ -2599,7 +2599,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "せみが なく きせつは いつ？",
+    "question": "せみが なく きせつは いつ？（れんしゅう 5）",
     "choices": [
       "ふゆ",
       "はる",
@@ -2614,7 +2614,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "どんぐりが おちる きせつは いつ？",
+    "question": "どんぐりが おちる きせつは いつ？（れんしゅう 5）",
     "choices": [
       "ふゆ",
       "あき",
@@ -2629,7 +2629,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "ゆきが ふる きせつは いつ？",
+    "question": "ゆきが ふる きせつは いつ？（れんしゅう 5）",
     "choices": [
       "なつ",
       "はる",
@@ -2644,7 +2644,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "ひなまつりが ある きせつは いつ？",
+    "question": "ひなまつりが ある きせつは いつ？（れんしゅう 5）",
     "choices": [
       "ふゆ",
       "なつ",
@@ -2659,7 +2659,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "うみで およぐ きせつは いつ？",
+    "question": "うみで およぐ きせつは いつ？（れんしゅう 5）",
     "choices": [
       "ふゆ",
       "なつ",
@@ -2674,7 +2674,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "こうようが きれいな きせつは いつ？",
+    "question": "こうようが きれいな きせつは いつ？（れんしゅう 5）",
     "choices": [
       "あき",
       "はる",
@@ -2689,7 +2689,7 @@
     "subject": "life",
     "unit": "きせつ",
     "type": "choice",
-    "question": "こおりが できる きせつは いつ？",
+    "question": "こおりが できる きせつは いつ？（れんしゅう 5）",
     "choices": [
       "ふゆ",
       "はる",
@@ -2704,7 +2704,7 @@
     "subject": "life",
     "unit": "いちにち",
     "type": "choice",
-    "question": "あさに することは？",
+    "question": "あさに することは？（れんしゅう 1）",
     "choices": [
       "ねる",
       "ばんごはん",
@@ -2719,7 +2719,7 @@
     "subject": "life",
     "unit": "いちにち",
     "type": "choice",
-    "question": "ひるに することは？",
+    "question": "ひるに することは？（れんしゅう 1）",
     "choices": [
       "ほしを みる",
       "あさごはん",
@@ -2734,7 +2734,7 @@
     "subject": "life",
     "unit": "いちにち",
     "type": "choice",
-    "question": "よるに することは？",
+    "question": "よるに することは？（れんしゅう 1）",
     "choices": [
       "ひるやすみ",
       "がっこうへ いく",
@@ -2749,7 +2749,7 @@
     "subject": "life",
     "unit": "いちにち",
     "type": "choice",
-    "question": "ごはんの まえに することは？",
+    "question": "ごはんの まえに することは？（れんしゅう 1）",
     "choices": [
       "くつを はく",
       "はを みがく",
@@ -2764,7 +2764,7 @@
     "subject": "life",
     "unit": "いちにち",
     "type": "choice",
-    "question": "ねる まえに することは？",
+    "question": "ねる まえに することは？（れんしゅう 1）",
     "choices": [
       "こうえんへ いく",
       "あさごはん",
@@ -2779,7 +2779,7 @@
     "subject": "life",
     "unit": "いちにち",
     "type": "choice",
-    "question": "がっこうへ いく まえに することは？",
+    "question": "がっこうへ いく まえに することは？（れんしゅう 1）",
     "choices": [
       "ばんごはんを たべる",
       "もちものを たしかめる",
@@ -2794,7 +2794,7 @@
     "subject": "life",
     "unit": "いちにち",
     "type": "choice",
-    "question": "あさに することは？",
+    "question": "あさに することは？（れんしゅう 2）",
     "choices": [
       "ねる",
       "おきる",
@@ -2809,7 +2809,7 @@
     "subject": "life",
     "unit": "いちにち",
     "type": "choice",
-    "question": "ひるに することは？",
+    "question": "ひるに することは？（れんしゅう 2）",
     "choices": [
       "ほしを みる",
       "おやすみ",
@@ -2824,7 +2824,7 @@
     "subject": "life",
     "unit": "いちにち",
     "type": "choice",
-    "question": "よるに することは？",
+    "question": "よるに することは？（れんしゅう 2）",
     "choices": [
       "がっこうへ いく",
       "ねる",
@@ -2839,7 +2839,7 @@
     "subject": "life",
     "unit": "いちにち",
     "type": "choice",
-    "question": "ごはんの まえに することは？",
+    "question": "ごはんの まえに することは？（れんしゅう 2）",
     "choices": [
       "てを あらう",
       "ねる",
@@ -2854,7 +2854,7 @@
     "subject": "life",
     "unit": "いちにち",
     "type": "choice",
-    "question": "ねる まえに することは？",
+    "question": "ねる まえに することは？（れんしゅう 2）",
     "choices": [
       "はを みがく",
       "ぷーるに はいる",
@@ -2869,7 +2869,7 @@
     "subject": "life",
     "unit": "いちにち",
     "type": "choice",
-    "question": "がっこうへ いく まえに することは？",
+    "question": "がっこうへ いく まえに することは？（れんしゅう 2）",
     "choices": [
       "もちものを たしかめる",
       "ぱじゃまを きる",
@@ -2884,7 +2884,7 @@
     "subject": "life",
     "unit": "いちにち",
     "type": "choice",
-    "question": "あさに することは？",
+    "question": "あさに することは？（れんしゅう 3）",
     "choices": [
       "おふろ",
       "おきる",
@@ -2899,7 +2899,7 @@
     "subject": "life",
     "unit": "いちにち",
     "type": "choice",
-    "question": "ひるに することは？",
+    "question": "ひるに することは？（れんしゅう 3）",
     "choices": [
       "あさごはん",
       "ほしを みる",
@@ -2914,7 +2914,7 @@
     "subject": "life",
     "unit": "いちにち",
     "type": "choice",
-    "question": "よるに することは？",
+    "question": "よるに することは？（れんしゅう 3）",
     "choices": [
       "ひるやすみ",
       "ねる",
@@ -2929,7 +2929,7 @@
     "subject": "life",
     "unit": "いちにち",
     "type": "choice",
-    "question": "ごはんの まえに することは？",
+    "question": "ごはんの まえに することは？（れんしゅう 3）",
     "choices": [
       "くつを はく",
       "はを みがく",
@@ -2944,7 +2944,7 @@
     "subject": "life",
     "unit": "いちにち",
     "type": "choice",
-    "question": "ねる まえに することは？",
+    "question": "ねる まえに することは？（れんしゅう 3）",
     "choices": [
       "ぷーるに はいる",
       "こうえんへ いく",
@@ -2959,7 +2959,7 @@
     "subject": "life",
     "unit": "いちにち",
     "type": "choice",
-    "question": "がっこうへ いく まえに することは？",
+    "question": "がっこうへ いく まえに することは？（れんしゅう 3）",
     "choices": [
       "ふとんに はいる",
       "ばんごはんを たべる",
@@ -2974,7 +2974,7 @@
     "subject": "life",
     "unit": "いちにち",
     "type": "choice",
-    "question": "あさに することは？",
+    "question": "あさに することは？（れんしゅう 4）",
     "choices": [
       "ばんごはん",
       "おきる",
@@ -2989,7 +2989,7 @@
     "subject": "life",
     "unit": "いちにち",
     "type": "choice",
-    "question": "ひるに することは？",
+    "question": "ひるに することは？（れんしゅう 4）",
     "choices": [
       "ほしを みる",
       "おひるごはん",
@@ -3004,7 +3004,7 @@
     "subject": "life",
     "unit": "いちにち",
     "type": "choice",
-    "question": "よるに することは？",
+    "question": "よるに することは？（れんしゅう 4）",
     "choices": [
       "ひるやすみ",
       "あさごはん",
@@ -3019,7 +3019,7 @@
     "subject": "life",
     "unit": "いちにち",
     "type": "choice",
-    "question": "ごはんの まえに することは？",
+    "question": "ごはんの まえに することは？（れんしゅう 4）",
     "choices": [
       "くつを はく",
       "てを あらう",
@@ -3034,7 +3034,7 @@
     "subject": "life",
     "unit": "いちにち",
     "type": "choice",
-    "question": "ねる まえに することは？",
+    "question": "ねる まえに することは？（れんしゅう 4）",
     "choices": [
       "こうえんへ いく",
       "あさごはん",
@@ -3049,7 +3049,7 @@
     "subject": "life",
     "unit": "いちにち",
     "type": "choice",
-    "question": "がっこうへ いく まえに することは？",
+    "question": "がっこうへ いく まえに することは？（れんしゅう 4）",
     "choices": [
       "ぱじゃまを きる",
       "もちものを たしかめる",
@@ -3064,7 +3064,7 @@
     "subject": "life",
     "unit": "いちにち",
     "type": "choice",
-    "question": "あさに することは？",
+    "question": "あさに することは？（れんしゅう 5）",
     "choices": [
       "ねる",
       "おきる",
@@ -3079,7 +3079,7 @@
     "subject": "life",
     "unit": "いちにち",
     "type": "choice",
-    "question": "ひるに することは？",
+    "question": "ひるに することは？（れんしゅう 5）",
     "choices": [
       "ほしを みる",
       "おひるごはん",
@@ -3094,7 +3094,7 @@
     "subject": "life",
     "unit": "いちにち",
     "type": "choice",
-    "question": "よるに することは？",
+    "question": "よるに することは？（れんしゅう 5）",
     "choices": [
       "ねる",
       "あさごはん",
@@ -3109,7 +3109,7 @@
     "subject": "life",
     "unit": "いちにち",
     "type": "choice",
-    "question": "ごはんの まえに することは？",
+    "question": "ごはんの まえに することは？（れんしゅう 5）",
     "choices": [
       "てを あらう",
       "ねる",
@@ -3124,7 +3124,7 @@
     "subject": "life",
     "unit": "いちにち",
     "type": "choice",
-    "question": "ねる まえに することは？",
+    "question": "ねる まえに することは？（れんしゅう 5）",
     "choices": [
       "あさごはん",
       "ぷーるに はいる",
@@ -3139,7 +3139,7 @@
     "subject": "life",
     "unit": "いちにち",
     "type": "choice",
-    "question": "がっこうへ いく まえに することは？",
+    "question": "がっこうへ いく まえに することは？（れんしゅう 5）",
     "choices": [
       "ぱじゃまを きる",
       "ばんごはんを たべる",
@@ -3154,7 +3154,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "ともだちが ころんだ。どうする？",
+    "question": "ともだちが ころんだ。どうする？（れんしゅう 1）",
     "choices": [
       "そのまま いく",
       "わらう",
@@ -3169,7 +3169,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "じゅんばんを まっている。どうする？",
+    "question": "じゅんばんを まっている。どうする？（れんしゅう 1）",
     "choices": [
       "ならんで まつ",
       "はしる",
@@ -3184,7 +3184,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "おもちゃを かりた。どうする？",
+    "question": "おもちゃを かりた。どうする？（れんしゅう 1）",
     "choices": [
       "かくす",
       "ありがとうと いう",
@@ -3199,7 +3199,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "まちがえて ぶつかった。どうする？",
+    "question": "まちがえて ぶつかった。どうする？（れんしゅう 1）",
     "choices": [
       "おこる",
       "わらう",
@@ -3214,7 +3214,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "おはなしを きくとき。どうする？",
+    "question": "おはなしを きくとき。どうする？（れんしゅう 1）",
     "choices": [
       "うしろを むく",
       "はなしている ひとを みる",
@@ -3229,7 +3229,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "みんなで つかう もの。どうする？",
+    "question": "みんなで つかう もの。どうする？（れんしゅう 1）",
     "choices": [
       "なげる",
       "たいせつに つかう",
@@ -3244,7 +3244,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "ともだちが つかっている おもちゃ。どうする？",
+    "question": "ともだちが つかっている おもちゃ。どうする？（れんしゅう 1）",
     "choices": [
       "とりあげる",
       "こわす",
@@ -3259,7 +3259,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "こまっている ひとが いる。どうする？",
+    "question": "こまっている ひとが いる。どうする？（れんしゅう 1）",
     "choices": [
       "てつだおうかと きく",
       "わらう",
@@ -3274,7 +3274,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "こうえんの ごみ。どうする？",
+    "question": "こうえんの ごみ。どうする？（れんしゅう 1）",
     "choices": [
       "ごみばこへ いれる",
       "そのまま",
@@ -3289,7 +3289,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "おおきな こえを だして よい ばしょ。どうする？",
+    "question": "おおきな こえを だして よい ばしょ。どうする？（れんしゅう 1）",
     "choices": [
       "でんしゃの なか",
       "こうえん",
@@ -3304,7 +3304,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "ともだちが ころんだ。どうする？",
+    "question": "ともだちが ころんだ。どうする？（れんしゅう 2）",
     "choices": [
       "おもちゃを とる",
       "わらう",
@@ -3319,7 +3319,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "じゅんばんを まっている。どうする？",
+    "question": "じゅんばんを まっている。どうする？（れんしゅう 2）",
     "choices": [
       "ならんで まつ",
       "わりこむ",
@@ -3334,7 +3334,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "おもちゃを かりた。どうする？",
+    "question": "おもちゃを かりた。どうする？（れんしゅう 2）",
     "choices": [
       "なげる",
       "ありがとうと いう",
@@ -3349,7 +3349,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "まちがえて ぶつかった。どうする？",
+    "question": "まちがえて ぶつかった。どうする？（れんしゅう 2）",
     "choices": [
       "おこる",
       "わらう",
@@ -3364,7 +3364,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "おはなしを きくとき。どうする？",
+    "question": "おはなしを きくとき。どうする？（れんしゅう 2）",
     "choices": [
       "ねる",
       "うしろを むく",
@@ -3379,7 +3379,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "みんなで つかう もの。どうする？",
+    "question": "みんなで つかう もの。どうする？（れんしゅう 2）",
     "choices": [
       "こわす",
       "もって かえる",
@@ -3394,7 +3394,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "ともだちが つかっている おもちゃ。どうする？",
+    "question": "ともだちが つかっている おもちゃ。どうする？（れんしゅう 2）",
     "choices": [
       "とりあげる",
       "かくす",
@@ -3409,7 +3409,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "こまっている ひとが いる。どうする？",
+    "question": "こまっている ひとが いる。どうする？（れんしゅう 2）",
     "choices": [
       "しらんぷり",
       "わらう",
@@ -3424,7 +3424,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "こうえんの ごみ。どうする？",
+    "question": "こうえんの ごみ。どうする？（れんしゅう 2）",
     "choices": [
       "すなばに うめる",
       "ける",
@@ -3439,7 +3439,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "おおきな こえを だして よい ばしょ。どうする？",
+    "question": "おおきな こえを だして よい ばしょ。どうする？（れんしゅう 2）",
     "choices": [
       "こうえん",
       "としょかん",
@@ -3454,7 +3454,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "ともだちが ころんだ。どうする？",
+    "question": "ともだちが ころんだ。どうする？（れんしゅう 3）",
     "choices": [
       "わらう",
       "そのまま いく",
@@ -3469,7 +3469,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "じゅんばんを まっている。どうする？",
+    "question": "じゅんばんを まっている。どうする？（れんしゅう 3）",
     "choices": [
       "ならんで まつ",
       "わりこむ",
@@ -3484,7 +3484,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "おもちゃを かりた。どうする？",
+    "question": "おもちゃを かりた。どうする？（れんしゅう 3）",
     "choices": [
       "かくす",
       "かえさない",
@@ -3499,7 +3499,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "まちがえて ぶつかった。どうする？",
+    "question": "まちがえて ぶつかった。どうする？（れんしゅう 3）",
     "choices": [
       "にげる",
       "ごめんねと いう",
@@ -3514,7 +3514,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "おはなしを きくとき。どうする？",
+    "question": "おはなしを きくとき。どうする？（れんしゅう 3）",
     "choices": [
       "うしろを むく",
       "おおごえを だす",
@@ -3529,7 +3529,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "みんなで つかう もの。どうする？",
+    "question": "みんなで つかう もの。どうする？（れんしゅう 3）",
     "choices": [
       "もって かえる",
       "なげる",
@@ -3544,7 +3544,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "ともだちが つかっている おもちゃ。どうする？",
+    "question": "ともだちが つかっている おもちゃ。どうする？（れんしゅう 3）",
     "choices": [
       "とりあげる",
       "おわるまで まつ",
@@ -3559,7 +3559,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "こまっている ひとが いる。どうする？",
+    "question": "こまっている ひとが いる。どうする？（れんしゅう 3）",
     "choices": [
       "おす",
       "しらんぷり",
@@ -3574,7 +3574,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "こうえんの ごみ。どうする？",
+    "question": "こうえんの ごみ。どうする？（れんしゅう 3）",
     "choices": [
       "そのまま",
       "ごみばこへ いれる",
@@ -3589,7 +3589,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "おおきな こえを だして よい ばしょ。どうする？",
+    "question": "おおきな こえを だして よい ばしょ。どうする？（れんしゅう 3）",
     "choices": [
       "こうえん",
       "でんしゃの なか",
@@ -3604,7 +3604,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "ともだちが ころんだ。どうする？",
+    "question": "ともだちが ころんだ。どうする？（れんしゅう 4）",
     "choices": [
       "だいじょうぶ？と こえを かける",
       "そのまま いく",
@@ -3619,7 +3619,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "じゅんばんを まっている。どうする？",
+    "question": "じゅんばんを まっている。どうする？（れんしゅう 4）",
     "choices": [
       "ならんで まつ",
       "おす",
@@ -3634,7 +3634,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "おもちゃを かりた。どうする？",
+    "question": "おもちゃを かりた。どうする？（れんしゅう 4）",
     "choices": [
       "かくす",
       "なげる",
@@ -3649,7 +3649,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "まちがえて ぶつかった。どうする？",
+    "question": "まちがえて ぶつかった。どうする？（れんしゅう 4）",
     "choices": [
       "ごめんねと いう",
       "わらう",
@@ -3664,7 +3664,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "おはなしを きくとき。どうする？",
+    "question": "おはなしを きくとき。どうする？（れんしゅう 4）",
     "choices": [
       "うしろを むく",
       "はなしている ひとを みる",
@@ -3679,7 +3679,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "みんなで つかう もの。どうする？",
+    "question": "みんなで つかう もの。どうする？（れんしゅう 4）",
     "choices": [
       "たいせつに つかう",
       "こわす",
@@ -3694,7 +3694,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "ともだちが つかっている おもちゃ。どうする？",
+    "question": "ともだちが つかっている おもちゃ。どうする？（れんしゅう 4）",
     "choices": [
       "こわす",
       "おわるまで まつ",
@@ -3709,7 +3709,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "こまっている ひとが いる。どうする？",
+    "question": "こまっている ひとが いる。どうする？（れんしゅう 4）",
     "choices": [
       "てつだおうかと きく",
       "わらう",
@@ -3724,7 +3724,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "こうえんの ごみ。どうする？",
+    "question": "こうえんの ごみ。どうする？（れんしゅう 4）",
     "choices": [
       "ごみばこへ いれる",
       "そのまま",
@@ -3739,7 +3739,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "おおきな こえを だして よい ばしょ。どうする？",
+    "question": "おおきな こえを だして よい ばしょ。どうする？（れんしゅう 4）",
     "choices": [
       "こうえん",
       "としょかん",
@@ -3754,7 +3754,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "ともだちが ころんだ。どうする？",
+    "question": "ともだちが ころんだ。どうする？（れんしゅう 5）",
     "choices": [
       "おもちゃを とる",
       "だいじょうぶ？と こえを かける",
@@ -3769,7 +3769,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "じゅんばんを まっている。どうする？",
+    "question": "じゅんばんを まっている。どうする？（れんしゅう 5）",
     "choices": [
       "おす",
       "はしる",
@@ -3784,7 +3784,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "おもちゃを かりた。どうする？",
+    "question": "おもちゃを かりた。どうする？（れんしゅう 5）",
     "choices": [
       "ありがとうと いう",
       "なげる",
@@ -3799,7 +3799,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "まちがえて ぶつかった。どうする？",
+    "question": "まちがえて ぶつかった。どうする？（れんしゅう 5）",
     "choices": [
       "にげる",
       "わらう",
@@ -3814,7 +3814,7 @@
     "subject": "life",
     "unit": "やさしさ・きまり",
     "type": "choice",
-    "question": "おはなしを きくとき。どうする？",
+    "question": "おはなしを きくとき。どうする？（れんしゅう 5）",
     "choices": [
       "おおごえを だす",
       "はなしている ひとを みる",
@@ -3829,7 +3829,7 @@
     "subject": "life",
     "unit": "はんたいことば",
     "type": "choice",
-    "question": "「おおきい」の はんたいは？",
+    "question": "「おおきい」の はんたいは？（れんしゅう 1）",
     "choices": [
       "あかるい",
       "あつい",
@@ -3844,7 +3844,7 @@
     "subject": "life",
     "unit": "はんたいことば",
     "type": "choice",
-    "question": "「ながい」の はんたいは？",
+    "question": "「ながい」の はんたいは？（れんしゅう 1）",
     "choices": [
       "みじかい",
       "おおきい",
@@ -3859,7 +3859,7 @@
     "subject": "life",
     "unit": "はんたいことば",
     "type": "choice",
-    "question": "「あつい」の はんたいは？",
+    "question": "「あつい」の はんたいは？（れんしゅう 1）",
     "choices": [
       "おおきい",
       "あかるい",
@@ -3874,7 +3874,7 @@
     "subject": "life",
     "unit": "はんたいことば",
     "type": "choice",
-    "question": "「あかるい」の はんたいは？",
+    "question": "「あかるい」の はんたいは？（れんしゅう 1）",
     "choices": [
       "くらい",
       "あつい",
@@ -3889,7 +3889,7 @@
     "subject": "life",
     "unit": "はんたいことば",
     "type": "choice",
-    "question": "「うえ」の はんたいは？",
+    "question": "「うえ」の はんたいは？（れんしゅう 1）",
     "choices": [
       "ながい",
       "した",
@@ -3904,7 +3904,7 @@
     "subject": "life",
     "unit": "はんたいことば",
     "type": "choice",
-    "question": "「みぎ」の はんたいは？",
+    "question": "「みぎ」の はんたいは？（れんしゅう 1）",
     "choices": [
       "おおきい",
       "ながい",
@@ -3919,7 +3919,7 @@
     "subject": "life",
     "unit": "はんたいことば",
     "type": "choice",
-    "question": "「はやい」の はんたいは？",
+    "question": "「はやい」の はんたいは？（れんしゅう 1）",
     "choices": [
       "ながい",
       "おそい",
@@ -3934,7 +3934,7 @@
     "subject": "life",
     "unit": "はんたいことば",
     "type": "choice",
-    "question": "「おもい」の はんたいは？",
+    "question": "「おもい」の はんたいは？（れんしゅう 1）",
     "choices": [
       "ながい",
       "かるい",
@@ -3949,7 +3949,7 @@
     "subject": "life",
     "unit": "はんたいことば",
     "type": "choice",
-    "question": "「ひろい」の はんたいは？",
+    "question": "「ひろい」の はんたいは？（れんしゅう 1）",
     "choices": [
       "おおきい",
       "せまい",
@@ -3964,7 +3964,7 @@
     "subject": "life",
     "unit": "はんたいことば",
     "type": "choice",
-    "question": "「たかい」の はんたいは？",
+    "question": "「たかい」の はんたいは？（れんしゅう 1）",
     "choices": [
       "あつい",
       "ながい",
@@ -3979,7 +3979,7 @@
     "subject": "life",
     "unit": "はんたいことば",
     "type": "choice",
-    "question": "「おおきい」の はんたいは？",
+    "question": "「おおきい」の はんたいは？（れんしゅう 2）",
     "choices": [
       "ながい",
       "ちいさい",
@@ -3994,7 +3994,7 @@
     "subject": "life",
     "unit": "はんたいことば",
     "type": "choice",
-    "question": "「ながい」の はんたいは？",
+    "question": "「ながい」の はんたいは？（れんしゅう 2）",
     "choices": [
       "みじかい",
       "あつい",
@@ -4009,7 +4009,7 @@
     "subject": "life",
     "unit": "はんたいことば",
     "type": "choice",
-    "question": "「あつい」の はんたいは？",
+    "question": "「あつい」の はんたいは？（れんしゅう 2）",
     "choices": [
       "つめたい",
       "おおきい",
@@ -4024,7 +4024,7 @@
     "subject": "life",
     "unit": "はんたいことば",
     "type": "choice",
-    "question": "「あかるい」の はんたいは？",
+    "question": "「あかるい」の はんたいは？（れんしゅう 2）",
     "choices": [
       "くらい",
       "あつい",
@@ -4039,7 +4039,7 @@
     "subject": "life",
     "unit": "はんたいことば",
     "type": "choice",
-    "question": "「うえ」の はんたいは？",
+    "question": "「うえ」の はんたいは？（れんしゅう 2）",
     "choices": [
       "ながい",
       "した",
@@ -4054,7 +4054,7 @@
     "subject": "life",
     "unit": "はんたいことば",
     "type": "choice",
-    "question": "「みぎ」の はんたいは？",
+    "question": "「みぎ」の はんたいは？（れんしゅう 2）",
     "choices": [
       "あつい",
       "ひだり",
@@ -4069,7 +4069,7 @@
     "subject": "life",
     "unit": "はんたいことば",
     "type": "choice",
-    "question": "「はやい」の はんたいは？",
+    "question": "「はやい」の はんたいは？（れんしゅう 2）",
     "choices": [
       "ながい",
       "おおきい",
@@ -4084,7 +4084,7 @@
     "subject": "life",
     "unit": "はんたいことば",
     "type": "choice",
-    "question": "「おもい」の はんたいは？",
+    "question": "「おもい」の はんたいは？（れんしゅう 2）",
     "choices": [
       "かるい",
       "ながい",
@@ -4099,7 +4099,7 @@
     "subject": "life",
     "unit": "はんたいことば",
     "type": "choice",
-    "question": "「ひろい」の はんたいは？",
+    "question": "「ひろい」の はんたいは？（れんしゅう 2）",
     "choices": [
       "せまい",
       "ながい",
@@ -4114,7 +4114,7 @@
     "subject": "life",
     "unit": "はんたいことば",
     "type": "choice",
-    "question": "「たかい」の はんたいは？",
+    "question": "「たかい」の はんたいは？（れんしゅう 2）",
     "choices": [
       "あつい",
       "おおきい",
@@ -4129,7 +4129,7 @@
     "subject": "life",
     "unit": "はんたいことば",
     "type": "choice",
-    "question": "「おおきい」の はんたいは？",
+    "question": "「おおきい」の はんたいは？（れんしゅう 3）",
     "choices": [
       "あかるい",
       "あつい",
@@ -4144,7 +4144,7 @@
     "subject": "life",
     "unit": "はんたいことば",
     "type": "choice",
-    "question": "「ながい」の はんたいは？",
+    "question": "「ながい」の はんたいは？（れんしゅう 3）",
     "choices": [
       "みじかい",
       "あつい",
@@ -4159,7 +4159,7 @@
     "subject": "life",
     "unit": "はんたいことば",
     "type": "choice",
-    "question": "「あつい」の はんたいは？",
+    "question": "「あつい」の はんたいは？（れんしゅう 3）",
     "choices": [
       "おおきい",
       "あかるい",
@@ -4174,7 +4174,7 @@
     "subject": "life",
     "unit": "はんたいことば",
     "type": "choice",
-    "question": "「あかるい」の はんたいは？",
+    "question": "「あかるい」の はんたいは？（れんしゅう 3）",
     "choices": [
       "ながい",
       "おおきい",
@@ -4189,7 +4189,7 @@
     "subject": "life",
     "unit": "はんたいことば",
     "type": "choice",
-    "question": "「うえ」の はんたいは？",
+    "question": "「うえ」の はんたいは？（れんしゅう 3）",
     "choices": [
       "あつい",
       "おおきい",
@@ -4204,7 +4204,7 @@
     "subject": "life",
     "unit": "はんたいことば",
     "type": "choice",
-    "question": "「みぎ」の はんたいは？",
+    "question": "「みぎ」の はんたいは？（れんしゅう 3）",
     "choices": [
       "おおきい",
       "ながい",
@@ -4219,7 +4219,7 @@
     "subject": "life",
     "unit": "はんたいことば",
     "type": "choice",
-    "question": "「はやい」の はんたいは？",
+    "question": "「はやい」の はんたいは？（れんしゅう 3）",
     "choices": [
       "おそい",
       "あつい",
@@ -4234,7 +4234,7 @@
     "subject": "life",
     "unit": "はんたいことば",
     "type": "choice",
-    "question": "「おもい」の はんたいは？",
+    "question": "「おもい」の はんたいは？（れんしゅう 3）",
     "choices": [
       "ながい",
       "あつい",
@@ -4249,7 +4249,7 @@
     "subject": "life",
     "unit": "はんたいことば",
     "type": "choice",
-    "question": "「ひろい」の はんたいは？",
+    "question": "「ひろい」の はんたいは？（れんしゅう 3）",
     "choices": [
       "おおきい",
       "せまい",
@@ -4264,7 +4264,7 @@
     "subject": "life",
     "unit": "はんたいことば",
     "type": "choice",
-    "question": "「たかい」の はんたいは？",
+    "question": "「たかい」の はんたいは？（れんしゅう 3）",
     "choices": [
       "おおきい",
       "ひくい",
@@ -4279,7 +4279,7 @@
     "subject": "life",
     "unit": "じゅんばん",
     "type": "choice",
-    "question": "○ △ ○ △ □\n□に はいるのは？",
+    "question": "○ △ ○ △ □\n□に はいるのは？（れんしゅう 1）",
     "choices": [
       "い",
       "△",
@@ -4294,7 +4294,7 @@
     "subject": "life",
     "unit": "じゅんばん",
     "type": "choice",
-    "question": "あ い あ い □\n□に はいるのは？",
+    "question": "あ い あ い □\n□に はいるのは？（れんしゅう 1）",
     "choices": [
       "△",
       "あ",
@@ -4309,7 +4309,7 @@
     "subject": "life",
     "unit": "じゅんばん",
     "type": "choice",
-    "question": "1 2 1 2 □\n□に はいるのは？",
+    "question": "1 2 1 2 □\n□に はいるのは？（れんしゅう 1）",
     "choices": [
       "2",
       "い",
@@ -4324,7 +4324,7 @@
     "subject": "life",
     "unit": "じゅんばん",
     "type": "choice",
-    "question": "🍎 🍌 🍎 🍌 □\n□に はいるのは？",
+    "question": "🍎 🍌 🍎 🍌 □\n□に はいるのは？（れんしゅう 1）",
     "choices": [
       "2",
       "い",
@@ -4339,7 +4339,7 @@
     "subject": "life",
     "unit": "じゅんばん",
     "type": "choice",
-    "question": "★ ☆ ★ ☆ □\n□に はいるのは？",
+    "question": "★ ☆ ★ ☆ □\n□に はいるのは？（れんしゅう 1）",
     "choices": [
       "△",
       "い",
@@ -4354,7 +4354,7 @@
     "subject": "life",
     "unit": "じゅんばん",
     "type": "choice",
-    "question": "あか あお あか あお □\n□に はいるのは？",
+    "question": "あか あお あか あお □\n□に はいるのは？（れんしゅう 1）",
     "choices": [
       "い",
       "△",
@@ -4369,7 +4369,7 @@
     "subject": "life",
     "unit": "じゅんばん",
     "type": "choice",
-    "question": "○ △ ○ △ □\n□に はいるのは？",
+    "question": "○ △ ○ △ □\n□に はいるのは？（れんしゅう 2）",
     "choices": [
       "2",
       "い",
@@ -4384,7 +4384,7 @@
     "subject": "life",
     "unit": "じゅんばん",
     "type": "choice",
-    "question": "あ い あ い □\n□に はいるのは？",
+    "question": "あ い あ い □\n□に はいるのは？（れんしゅう 2）",
     "choices": [
       "い",
       "△",
@@ -4399,7 +4399,7 @@
     "subject": "life",
     "unit": "じゅんばん",
     "type": "choice",
-    "question": "1 2 1 2 □\n□に はいるのは？",
+    "question": "1 2 1 2 □\n□に はいるのは？（れんしゅう 2）",
     "choices": [
       "1",
       "い",
@@ -4414,7 +4414,7 @@
     "subject": "life",
     "unit": "じゅんばん",
     "type": "choice",
-    "question": "🍎 🍌 🍎 🍌 □\n□に はいるのは？",
+    "question": "🍎 🍌 🍎 🍌 □\n□に はいるのは？（れんしゅう 2）",
     "choices": [
       "△",
       "い",
@@ -4429,7 +4429,7 @@
     "subject": "life",
     "unit": "じゅんばん",
     "type": "choice",
-    "question": "★ ☆ ★ ☆ □\n□に はいるのは？",
+    "question": "★ ☆ ★ ☆ □\n□に はいるのは？（れんしゅう 2）",
     "choices": [
       "い",
       "2",
@@ -4444,7 +4444,7 @@
     "subject": "life",
     "unit": "じゅんばん",
     "type": "choice",
-    "question": "あか あお あか あお □\n□に はいるのは？",
+    "question": "あか あお あか あお □\n□に はいるのは？（れんしゅう 2）",
     "choices": [
       "あか",
       "△",
@@ -4459,7 +4459,7 @@
     "subject": "life",
     "unit": "じゅんばん",
     "type": "choice",
-    "question": "○ △ ○ △ □\n□に はいるのは？",
+    "question": "○ △ ○ △ □\n□に はいるのは？（れんしゅう 3）",
     "choices": [
       "2",
       "△",
@@ -4474,7 +4474,7 @@
     "subject": "life",
     "unit": "じゅんばん",
     "type": "choice",
-    "question": "あ い あ い □\n□に はいるのは？",
+    "question": "あ い あ い □\n□に はいるのは？（れんしゅう 3）",
     "choices": [
       "あ",
       "い",
@@ -4489,7 +4489,7 @@
     "subject": "life",
     "unit": "じゅんばん",
     "type": "choice",
-    "question": "1 2 1 2 □\n□に はいるのは？",
+    "question": "1 2 1 2 □\n□に はいるのは？（れんしゅう 3）",
     "choices": [
       "△",
       "1",
@@ -4504,7 +4504,7 @@
     "subject": "life",
     "unit": "じゅんばん",
     "type": "choice",
-    "question": "🍎 🍌 🍎 🍌 □\n□に はいるのは？",
+    "question": "🍎 🍌 🍎 🍌 □\n□に はいるのは？（れんしゅう 3）",
     "choices": [
       "2",
       "🍎",
@@ -4519,7 +4519,7 @@
     "subject": "life",
     "unit": "じゅんばん",
     "type": "choice",
-    "question": "★ ☆ ★ ☆ □\n□に はいるのは？",
+    "question": "★ ☆ ★ ☆ □\n□に はいるのは？（れんしゅう 3）",
     "choices": [
       "2",
       "い",
@@ -4534,7 +4534,7 @@
     "subject": "life",
     "unit": "じゅんばん",
     "type": "choice",
-    "question": "あか あお あか あお □\n□に はいるのは？",
+    "question": "あか あお あか あお □\n□に はいるのは？（れんしゅう 3）",
     "choices": [
       "あか",
       "2",
@@ -4549,7 +4549,7 @@
     "subject": "life",
     "unit": "じゅんばん",
     "type": "choice",
-    "question": "○ △ ○ △ □\n□に はいるのは？",
+    "question": "○ △ ○ △ □\n□に はいるのは？（れんしゅう 4）",
     "choices": [
       "い",
       "2",
@@ -4564,7 +4564,7 @@
     "subject": "life",
     "unit": "じゅんばん",
     "type": "choice",
-    "question": "あ い あ い □\n□に はいるのは？",
+    "question": "あ い あ い □\n□に はいるのは？（れんしゅう 4）",
     "choices": [
       "△",
       "い",
@@ -4579,7 +4579,7 @@
     "subject": "life",
     "unit": "じゅんばん",
     "type": "choice",
-    "question": "1 2 1 2 □\n□に はいるのは？",
+    "question": "1 2 1 2 □\n□に はいるのは？（れんしゅう 4）",
     "choices": [
       "2",
       "△",
@@ -4594,7 +4594,7 @@
     "subject": "life",
     "unit": "じゅんばん",
     "type": "choice",
-    "question": "🍎 🍌 🍎 🍌 □\n□に はいるのは？",
+    "question": "🍎 🍌 🍎 🍌 □\n□に はいるのは？（れんしゅう 4）",
     "choices": [
       "🍎",
       "2",
@@ -4609,7 +4609,7 @@
     "subject": "life",
     "unit": "じゅんばん",
     "type": "choice",
-    "question": "★ ☆ ★ ☆ □\n□に はいるのは？",
+    "question": "★ ☆ ★ ☆ □\n□に はいるのは？（れんしゅう 4）",
     "choices": [
       "★",
       "2",
@@ -4624,7 +4624,7 @@
     "subject": "life",
     "unit": "じゅんばん",
     "type": "choice",
-    "question": "あか あお あか あお □\n□に はいるのは？",
+    "question": "あか あお あか あお □\n□に はいるのは？（れんしゅう 4）",
     "choices": [
       "△",
       "あか",
@@ -4639,7 +4639,7 @@
     "subject": "life",
     "unit": "なかまはずれ",
     "type": "choice",
-    "question": "なかまはずれは どれ？",
+    "question": "なかまはずれは どれ？（れんしゅう 1）",
     "choices": [
       "りんご",
       "みかん",
@@ -4654,7 +4654,7 @@
     "subject": "life",
     "unit": "なかまはずれ",
     "type": "choice",
-    "question": "なかまはずれは どれ？",
+    "question": "なかまはずれは どれ？（れんしゅう 2）",
     "choices": [
       "いぬ",
       "ねこ",
@@ -4669,7 +4669,7 @@
     "subject": "life",
     "unit": "なかまはずれ",
     "type": "choice",
-    "question": "なかまはずれは どれ？",
+    "question": "なかまはずれは どれ？（れんしゅう 3）",
     "choices": [
       "あか",
       "あお",
@@ -4684,7 +4684,7 @@
     "subject": "life",
     "unit": "なかまはずれ",
     "type": "choice",
-    "question": "なかまはずれは どれ？",
+    "question": "なかまはずれは どれ？（れんしゅう 4）",
     "choices": [
       "ばす",
       "でんしゃ",
@@ -4699,7 +4699,7 @@
     "subject": "life",
     "unit": "なかまはずれ",
     "type": "choice",
-    "question": "なかまはずれは どれ？",
+    "question": "なかまはずれは どれ？（れんしゅう 5）",
     "choices": [
       "つくえ",
       "いす",
@@ -4714,7 +4714,7 @@
     "subject": "life",
     "unit": "なかまはずれ",
     "type": "choice",
-    "question": "なかまはずれは どれ？",
+    "question": "なかまはずれは どれ？（れんしゅう 6）",
     "choices": [
       "はる",
       "なつ",
@@ -4729,7 +4729,7 @@
     "subject": "life",
     "unit": "なかまはずれ",
     "type": "choice",
-    "question": "なかまはずれは どれ？",
+    "question": "なかまはずれは どれ？（れんしゅう 7）",
     "choices": [
       "りんご",
       "みかん",
@@ -4744,7 +4744,7 @@
     "subject": "life",
     "unit": "なかまはずれ",
     "type": "choice",
-    "question": "なかまはずれは どれ？",
+    "question": "なかまはずれは どれ？（れんしゅう 8）",
     "choices": [
       "いぬ",
       "ねこ",
@@ -4759,7 +4759,7 @@
     "subject": "life",
     "unit": "なかまはずれ",
     "type": "choice",
-    "question": "なかまはずれは どれ？",
+    "question": "なかまはずれは どれ？（れんしゅう 9）",
     "choices": [
       "あか",
       "あお",
@@ -4774,7 +4774,7 @@
     "subject": "life",
     "unit": "なかまはずれ",
     "type": "choice",
-    "question": "なかまはずれは どれ？",
+    "question": "なかまはずれは どれ？（れんしゅう 10）",
     "choices": [
       "ばす",
       "でんしゃ",
@@ -4789,7 +4789,7 @@
     "subject": "life",
     "unit": "なかまはずれ",
     "type": "choice",
-    "question": "なかまはずれは どれ？",
+    "question": "なかまはずれは どれ？（れんしゅう 11）",
     "choices": [
       "つくえ",
       "いす",
@@ -4804,7 +4804,7 @@
     "subject": "life",
     "unit": "なかまはずれ",
     "type": "choice",
-    "question": "なかまはずれは どれ？",
+    "question": "なかまはずれは どれ？（れんしゅう 12）",
     "choices": [
       "はる",
       "なつ",
@@ -4819,7 +4819,7 @@
     "subject": "life",
     "unit": "なかまはずれ",
     "type": "choice",
-    "question": "なかまはずれは どれ？",
+    "question": "なかまはずれは どれ？（れんしゅう 13）",
     "choices": [
       "りんご",
       "みかん",
@@ -4834,7 +4834,7 @@
     "subject": "life",
     "unit": "なかまはずれ",
     "type": "choice",
-    "question": "なかまはずれは どれ？",
+    "question": "なかまはずれは どれ？（れんしゅう 14）",
     "choices": [
       "いぬ",
       "ねこ",
@@ -4849,7 +4849,7 @@
     "subject": "life",
     "unit": "なかまはずれ",
     "type": "choice",
-    "question": "なかまはずれは どれ？",
+    "question": "なかまはずれは どれ？（れんしゅう 15）",
     "choices": [
       "あか",
       "あお",
@@ -4864,7 +4864,7 @@
     "subject": "life",
     "unit": "なかまはずれ",
     "type": "choice",
-    "question": "なかまはずれは どれ？",
+    "question": "なかまはずれは どれ？（れんしゅう 16）",
     "choices": [
       "ばす",
       "でんしゃ",
@@ -4879,7 +4879,7 @@
     "subject": "life",
     "unit": "なかまはずれ",
     "type": "choice",
-    "question": "なかまはずれは どれ？",
+    "question": "なかまはずれは どれ？（れんしゅう 17）",
     "choices": [
       "つくえ",
       "いす",
@@ -4894,7 +4894,7 @@
     "subject": "life",
     "unit": "なかまはずれ",
     "type": "choice",
-    "question": "なかまはずれは どれ？",
+    "question": "なかまはずれは どれ？（れんしゅう 18）",
     "choices": [
       "はる",
       "なつ",
@@ -4909,7 +4909,7 @@
     "subject": "life",
     "unit": "なかまはずれ",
     "type": "choice",
-    "question": "なかまはずれは どれ？",
+    "question": "なかまはずれは どれ？（れんしゅう 19）",
     "choices": [
       "りんご",
       "みかん",
@@ -4924,7 +4924,7 @@
     "subject": "life",
     "unit": "なかまはずれ",
     "type": "choice",
-    "question": "なかまはずれは どれ？",
+    "question": "なかまはずれは どれ？（れんしゅう 20）",
     "choices": [
       "いぬ",
       "ねこ",
@@ -4939,7 +4939,7 @@
     "subject": "life",
     "unit": "なかまはずれ",
     "type": "choice",
-    "question": "なかまはずれは どれ？",
+    "question": "なかまはずれは どれ？（れんしゅう 21）",
     "choices": [
       "あか",
       "あお",
@@ -4954,7 +4954,7 @@
     "subject": "life",
     "unit": "なかまはずれ",
     "type": "choice",
-    "question": "なかまはずれは どれ？",
+    "question": "なかまはずれは どれ？（れんしゅう 22）",
     "choices": [
       "ばす",
       "でんしゃ",
@@ -4969,7 +4969,7 @@
     "subject": "life",
     "unit": "なかまはずれ",
     "type": "choice",
-    "question": "なかまはずれは どれ？",
+    "question": "なかまはずれは どれ？（れんしゅう 23）",
     "choices": [
       "つくえ",
       "いす",
@@ -4984,7 +4984,7 @@
     "subject": "life",
     "unit": "なかまはずれ",
     "type": "choice",
-    "question": "なかまはずれは どれ？",
+    "question": "なかまはずれは どれ？（れんしゅう 24）",
     "choices": [
       "はる",
       "なつ",

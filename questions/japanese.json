@@ -1444,7 +1444,7 @@
     "subject": "japanese",
     "unit": "もじくらべ",
     "type": "choice",
-    "question": "「あ」と「あ」は おなじ もじ？",
+    "question": "「あ」と「あ」は おなじ もじ？（れんしゅう 1）",
     "choices": [
       "おなじ",
       "ちがう"
@@ -1457,7 +1457,7 @@
     "subject": "japanese",
     "unit": "もじくらべ",
     "type": "choice",
-    "question": "「き」と「さ」は おなじ もじ？",
+    "question": "「き」と「さ」は おなじ もじ？（れんしゅう 1）",
     "choices": [
       "おなじ",
       "ちがう"
@@ -1470,7 +1470,7 @@
     "subject": "japanese",
     "unit": "もじくらべ",
     "type": "choice",
-    "question": "「ぬ」と「ぬ」は おなじ もじ？",
+    "question": "「ぬ」と「ぬ」は おなじ もじ？（れんしゅう 1）",
     "choices": [
       "おなじ",
       "ちがう"
@@ -1483,7 +1483,7 @@
     "subject": "japanese",
     "unit": "もじくらべ",
     "type": "choice",
-    "question": "「め」と「ぬ」は おなじ もじ？",
+    "question": "「め」と「ぬ」は おなじ もじ？（れんしゅう 1）",
     "choices": [
       "おなじ",
       "ちがう"
@@ -1496,7 +1496,7 @@
     "subject": "japanese",
     "unit": "もじくらべ",
     "type": "choice",
-    "question": "「わ」と「れ」は おなじ もじ？",
+    "question": "「わ」と「れ」は おなじ もじ？（れんしゅう 1）",
     "choices": [
       "おなじ",
       "ちがう"
@@ -1509,7 +1509,7 @@
     "subject": "japanese",
     "unit": "もじくらべ",
     "type": "choice",
-    "question": "「ね」と「ね」は おなじ もじ？",
+    "question": "「ね」と「ね」は おなじ もじ？（れんしゅう 1）",
     "choices": [
       "おなじ",
       "ちがう"
@@ -1522,7 +1522,7 @@
     "subject": "japanese",
     "unit": "もじくらべ",
     "type": "choice",
-    "question": "「る」と「ろ」は おなじ もじ？",
+    "question": "「る」と「ろ」は おなじ もじ？（れんしゅう 1）",
     "choices": [
       "おなじ",
       "ちがう"
@@ -1535,7 +1535,7 @@
     "subject": "japanese",
     "unit": "もじくらべ",
     "type": "choice",
-    "question": "「は」と「ほ」は おなじ もじ？",
+    "question": "「は」と「ほ」は おなじ もじ？（れんしゅう 1）",
     "choices": [
       "おなじ",
       "ちがう"
@@ -1548,7 +1548,7 @@
     "subject": "japanese",
     "unit": "もじくらべ",
     "type": "choice",
-    "question": "「ち」と「ち」は おなじ もじ？",
+    "question": "「ち」と「ち」は おなじ もじ？（れんしゅう 1）",
     "choices": [
       "おなじ",
       "ちがう"
@@ -1561,7 +1561,7 @@
     "subject": "japanese",
     "unit": "もじくらべ",
     "type": "choice",
-    "question": "「そ」と「そ」は おなじ もじ？",
+    "question": "「そ」と「そ」は おなじ もじ？（れんしゅう 1）",
     "choices": [
       "おなじ",
       "ちがう"
@@ -1574,7 +1574,7 @@
     "subject": "japanese",
     "unit": "もじくらべ",
     "type": "choice",
-    "question": "「シ」と「ツ」は おなじ もじ？",
+    "question": "「シ」と「ツ」は おなじ もじ？（れんしゅう 1）",
     "choices": [
       "おなじ",
       "ちがう"
@@ -1587,7 +1587,7 @@
     "subject": "japanese",
     "unit": "もじくらべ",
     "type": "choice",
-    "question": "「ソ」と「ン」は おなじ もじ？",
+    "question": "「ソ」と「ン」は おなじ もじ？（れんしゅう 1）",
     "choices": [
       "おなじ",
       "ちがう"
@@ -1600,7 +1600,7 @@
     "subject": "japanese",
     "unit": "もじくらべ",
     "type": "choice",
-    "question": "「カ」と「カ」は おなじ もじ？",
+    "question": "「カ」と「カ」は おなじ もじ？（れんしゅう 1）",
     "choices": [
       "おなじ",
       "ちがう"
@@ -1613,7 +1613,7 @@
     "subject": "japanese",
     "unit": "もじくらべ",
     "type": "choice",
-    "question": "「ケ」と「ク」は おなじ もじ？",
+    "question": "「ケ」と「ク」は おなじ もじ？（れんしゅう 1）",
     "choices": [
       "おなじ",
       "ちがう"
@@ -1626,7 +1626,7 @@
     "subject": "japanese",
     "unit": "もじくらべ",
     "type": "choice",
-    "question": "「リ」と「リ」は おなじ もじ？",
+    "question": "「リ」と「リ」は おなじ もじ？（れんしゅう 1）",
     "choices": [
       "おなじ",
       "ちがう"
@@ -1639,7 +1639,7 @@
     "subject": "japanese",
     "unit": "もじくらべ",
     "type": "choice",
-    "question": "「あ」と「あ」は おなじ もじ？",
+    "question": "「あ」と「あ」は おなじ もじ？（れんしゅう 2）",
     "choices": [
       "おなじ",
       "ちがう"
@@ -1652,7 +1652,7 @@
     "subject": "japanese",
     "unit": "もじくらべ",
     "type": "choice",
-    "question": "「き」と「さ」は おなじ もじ？",
+    "question": "「き」と「さ」は おなじ もじ？（れんしゅう 2）",
     "choices": [
       "おなじ",
       "ちがう"
@@ -1665,7 +1665,7 @@
     "subject": "japanese",
     "unit": "もじくらべ",
     "type": "choice",
-    "question": "「ぬ」と「ぬ」は おなじ もじ？",
+    "question": "「ぬ」と「ぬ」は おなじ もじ？（れんしゅう 2）",
     "choices": [
       "おなじ",
       "ちがう"
@@ -1678,7 +1678,7 @@
     "subject": "japanese",
     "unit": "もじくらべ",
     "type": "choice",
-    "question": "「め」と「ぬ」は おなじ もじ？",
+    "question": "「め」と「ぬ」は おなじ もじ？（れんしゅう 2）",
     "choices": [
       "おなじ",
       "ちがう"
@@ -1691,7 +1691,7 @@
     "subject": "japanese",
     "unit": "もじくらべ",
     "type": "choice",
-    "question": "「わ」と「れ」は おなじ もじ？",
+    "question": "「わ」と「れ」は おなじ もじ？（れんしゅう 2）",
     "choices": [
       "おなじ",
       "ちがう"
@@ -1704,7 +1704,7 @@
     "subject": "japanese",
     "unit": "もじくらべ",
     "type": "choice",
-    "question": "「ね」と「ね」は おなじ もじ？",
+    "question": "「ね」と「ね」は おなじ もじ？（れんしゅう 2）",
     "choices": [
       "おなじ",
       "ちがう"
@@ -1717,7 +1717,7 @@
     "subject": "japanese",
     "unit": "もじくらべ",
     "type": "choice",
-    "question": "「る」と「ろ」は おなじ もじ？",
+    "question": "「る」と「ろ」は おなじ もじ？（れんしゅう 2）",
     "choices": [
       "おなじ",
       "ちがう"
@@ -1730,7 +1730,7 @@
     "subject": "japanese",
     "unit": "もじくらべ",
     "type": "choice",
-    "question": "「は」と「ほ」は おなじ もじ？",
+    "question": "「は」と「ほ」は おなじ もじ？（れんしゅう 2）",
     "choices": [
       "おなじ",
       "ちがう"
@@ -1743,7 +1743,7 @@
     "subject": "japanese",
     "unit": "もじくらべ",
     "type": "choice",
-    "question": "「ち」と「ち」は おなじ もじ？",
+    "question": "「ち」と「ち」は おなじ もじ？（れんしゅう 2）",
     "choices": [
       "おなじ",
       "ちがう"
@@ -1756,7 +1756,7 @@
     "subject": "japanese",
     "unit": "もじくらべ",
     "type": "choice",
-    "question": "「そ」と「そ」は おなじ もじ？",
+    "question": "「そ」と「そ」は おなじ もじ？（れんしゅう 2）",
     "choices": [
       "おなじ",
       "ちがう"
@@ -1769,7 +1769,7 @@
     "subject": "japanese",
     "unit": "もじくらべ",
     "type": "choice",
-    "question": "「シ」と「ツ」は おなじ もじ？",
+    "question": "「シ」と「ツ」は おなじ もじ？（れんしゅう 2）",
     "choices": [
       "おなじ",
       "ちがう"
@@ -1782,7 +1782,7 @@
     "subject": "japanese",
     "unit": "もじくらべ",
     "type": "choice",
-    "question": "「ソ」と「ン」は おなじ もじ？",
+    "question": "「ソ」と「ン」は おなじ もじ？（れんしゅう 2）",
     "choices": [
       "おなじ",
       "ちがう"
@@ -1795,7 +1795,7 @@
     "subject": "japanese",
     "unit": "もじくらべ",
     "type": "choice",
-    "question": "「カ」と「カ」は おなじ もじ？",
+    "question": "「カ」と「カ」は おなじ もじ？（れんしゅう 2）",
     "choices": [
       "おなじ",
       "ちがう"
@@ -1808,7 +1808,7 @@
     "subject": "japanese",
     "unit": "もじくらべ",
     "type": "choice",
-    "question": "「ケ」と「ク」は おなじ もじ？",
+    "question": "「ケ」と「ク」は おなじ もじ？（れんしゅう 2）",
     "choices": [
       "おなじ",
       "ちがう"
@@ -1821,7 +1821,7 @@
     "subject": "japanese",
     "unit": "もじくらべ",
     "type": "choice",
-    "question": "「リ」と「リ」は おなじ もじ？",
+    "question": "「リ」と「リ」は おなじ もじ？（れんしゅう 2）",
     "choices": [
       "おなじ",
       "ちがう"
@@ -2584,7 +2584,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「りんご」の つぎに つながる ことばは どれ？",
+    "question": "「りんご」の つぎに つながる ことばは どれ？（れんしゅう 1）",
     "choices": [
       "りんご",
       "めろん",
@@ -2599,7 +2599,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「ごりら」の つぎに つながる ことばは どれ？",
+    "question": "「ごりら」の つぎに つながる ことばは どれ？（れんしゅう 1）",
     "choices": [
       "りす",
       "おに",
@@ -2614,7 +2614,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「らっぱ」の つぎに つながる ことばは どれ？",
+    "question": "「らっぱ」の つぎに つながる ことばは どれ？（れんしゅう 1）",
     "choices": [
       "ごりら",
       "おに",
@@ -2629,7 +2629,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「ぱんだ」の つぎに つながる ことばは どれ？",
+    "question": "「ぱんだ」の つぎに つながる ことばは どれ？（れんしゅう 1）",
     "choices": [
       "らっぱ",
       "ぱんだ",
@@ -2644,7 +2644,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「だるま」の つぎに つながる ことばは どれ？",
+    "question": "「だるま」の つぎに つながる ことばは どれ？（れんしゅう 1）",
     "choices": [
       "らいおん",
       "ぱんだ",
@@ -2659,7 +2659,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「まくら」の つぎに つながる ことばは どれ？",
+    "question": "「まくら」の つぎに つながる ことばは どれ？（れんしゅう 1）",
     "choices": [
       "りぼん",
       "らいおん",
@@ -2674,7 +2674,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「おに」の つぎに つながる ことばは どれ？",
+    "question": "「おに」の つぎに つながる ことばは どれ？（れんしゅう 1）",
     "choices": [
       "ごりら",
       "まくら",
@@ -2689,7 +2689,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「にわとり」の つぎに つながる ことばは どれ？",
+    "question": "「にわとり」の つぎに つながる ことばは どれ？（れんしゅう 1）",
     "choices": [
       "すいか",
       "らっぱ",
@@ -2704,7 +2704,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「りす」の つぎに つながる ことばは どれ？",
+    "question": "「りす」の つぎに つながる ことばは どれ？（れんしゅう 1）",
     "choices": [
       "らっぱ",
       "かめ",
@@ -2719,7 +2719,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「すいか」の つぎに つながる ことばは どれ？",
+    "question": "「すいか」の つぎに つながる ことばは どれ？（れんしゅう 1）",
     "choices": [
       "りんご",
       "りす",
@@ -2734,7 +2734,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「かめ」の つぎに つながる ことばは どれ？",
+    "question": "「かめ」の つぎに つながる ことばは どれ？（れんしゅう 1）",
     "choices": [
       "めろん",
       "おに",
@@ -2749,7 +2749,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「めろん」の つぎに つながる ことばは どれ？",
+    "question": "「めろん」の つぎに つながる ことばは どれ？（れんしゅう 1）",
     "choices": [
       "のり",
       "だるま",
@@ -2764,7 +2764,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「のり」の つぎに つながる ことばは どれ？",
+    "question": "「のり」の つぎに つながる ことばは どれ？（れんしゅう 1）",
     "choices": [
       "りぼん",
       "にわとり",
@@ -2779,7 +2779,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「りんご」の つぎに つながる ことばは どれ？",
+    "question": "「りんご」の つぎに つながる ことばは どれ？（れんしゅう 2）",
     "choices": [
       "おに",
       "ごりら",
@@ -2794,7 +2794,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「ごりら」の つぎに つながる ことばは どれ？",
+    "question": "「ごりら」の つぎに つながる ことばは どれ？（れんしゅう 2）",
     "choices": [
       "りんご",
       "すいか",
@@ -2809,7 +2809,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「らっぱ」の つぎに つながる ことばは どれ？",
+    "question": "「らっぱ」の つぎに つながる ことばは どれ？（れんしゅう 2）",
     "choices": [
       "ぱんだ",
       "のり",
@@ -2824,7 +2824,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「ぱんだ」の つぎに つながる ことばは どれ？",
+    "question": "「ぱんだ」の つぎに つながる ことばは どれ？（れんしゅう 2）",
     "choices": [
       "だるま",
       "りす",
@@ -2839,7 +2839,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「だるま」の つぎに つながる ことばは どれ？",
+    "question": "「だるま」の つぎに つながる ことばは どれ？（れんしゅう 2）",
     "choices": [
       "まくら",
       "めろん",
@@ -2854,7 +2854,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「まくら」の つぎに つながる ことばは どれ？",
+    "question": "「まくら」の つぎに つながる ことばは どれ？（れんしゅう 2）",
     "choices": [
       "めろん",
       "まくら",
@@ -2869,7 +2869,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「おに」の つぎに つながる ことばは どれ？",
+    "question": "「おに」の つぎに つながる ことばは どれ？（れんしゅう 2）",
     "choices": [
       "まくら",
       "りんご",
@@ -2884,7 +2884,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「にわとり」の つぎに つながる ことばは どれ？",
+    "question": "「にわとり」の つぎに つながる ことばは どれ？（れんしゅう 2）",
     "choices": [
       "りす",
       "めろん",
@@ -2899,7 +2899,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「りす」の つぎに つながる ことばは どれ？",
+    "question": "「りす」の つぎに つながる ことばは どれ？（れんしゅう 2）",
     "choices": [
       "だるま",
       "のり",
@@ -2914,7 +2914,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「すいか」の つぎに つながる ことばは どれ？",
+    "question": "「すいか」の つぎに つながる ことばは どれ？（れんしゅう 2）",
     "choices": [
       "らいおん",
       "めろん",
@@ -2929,7 +2929,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「かめ」の つぎに つながる ことばは どれ？",
+    "question": "「かめ」の つぎに つながる ことばは どれ？（れんしゅう 2）",
     "choices": [
       "りぼん",
       "ぱんだ",
@@ -2944,7 +2944,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「めろん」の つぎに つながる ことばは どれ？",
+    "question": "「めろん」の つぎに つながる ことばは どれ？（れんしゅう 2）",
     "choices": [
       "すいか",
       "かめ",
@@ -2959,7 +2959,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「のり」の つぎに つながる ことばは どれ？",
+    "question": "「のり」の つぎに つながる ことばは どれ？（れんしゅう 2）",
     "choices": [
       "らいおん",
       "にわとり",
@@ -2974,7 +2974,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「りんご」の つぎに つながる ことばは どれ？",
+    "question": "「りんご」の つぎに つながる ことばは どれ？（れんしゅう 3）",
     "choices": [
       "まくら",
       "すいか",
@@ -2989,7 +2989,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「ごりら」の つぎに つながる ことばは どれ？",
+    "question": "「ごりら」の つぎに つながる ことばは どれ？（れんしゅう 3）",
     "choices": [
       "ごりら",
       "にわとり",
@@ -3004,7 +3004,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「らっぱ」の つぎに つながる ことばは どれ？",
+    "question": "「らっぱ」の つぎに つながる ことばは どれ？（れんしゅう 3）",
     "choices": [
       "りんご",
       "ぱんだ",
@@ -3019,7 +3019,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「ぱんだ」の つぎに つながる ことばは どれ？",
+    "question": "「ぱんだ」の つぎに つながる ことばは どれ？（れんしゅう 3）",
     "choices": [
       "だるま",
       "おに",
@@ -3034,7 +3034,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「だるま」の つぎに つながる ことばは どれ？",
+    "question": "「だるま」の つぎに つながる ことばは どれ？（れんしゅう 3）",
     "choices": [
       "すいか",
       "らっぱ",
@@ -3049,7 +3049,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「まくら」の つぎに つながる ことばは どれ？",
+    "question": "「まくら」の つぎに つながる ことばは どれ？（れんしゅう 3）",
     "choices": [
       "のり",
       "にわとり",
@@ -3064,7 +3064,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「おに」の つぎに つながる ことばは どれ？",
+    "question": "「おに」の つぎに つながる ことばは どれ？（れんしゅう 3）",
     "choices": [
       "のり",
       "まくら",
@@ -3079,7 +3079,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「にわとり」の つぎに つながる ことばは どれ？",
+    "question": "「にわとり」の つぎに つながる ことばは どれ？（れんしゅう 3）",
     "choices": [
       "ぱんだ",
       "おに",
@@ -3094,7 +3094,7 @@
     "subject": "japanese",
     "unit": "しりとり",
     "type": "choice",
-    "question": "「りす」の つぎに つながる ことばは どれ？",
+    "question": "「りす」の つぎに つながる ことばは どれ？（れんしゅう 3）",
     "choices": [
       "らいおん",
       "りぼん",
@@ -3109,7 +3109,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「くだもの」の なかまは どれ？",
+    "question": "「くだもの」の なかまは どれ？（れんしゅう 1）",
     "choices": [
       "のり",
       "にんじん",
@@ -3124,7 +3124,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「どうぶつ」の なかまは どれ？",
+    "question": "「どうぶつ」の なかまは どれ？（れんしゅう 1）",
     "choices": [
       "はな",
       "くれよん",
@@ -3139,7 +3139,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「のりもの」の なかまは どれ？",
+    "question": "「のりもの」の なかまは どれ？（れんしゅう 1）",
     "choices": [
       "にんじん",
       "め",
@@ -3154,7 +3154,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「ぶんぼうぐ」の なかまは どれ？",
+    "question": "「ぶんぼうぐ」の なかまは どれ？（れんしゅう 1）",
     "choices": [
       "きいろ",
       "つくえ",
@@ -3169,7 +3169,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「やさい」の なかまは どれ？",
+    "question": "「やさい」の なかまは どれ？（れんしゅう 1）",
     "choices": [
       "とまと",
       "きいろ",
@@ -3184,7 +3184,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「いろ」の なかまは どれ？",
+    "question": "「いろ」の なかまは どれ？（れんしゅう 1）",
     "choices": [
       "むらさき",
       "みかん",
@@ -3199,7 +3199,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「からだ」の なかまは どれ？",
+    "question": "「からだ」の なかまは どれ？（れんしゅう 1）",
     "choices": [
       "うさぎ",
       "あし",
@@ -3214,7 +3214,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「うちにあるもの」の なかまは どれ？",
+    "question": "「うちにあるもの」の なかまは どれ？（れんしゅう 1）",
     "choices": [
       "あお",
       "ふとん",
@@ -3229,7 +3229,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「くだもの」の なかまは どれ？",
+    "question": "「くだもの」の なかまは どれ？（れんしゅう 2）",
     "choices": [
       "つくえ",
       "くれよん",
@@ -3244,7 +3244,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「どうぶつ」の なかまは どれ？",
+    "question": "「どうぶつ」の なかまは どれ？（れんしゅう 2）",
     "choices": [
       "ふね",
       "ぶどう",
@@ -3259,7 +3259,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「のりもの」の なかまは どれ？",
+    "question": "「のりもの」の なかまは どれ？（れんしゅう 2）",
     "choices": [
       "でんしゃ",
       "め",
@@ -3274,7 +3274,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「ぶんぼうぐ」の なかまは どれ？",
+    "question": "「ぶんぼうぐ」の なかまは どれ？（れんしゅう 2）",
     "choices": [
       "ぶどう",
       "はさみ",
@@ -3289,7 +3289,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「やさい」の なかまは どれ？",
+    "question": "「やさい」の なかまは どれ？（れんしゅう 2）",
     "choices": [
       "つくえ",
       "きりん",
@@ -3304,7 +3304,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「いろ」の なかまは どれ？",
+    "question": "「いろ」の なかまは どれ？（れんしゅう 2）",
     "choices": [
       "みどり",
       "でんしゃ",
@@ -3319,7 +3319,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「からだ」の なかまは どれ？",
+    "question": "「からだ」の なかまは どれ？（れんしゅう 2）",
     "choices": [
       "いす",
       "あし",
@@ -3334,7 +3334,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「うちにあるもの」の なかまは どれ？",
+    "question": "「うちにあるもの」の なかまは どれ？（れんしゅう 2）",
     "choices": [
       "ひこうき",
       "むらさき",
@@ -3349,7 +3349,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「くだもの」の なかまは どれ？",
+    "question": "「くだもの」の なかまは どれ？（れんしゅう 3）",
     "choices": [
       "ねこ",
       "くるま",
@@ -3364,7 +3364,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「どうぶつ」の なかまは どれ？",
+    "question": "「どうぶつ」の なかまは どれ？（れんしゅう 3）",
     "choices": [
       "れいぞうこ",
       "きいろ",
@@ -3379,7 +3379,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「のりもの」の なかまは どれ？",
+    "question": "「のりもの」の なかまは どれ？（れんしゅう 3）",
     "choices": [
       "みみ",
       "ひこうき",
@@ -3394,7 +3394,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「ぶんぼうぐ」の なかまは どれ？",
+    "question": "「ぶんぼうぐ」の なかまは どれ？（れんしゅう 3）",
     "choices": [
       "けしごむ",
       "て",
@@ -3409,7 +3409,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「やさい」の なかまは どれ？",
+    "question": "「やさい」の なかまは どれ？（れんしゅう 3）",
     "choices": [
       "けしごむ",
       "ふね",
@@ -3424,7 +3424,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「いろ」の なかまは どれ？",
+    "question": "「いろ」の なかまは どれ？（れんしゅう 3）",
     "choices": [
       "あお",
       "てれび",
@@ -3439,7 +3439,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「からだ」の なかまは どれ？",
+    "question": "「からだ」の なかまは どれ？（れんしゅう 3）",
     "choices": [
       "えんぴつ",
       "つくえ",
@@ -3454,7 +3454,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「うちにあるもの」の なかまは どれ？",
+    "question": "「うちにあるもの」の なかまは どれ？（れんしゅう 3）",
     "choices": [
       "れいぞうこ",
       "きゅうり",
@@ -3469,7 +3469,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「くだもの」の なかまは どれ？",
+    "question": "「くだもの」の なかまは どれ？（れんしゅう 4）",
     "choices": [
       "はな",
       "ばなな",
@@ -3484,7 +3484,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「どうぶつ」の なかまは どれ？",
+    "question": "「どうぶつ」の なかまは どれ？（れんしゅう 4）",
     "choices": [
       "つくえ",
       "ぶどう",
@@ -3499,7 +3499,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「のりもの」の なかまは どれ？",
+    "question": "「のりもの」の なかまは どれ？（れんしゅう 4）",
     "choices": [
       "ひこうき",
       "のり",
@@ -3514,7 +3514,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「ぶんぼうぐ」の なかまは どれ？",
+    "question": "「ぶんぼうぐ」の なかまは どれ？（れんしゅう 4）",
     "choices": [
       "め",
       "のり",
@@ -3529,7 +3529,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「やさい」の なかまは どれ？",
+    "question": "「やさい」の なかまは どれ？（れんしゅう 4）",
     "choices": [
       "ばなな",
       "にんじん",
@@ -3544,7 +3544,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「いろ」の なかまは どれ？",
+    "question": "「いろ」の なかまは どれ？（れんしゅう 4）",
     "choices": [
       "ばなな",
       "なす",
@@ -3559,7 +3559,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「からだ」の なかまは どれ？",
+    "question": "「からだ」の なかまは どれ？（れんしゅう 4）",
     "choices": [
       "のり",
       "あし",
@@ -3574,7 +3574,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「うちにあるもの」の なかまは どれ？",
+    "question": "「うちにあるもの」の なかまは どれ？（れんしゅう 4）",
     "choices": [
       "にんじん",
       "えんぴつ",
@@ -3589,7 +3589,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「くだもの」の なかまは どれ？",
+    "question": "「くだもの」の なかまは どれ？（れんしゅう 5）",
     "choices": [
       "くるま",
       "はな",
@@ -3604,7 +3604,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「どうぶつ」の なかまは どれ？",
+    "question": "「どうぶつ」の なかまは どれ？（れんしゅう 5）",
     "choices": [
       "むらさき",
       "にんじん",
@@ -3619,7 +3619,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「のりもの」の なかまは どれ？",
+    "question": "「のりもの」の なかまは どれ？（れんしゅう 5）",
     "choices": [
       "でんしゃ",
       "て",
@@ -3634,7 +3634,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「ぶんぼうぐ」の なかまは どれ？",
+    "question": "「ぶんぼうぐ」の なかまは どれ？（れんしゅう 5）",
     "choices": [
       "はさみ",
       "きゅうり",
@@ -3649,7 +3649,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「やさい」の なかまは どれ？",
+    "question": "「やさい」の なかまは どれ？（れんしゅう 5）",
     "choices": [
       "はな",
       "りんご",
@@ -3664,7 +3664,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「いろ」の なかまは どれ？",
+    "question": "「いろ」の なかまは どれ？（れんしゅう 5）",
     "choices": [
       "きいろ",
       "はな",
@@ -3679,7 +3679,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「からだ」の なかまは どれ？",
+    "question": "「からだ」の なかまは どれ？（れんしゅう 5）",
     "choices": [
       "め",
       "りんご",
@@ -3694,7 +3694,7 @@
     "subject": "japanese",
     "unit": "ことばの なかま",
     "type": "choice",
-    "question": "「うちにあるもの」の なかまは どれ？",
+    "question": "「うちにあるもの」の なかまは どれ？（れんしゅう 5）",
     "choices": [
       "なす",
       "つくえ",
@@ -3709,7 +3709,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "あめが ふっています。なにを もつ？",
+    "question": "あめが ふっています。なにを もつ？（れんしゅう 1）",
     "choices": [
       "ぼうし",
       "すぷーん",
@@ -3724,7 +3724,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "おなかが すきました。なにを する？",
+    "question": "おなかが すきました。なにを する？（れんしゅう 1）",
     "choices": [
       "ねる",
       "てを あらう",
@@ -3739,7 +3739,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "よるに なりました。なにを する？",
+    "question": "よるに なりました。なにを する？（れんしゅう 1）",
     "choices": [
       "ねる",
       "おべんとうを つくる",
@@ -3754,7 +3754,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "てが よごれました。なにを する？",
+    "question": "てが よごれました。なにを する？（れんしゅう 1）",
     "choices": [
       "てを あらう",
       "えを かく",
@@ -3769,7 +3769,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "ほんを よみます。どこで よむ？",
+    "question": "ほんを よみます。どこで よむ？（れんしゅう 1）",
     "choices": [
       "どうろの まんなか",
       "ぶらんこの うえ",
@@ -3784,7 +3784,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "のどが かわきました。なにを のむ？",
+    "question": "のどが かわきました。なにを のむ？（れんしゅう 1）",
     "choices": [
       "すな",
       "えんぴつ",
@@ -3799,7 +3799,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "さむい ひです。なにを きる？",
+    "question": "さむい ひです。なにを きる？（れんしゅう 1）",
     "choices": [
       "うわぎ",
       "ぼうしだけ",
@@ -3814,7 +3814,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "あめが ふっています。なにを もつ？",
+    "question": "あめが ふっています。なにを もつ？（れんしゅう 2）",
     "choices": [
       "ぼうし",
       "かさ",
@@ -3829,7 +3829,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "おなかが すきました。なにを する？",
+    "question": "おなかが すきました。なにを する？（れんしゅう 2）",
     "choices": [
       "ねる",
       "てを あらう",
@@ -3844,7 +3844,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "よるに なりました。なにを する？",
+    "question": "よるに なりました。なにを する？（れんしゅう 2）",
     "choices": [
       "おべんとうを つくる",
       "ぷーるで およぐ",
@@ -3859,7 +3859,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "てが よごれました。なにを する？",
+    "question": "てが よごれました。なにを する？（れんしゅう 2）",
     "choices": [
       "えを かく",
       "ほんを よむ",
@@ -3874,7 +3874,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "ほんを よみます。どこで よむ？",
+    "question": "ほんを よみます。どこで よむ？（れんしゅう 2）",
     "choices": [
       "みずの なか",
       "どうろの まんなか",
@@ -3889,7 +3889,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "のどが かわきました。なにを のむ？",
+    "question": "のどが かわきました。なにを のむ？（れんしゅう 2）",
     "choices": [
       "みず",
       "えんぴつ",
@@ -3904,7 +3904,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "さむい ひです。なにを きる？",
+    "question": "さむい ひです。なにを きる？（れんしゅう 2）",
     "choices": [
       "はだし",
       "うわぎ",
@@ -3919,7 +3919,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "あめが ふっています。なにを もつ？",
+    "question": "あめが ふっています。なにを もつ？（れんしゅう 3）",
     "choices": [
       "くつした",
       "かさ",
@@ -3934,7 +3934,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "おなかが すきました。なにを する？",
+    "question": "おなかが すきました。なにを する？（れんしゅう 3）",
     "choices": [
       "ねる",
       "はを みがく",
@@ -3949,7 +3949,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "よるに なりました。なにを する？",
+    "question": "よるに なりました。なにを する？（れんしゅう 3）",
     "choices": [
       "おべんとうを つくる",
       "がっこうへ いく",
@@ -3964,7 +3964,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "てが よごれました。なにを する？",
+    "question": "てが よごれました。なにを する？（れんしゅう 3）",
     "choices": [
       "くつを はく",
       "ほんを よむ",
@@ -3979,7 +3979,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "ほんを よみます。どこで よむ？",
+    "question": "ほんを よみます。どこで よむ？（れんしゅう 3）",
     "choices": [
       "どうろの まんなか",
       "ぶらんこの うえ",
@@ -3994,7 +3994,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "のどが かわきました。なにを のむ？",
+    "question": "のどが かわきました。なにを のむ？（れんしゅう 3）",
     "choices": [
       "すな",
       "えんぴつ",
@@ -4009,7 +4009,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "さむい ひです。なにを きる？",
+    "question": "さむい ひです。なにを きる？（れんしゅう 3）",
     "choices": [
       "ぼうしだけ",
       "はだし",
@@ -4024,7 +4024,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "あめが ふっています。なにを もつ？",
+    "question": "あめが ふっています。なにを もつ？（れんしゅう 4）",
     "choices": [
       "すぷーん",
       "くつした",
@@ -4039,7 +4039,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "おなかが すきました。なにを する？",
+    "question": "おなかが すきました。なにを する？（れんしゅう 4）",
     "choices": [
       "てを あらう",
       "はを みがく",
@@ -4054,7 +4054,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "よるに なりました。なにを する？",
+    "question": "よるに なりました。なにを する？（れんしゅう 4）",
     "choices": [
       "がっこうへ いく",
       "おべんとうを つくる",
@@ -4069,7 +4069,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "てが よごれました。なにを する？",
+    "question": "てが よごれました。なにを する？（れんしゅう 4）",
     "choices": [
       "てを あらう",
       "くつを はく",
@@ -4084,7 +4084,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "ほんを よみます。どこで よむ？",
+    "question": "ほんを よみます。どこで よむ？（れんしゅう 4）",
     "choices": [
       "しずかな ばしょ",
       "ぶらんこの うえ",
@@ -4099,7 +4099,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "のどが かわきました。なにを のむ？",
+    "question": "のどが かわきました。なにを のむ？（れんしゅう 4）",
     "choices": [
       "えんぴつ",
       "ぼうし",
@@ -4114,7 +4114,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "さむい ひです。なにを きる？",
+    "question": "さむい ひです。なにを きる？（れんしゅう 4）",
     "choices": [
       "うわぎ",
       "ぼうしだけ",
@@ -4129,7 +4129,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "あめが ふっています。なにを もつ？",
+    "question": "あめが ふっています。なにを もつ？（れんしゅう 5）",
     "choices": [
       "かさ",
       "すぷーん",
@@ -4144,7 +4144,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "おなかが すきました。なにを する？",
+    "question": "おなかが すきました。なにを する？（れんしゅう 5）",
     "choices": [
       "はを みがく",
       "ごはんを たべる",
@@ -4159,7 +4159,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "よるに なりました。なにを する？",
+    "question": "よるに なりました。なにを する？（れんしゅう 5）",
     "choices": [
       "ぷーるで およぐ",
       "ねる",
@@ -4174,7 +4174,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "てが よごれました。なにを する？",
+    "question": "てが よごれました。なにを する？（れんしゅう 5）",
     "choices": [
       "えを かく",
       "くつを はく",
@@ -4189,7 +4189,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "ほんを よみます。どこで よむ？",
+    "question": "ほんを よみます。どこで よむ？（れんしゅう 5）",
     "choices": [
       "しずかな ばしょ",
       "どうろの まんなか",
@@ -4204,7 +4204,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "のどが かわきました。なにを のむ？",
+    "question": "のどが かわきました。なにを のむ？（れんしゅう 5）",
     "choices": [
       "すな",
       "ぼうし",
@@ -4219,7 +4219,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "さむい ひです。なにを きる？",
+    "question": "さむい ひです。なにを きる？（れんしゅう 5）",
     "choices": [
       "はだし",
       "うわぎ",
@@ -4234,7 +4234,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "あめが ふっています。なにを もつ？",
+    "question": "あめが ふっています。なにを もつ？（れんしゅう 6）",
     "choices": [
       "くつした",
       "かさ",
@@ -4249,7 +4249,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "おなかが すきました。なにを する？",
+    "question": "おなかが すきました。なにを する？（れんしゅう 6）",
     "choices": [
       "はを みがく",
       "ごはんを たべる",
@@ -4264,7 +4264,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "よるに なりました。なにを する？",
+    "question": "よるに なりました。なにを する？（れんしゅう 6）",
     "choices": [
       "おべんとうを つくる",
       "がっこうへ いく",
@@ -4279,7 +4279,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "てが よごれました。なにを する？",
+    "question": "てが よごれました。なにを する？（れんしゅう 6）",
     "choices": [
       "えを かく",
       "ほんを よむ",
@@ -4294,7 +4294,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "ほんを よみます。どこで よむ？",
+    "question": "ほんを よみます。どこで よむ？（れんしゅう 6）",
     "choices": [
       "どうろの まんなか",
       "しずかな ばしょ",
@@ -4309,7 +4309,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "のどが かわきました。なにを のむ？",
+    "question": "のどが かわきました。なにを のむ？（れんしゅう 6）",
     "choices": [
       "すな",
       "みず",
@@ -4324,7 +4324,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "さむい ひです。なにを きる？",
+    "question": "さむい ひです。なにを きる？（れんしゅう 6）",
     "choices": [
       "ぼうしだけ",
       "うわぎ",
@@ -4339,7 +4339,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "あめが ふっています。なにを もつ？",
+    "question": "あめが ふっています。なにを もつ？（れんしゅう 7）",
     "choices": [
       "ぼうし",
       "かさ",
@@ -4354,7 +4354,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "おなかが すきました。なにを する？",
+    "question": "おなかが すきました。なにを する？（れんしゅう 7）",
     "choices": [
       "はを みがく",
       "てを あらう",
@@ -4369,7 +4369,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "よるに なりました。なにを する？",
+    "question": "よるに なりました。なにを する？（れんしゅう 7）",
     "choices": [
       "がっこうへ いく",
       "ぷーるで およぐ",
@@ -4384,7 +4384,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "てが よごれました。なにを する？",
+    "question": "てが よごれました。なにを する？（れんしゅう 7）",
     "choices": [
       "えを かく",
       "くつを はく",
@@ -4399,7 +4399,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "ほんを よみます。どこで よむ？",
+    "question": "ほんを よみます。どこで よむ？（れんしゅう 7）",
     "choices": [
       "しずかな ばしょ",
       "どうろの まんなか",
@@ -4414,7 +4414,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "のどが かわきました。なにを のむ？",
+    "question": "のどが かわきました。なにを のむ？（れんしゅう 7）",
     "choices": [
       "みず",
       "ぼうし",
@@ -4429,7 +4429,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "さむい ひです。なにを きる？",
+    "question": "さむい ひです。なにを きる？（れんしゅう 7）",
     "choices": [
       "みずぎ",
       "はだし",
@@ -4444,7 +4444,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "あめが ふっています。なにを もつ？",
+    "question": "あめが ふっています。なにを もつ？（れんしゅう 8）",
     "choices": [
       "ぼうし",
       "すぷーん",
@@ -4459,7 +4459,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "おなかが すきました。なにを する？",
+    "question": "おなかが すきました。なにを する？（れんしゅう 8）",
     "choices": [
       "はを みがく",
       "ごはんを たべる",
@@ -4474,7 +4474,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "よるに なりました。なにを する？",
+    "question": "よるに なりました。なにを する？（れんしゅう 8）",
     "choices": [
       "ねる",
       "ぷーるで およぐ",
@@ -4489,7 +4489,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "てが よごれました。なにを する？",
+    "question": "てが よごれました。なにを する？（れんしゅう 8）",
     "choices": [
       "てを あらう",
       "ほんを よむ",
@@ -4504,7 +4504,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "ほんを よみます。どこで よむ？",
+    "question": "ほんを よみます。どこで よむ？（れんしゅう 8）",
     "choices": [
       "みずの なか",
       "しずかな ばしょ",
@@ -4519,7 +4519,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "のどが かわきました。なにを のむ？",
+    "question": "のどが かわきました。なにを のむ？（れんしゅう 8）",
     "choices": [
       "えんぴつ",
       "ぼうし",
@@ -4534,7 +4534,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "さむい ひです。なにを きる？",
+    "question": "さむい ひです。なにを きる？（れんしゅう 8）",
     "choices": [
       "ぼうしだけ",
       "みずぎ",
@@ -4549,7 +4549,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "あめが ふっています。なにを もつ？",
+    "question": "あめが ふっています。なにを もつ？（れんしゅう 9）",
     "choices": [
       "ぼうし",
       "すぷーん",
@@ -4564,7 +4564,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "おなかが すきました。なにを する？",
+    "question": "おなかが すきました。なにを する？（れんしゅう 9）",
     "choices": [
       "はを みがく",
       "ねる",
@@ -4579,7 +4579,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "よるに なりました。なにを する？",
+    "question": "よるに なりました。なにを する？（れんしゅう 9）",
     "choices": [
       "おべんとうを つくる",
       "ぷーるで およぐ",
@@ -4594,7 +4594,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "てが よごれました。なにを する？",
+    "question": "てが よごれました。なにを する？（れんしゅう 9）",
     "choices": [
       "ほんを よむ",
       "えを かく",
@@ -4609,7 +4609,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "ほんを よみます。どこで よむ？",
+    "question": "ほんを よみます。どこで よむ？（れんしゅう 9）",
     "choices": [
       "しずかな ばしょ",
       "ぶらんこの うえ",
@@ -4624,7 +4624,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "のどが かわきました。なにを のむ？",
+    "question": "のどが かわきました。なにを のむ？（れんしゅう 9）",
     "choices": [
       "ぼうし",
       "えんぴつ",
@@ -4639,7 +4639,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "さむい ひです。なにを きる？",
+    "question": "さむい ひです。なにを きる？（れんしゅう 9）",
     "choices": [
       "みずぎ",
       "うわぎ",
@@ -4654,7 +4654,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "あめが ふっています。なにを もつ？",
+    "question": "あめが ふっています。なにを もつ？（れんしゅう 10）",
     "choices": [
       "かさ",
       "すぷーん",
@@ -4669,7 +4669,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "おなかが すきました。なにを する？",
+    "question": "おなかが すきました。なにを する？（れんしゅう 10）",
     "choices": [
       "ねる",
       "てを あらう",
@@ -4684,7 +4684,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "よるに なりました。なにを する？",
+    "question": "よるに なりました。なにを する？（れんしゅう 10）",
     "choices": [
       "おべんとうを つくる",
       "ねる",
@@ -4699,7 +4699,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "てが よごれました。なにを する？",
+    "question": "てが よごれました。なにを する？（れんしゅう 10）",
     "choices": [
       "えを かく",
       "ほんを よむ",
@@ -4714,7 +4714,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "ほんを よみます。どこで よむ？",
+    "question": "ほんを よみます。どこで よむ？（れんしゅう 10）",
     "choices": [
       "しずかな ばしょ",
       "ぶらんこの うえ",
@@ -4729,7 +4729,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "のどが かわきました。なにを のむ？",
+    "question": "のどが かわきました。なにを のむ？（れんしゅう 10）",
     "choices": [
       "すな",
       "みず",
@@ -4744,7 +4744,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "さむい ひです。なにを きる？",
+    "question": "さむい ひです。なにを きる？（れんしゅう 10）",
     "choices": [
       "うわぎ",
       "みずぎ",
@@ -4759,7 +4759,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "あめが ふっています。なにを もつ？",
+    "question": "あめが ふっています。なにを もつ？（れんしゅう 11）",
     "choices": [
       "すぷーん",
       "ぼうし",
@@ -4774,7 +4774,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "おなかが すきました。なにを する？",
+    "question": "おなかが すきました。なにを する？（れんしゅう 11）",
     "choices": [
       "はを みがく",
       "ねる",
@@ -4789,7 +4789,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "よるに なりました。なにを する？",
+    "question": "よるに なりました。なにを する？（れんしゅう 11）",
     "choices": [
       "ぷーるで およぐ",
       "がっこうへ いく",
@@ -4804,7 +4804,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "てが よごれました。なにを する？",
+    "question": "てが よごれました。なにを する？（れんしゅう 11）",
     "choices": [
       "ほんを よむ",
       "えを かく",
@@ -4819,7 +4819,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "ほんを よみます。どこで よむ？",
+    "question": "ほんを よみます。どこで よむ？（れんしゅう 11）",
     "choices": [
       "どうろの まんなか",
       "ぶらんこの うえ",
@@ -4834,7 +4834,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "のどが かわきました。なにを のむ？",
+    "question": "のどが かわきました。なにを のむ？（れんしゅう 11）",
     "choices": [
       "えんぴつ",
       "みず",
@@ -4849,7 +4849,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "さむい ひです。なにを きる？",
+    "question": "さむい ひです。なにを きる？（れんしゅう 11）",
     "choices": [
       "みずぎ",
       "はだし",
@@ -4864,7 +4864,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "あめが ふっています。なにを もつ？",
+    "question": "あめが ふっています。なにを もつ？（れんしゅう 12）",
     "choices": [
       "ぼうし",
       "くつした",
@@ -4879,7 +4879,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "おなかが すきました。なにを する？",
+    "question": "おなかが すきました。なにを する？（れんしゅう 12）",
     "choices": [
       "ごはんを たべる",
       "はを みがく",
@@ -4894,7 +4894,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "よるに なりました。なにを する？",
+    "question": "よるに なりました。なにを する？（れんしゅう 12）",
     "choices": [
       "ねる",
       "がっこうへ いく",
@@ -4909,7 +4909,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "てが よごれました。なにを する？",
+    "question": "てが よごれました。なにを する？（れんしゅう 12）",
     "choices": [
       "ほんを よむ",
       "えを かく",
@@ -4924,7 +4924,7 @@
     "subject": "japanese",
     "unit": "ぶんを よもう",
     "type": "choice",
-    "question": "ほんを よみます。どこで よむ？",
+    "question": "ほんを よみます。どこで よむ？（れんしゅう 12）",
     "choices": [
       "みずの なか",
       "どうろの まんなか",
